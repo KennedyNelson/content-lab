@@ -2,7 +2,7 @@
 Owner's clothing brand: activewear and streetwear (tanks, t-shirts, shorts, other merchandise later). Claude makes promotional videos, product images, banners, flyers and pamphlets. Owner supplies product photos and approves; owner posts manually (no posting account is connected).
 
 ## Source files
-Owner's working folder: ~/Documents/ProjectKaizen on his Mac (Designs, Tshirts, Tracks, utilities; a lot is work in progress). Read via the desktop bridge (ask for folder access if not connected). Never copy whole designs of licensed characters into the repo. Product details: PRODUCTS.md.
+Owner's working folder: ~/Documents/ProjectKaizen on his Mac (Designs, Tshirts, Tracks, utilities; a lot is work in progress). Read via the desktop bridge (ask for folder access if not connected). Never copy whole designs of licensed characters into the repo. Product details: PRODUCTS.md. Tee design and construction research on comparable brands (read before designing any new garment): DESIGN-RESEARCH.md.
 
 ## Known facts (from the owner, his techpacks and projectkaizen.in, checked 2026-11-21)
 - Shopify store for India, prices in INR. Motto "1% Better Every Day"; positioning "not just a fashion brand, it is a lifestyle"; goal: inspire people to become the best version of themselves. Instagram @projectkaizenclo. Audience: everyone (gym-goers, runners, street-style buyers).
