@@ -42,3 +42,11 @@ Reference reels for this account: owner will send them. Add what they teach to t
 ## Learned 2026-11-21 (first run)
 - Composio needs the account alias too: pass account "instagram_geira-imam" plus ig_user_id 28743020845381144 (two accounts connected; the alias is required).
 - Pipeline that worked end to end in ~1 h: voice lines (AI Awaaz V3) -> trim/silence-detect -> venus.html canvas (styles-pack player) -> render.mjs with audio (2 min) -> ffmpeg CRF 20. Keep captions out of the lower 20% and off diagram labels (counters at y<=1330). Word timings without Whisper: syllable-proportional inside pause-detected segments (build_audio.py in the episode folder).
+
+## Owner rules added 2026-11-29 (after Melanin reel v1)
+- Characters: always use the owner's Kalu & Battery sheet (studio/refs/characters/kalu-battery-sheet.jpg; cut-out sprites in studio/refs/characters/sprites, incl. *_burn recolours). Never the old toon/kp look.
+- On-screen captions and text are ENGLISH, even when the voice is Hindi.
+- No closing lesson card or final moral line; teach the concept in the middle and end on the joke or karma beat.
+- Hindi scripts: avoid English loanwords that the voice reads with an American accent (use Hindi words, e.g. धूप-कवच, क्रीम); if a word still sounds English, rewrite it.
+- Length: 25 to 30 seconds.
+- Change the animation style per reel from the library (Comic Art, Pixel Art, Chalkboard, Glow Sketch, PS2, Flat Vector, etc.), choosing the best fit for the script. v2 Melanin = Comic Art (ep-melanin2.js).
