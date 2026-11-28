@@ -1,18 +1,18 @@
-# Handoff brief: Professor Jhatu (new educational Instagram account)
-Written 2026-11-21 from the Kalu project, for the new project's first session. Read this first, then STYLE-SHEET.md and RULES.md in this folder.
+# Handoff brief: Professor Kaalu (educational Instagram account, formerly Professor Jhatu)
+Written 2026-11-21 from the Kalu project, updated 2026-11-28 (rename, new tone, rage bait). Read this first, then STYLE-SHEET.md and RULES.md in this folder.
 
 ## Account
-- Name: Professor Jhatu. Instagram handle: professor.jhaatuke. Instagram user ID: 28743020845381144 (already connected through Composio, account alias instagram_geira-imam).
-- Composio also holds the Kalu account (kis_kadar_kaali, ID 28634952752843590). The Professor Jhatu account is currently Composio's DEFAULT, so EVERY post call must pass this exact ig_user_id, and after publishing verify the returned username is professor.jhaatuke. Never post this account's reels with the Kalu ID or the reverse.
+- Name: Professor Kaalu (renamed 2026-11-28 from Professor Jhatu). Instagram handle: professor_kaalu (formerly professor.jhaatuke). Instagram user ID: 28743020845381144 (unchanged by the rename; Composio account alias instagram_geira-imam; username verified as professor_kaalu on 2026-11-28).
+- Composio also holds the Kalu account (kis_kadar_kaali, ID 28634952752843590). The Professor Kaalu account is currently Composio's DEFAULT, so EVERY post call must pass this exact ig_user_id and the account alias, and after publishing verify the returned username is professor_kaalu. Never post this account's reels with the Kalu ID or the reverse.
 - Daily scheduled task: created 2026-11-21 (trial of a few days); its prompt is the one-page recipe, rules are in this folder.
 
 ## Concept (owner brief)
-Educational reels, mixed topics every day: crazy facts, space, science, what-if, history, Google-style coding interview questions, interview puzzles, intriguing scenarios, relatable Claude-and-engineer chats; follow current affairs and trends. Teach like to a 5-year-old. Quick, frames changing, easy on first listen. Clean, friendly, advertiser-safe tone. Characters optional (faceless fine). ONE language per reel (Hindi, English or other, never mixed); same topic can be re-made in another language as a separate reel. English-only replies to the owner.
+Educational reels, mixed topics every day: crazy facts, space, science, what-if, history, Google-style coding interview questions, interview puzzles, intriguing scenarios, relatable Claude-and-engineer chats, plus rage bait (about 1 reel in 3: playful banter between Kalu and Battery, friends, couples or siblings, mixed with a true fact; never on coding or serious reels; see STYLE-SHEET.md). Follow current affairs and trends. Exciting and quick, frames changing, easy to follow on first listen, never babyish (the 5-year-old rule was dropped 2026-11-28). Clean, friendly tone. Characters optional (faceless fine). ONE language per reel (Hindi, English or other, never mixed); same topic can be re-made in another language as a separate reel. English-only replies to the owner.
 
 ## Rules that apply (all in the repo, studio/channels/)
 - HOOKS.md: a very strong starting hook is MANDATORY on this account.
 - VOICES.md: expressive, realistic ElevenLabs acting (soft, murmur, shy, embarrassed, etc.), eleven_v4 via Zapier, each line separate. Stay on ElevenLabs (owner decided; Starter plan Rs 528/month, 30,000 credits shared by all accounts, check balance before every run).
-- professor-jhatu/STYLE-SHEET.md and RULES.md: this account's look, tone, script format.
+- professor-kaalu/STYLE-SHEET.md and RULES.md: this account's look, tone, script format, rage-bait rules.
 - Motion graphics (owner wants this to be a strength): clean canvas, one idea on screen at a time, draw-on diagrams, animated analogies, code blocks that type themselves, counters/timelines, light camera moves. Reusable components should be built once in studio/motion/ (not yet created) and committed so all accounts share them.
 
 ## Repo and GitHub
@@ -22,7 +22,7 @@ Educational reels, mixed topics every day: crazy facts, space, science, what-if,
 - Shared in repo: engines, style library (studio/LEMO-INDEX.md, styles-pack, variants), sfx_library, TOOLS.md, refs, PUBLISHED.md (log of posted videos), channel rule files. Separate per account: its channels/<account> folder, project memory, Instagram connection/ID, daily task.
 
 ## Skills
-- Thin skill professor-jhatu-studio now exists (a pointer to this folder; the repo files win). This folder is the rulebook. Account-level skills still apply: shorts-animation-styles (all visual styles + build toolkit), remotion best-practices skills, video-making, reels-caption-and-audit (caption + exactly 5 hashtags + audit), reels-niche-research (adapt to education niche). instagram-reels-studio and fun-with-ken-studio are for the other two accounts; where a skill contradicts the files in this folder, these files win. After a few reels the stable rules can be turned into a proper skill.
+- Thin skill professor-jhatu-studio (name kept for now, it covers Professor Kaalu) now exists (a pointer to this folder; the repo files win). This folder is the rulebook. Account-level skills still apply: shorts-animation-styles (all visual styles + build toolkit), remotion best-practices skills, video-making, reels-caption-and-audit (caption + exactly 5 hashtags + audit), reels-niche-research (adapt to education niche). instagram-reels-studio and fun-with-ken-studio are for the other two accounts; where a skill contradicts the files in this folder, these files win. After a few reels the stable rules can be turned into a proper skill.
 
 ## Tools (a fresh workspace starts empty; reinstall each session, see studio/TOOLS.md)
 - ffmpeg: installed. Playwright + Chromium preinstalled (do not run playwright install).
@@ -34,10 +34,10 @@ Educational reels, mixed topics every day: crazy facts, space, science, what-if,
 - Claude cannot hear audio or watch full video: QA uses contact sheets, loudness envelopes and silencedetect.
 - Posting: Composio INSTAGRAM_POST_IG_USER_MEDIA (REELS, video_url = raw GitHub URL of the MP4 hosted on main, share_to_feed true) then INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH (max_wait_seconds 180). Voices: ElevenLabs via Zapier (selected_api App226160CLIAPI, action text_to_speech).
 
-## Status 2026-11-21
-- Daily scheduled task trig_01EzkhdZAXvd9G7qK4KwckAz is LIVE (trial of a few days): starts 6:41 pm IST, aims to go live about 8 pm, posts only if all QA checks pass, voices/topics/language chosen by the task. First run: 2026-11-21. The Kalu task is paused; the FunWithKen YouTube task (9 am IST) is live. All three share one ElevenLabs Starter plan (30,000 credits a month).
+## Status 2026-11-28
+- Daily scheduled task trig_01EzkhdZAXvd9G7qK4KwckAz ("Professor Jhatu daily reel", renamed Professor Kaalu) ran once on 2026-11-21 (Venus reel) and was DISABLED on 2026-11-22; it is still off. Its prompt was updated 2026-11-28 for the new name, username check and rules. Switching it back on is the owner's call. The Kalu task is also paused; the FunWithKen task is paused. All accounts share one ElevenLabs Starter plan (30,000 credits a month).
 - To change anything about the task (time, language mix, voices), update the task prompt with update_trigger and this folder's RULES.md.
-- After the first runs: review PUBLISHED.md, the Instagram insights (INSTAGRAM_GET_IG_MEDIA_INSIGHTS) and the report messages, then tune STYLE-SHEET.md.
+- Still to do: read insights for the Venus reel (INSTAGRAM_GET_IG_MEDIA_INSIGHTS), then tune STYLE-SHEET.md.
 
 ## Still needed from the owner
-Reference reels (this account and YouTube), voices per language, daily posting time, then the owner says to create the daily scheduled task. Study references once, write the lessons into STYLE-SHEET.md, keep contact sheets, ask before keeping full videos.
+Reference reels (this account and YouTube), voices per language, daily posting time, and the go-ahead to switch the daily task back on. Study references once, write the lessons into STYLE-SHEET.md, keep contact sheets, ask before keeping full videos.

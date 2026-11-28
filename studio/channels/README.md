@@ -5,7 +5,7 @@ The single source of truth for all four accounts. Skills are thin pointers to th
 | Folder | Account | Purpose | Posting | Status 2026-11-21 |
 |---|---|---|---|---|
 | `kalujokes/` | Instagram kaalujokes (Composio kis_kadar_kaali, ID 28634952752843590; username mai_kaala_hu) | spicy, dark, very relatable animated comedy reels | daily task, 8 pm IST | PAUSED by owner |
-| `professor-jhatu/` | Instagram Professor Jhatu (professor.jhaatuke, ID 28743020845381144) | faceless educational reels: puzzles, coding questions, crazy facts, what-if | daily task | LIVE (trial of a few days) |
+| `professor-kaalu/` | Instagram Professor Kaalu (professor_kaalu, formerly professor.jhaatuke, ID 28743020845381144) | exciting educational reels: puzzles, coding questions, crazy facts, what-if, plus rage-bait banter mixed with real knowledge | daily task (paused) | renamed 2026-11-28; task PAUSED |
 | `funwithken/` | YouTube Shorts FunWithKen | informational, modern, trendy, relatable | daily task, 9 am IST | LIVE again (trial of a few days) |
 | `kaizenken/` | owner's own channel (on camera) | talking-head videos Claude edits | owner posts manually | project kaizenKen, no task |
 | `project-kaizen/` | Project Kaizen clothing brand (projectkaizen.in, IG @projectkaizenclo) | promo videos, product images, banners, flyers, pamphlets | owner posts manually | set up 2026-11-21, brand kit provisional |
@@ -14,11 +14,11 @@ The single source of truth for all four accounts. Skills are thin pointers to th
 Each account folder has: STYLE-SHEET.md (how it looks/sounds, from approved work), RULES.md (current rules only), references/ (clips and contact sheets), plus HANDOFF.md / PROCESS.md / LEGACY-SKILL.md where they exist.
 
 ## Shared files
-- `HOOKS.md` hook rule (mandatory on YouTube and Professor Jhatu, optional on kalujokes).
+- `HOOKS.md` hook rule (mandatory on YouTube and Professor Kaalu, optional on kalujokes).
 - `VOICES.md` expressive realistic ElevenLabs acting for all accounts.
 - `../design/` image/banner/flyer/pamphlet kit, `../MOTION-GUIDE.md` animation libraries; `../TOOLS.md` tools and install notes; `../EFFECTS-GUIDE.md` which video effect to use for which moment (talking-head edits and any account; pack in `../effects/`, licences in `../ASSETS.md`); `../TOOLKIT-FULL.md` the full animation toolkit text (style picker, build, voices, BGM) archived from the old skill; `../PUBLISHED.md` log of every post, name the account on each line; `../LEMO-INDEX.md`, `../STYLE-LIBRARY.md`, `../styles-pack/`, `../sfx_library/`, `../refs/`, `../src/`, `../episodes/`.
 
 ## How Claude works (flow)
 Scheduled task prompt (one page) -> clone this repo -> read the account folder + HOOKS.md + VOICES.md -> research -> script -> audio first -> picture -> QA -> post with that account's ID -> log in PUBLISHED.md -> report. Skills are short pointers; where an old skill text or LEGACY-SKILL.md disagrees with a file here, the files here win.
 Rule: when the owner approves or rejects something, update that account's STYLE-SHEET.md in the same session. A newer owner note beats an older line; delete the older line.
-Safety: every Instagram post names the exact ig_user_id of its account (Professor Jhatu is Composio's default account, so never rely on the default) and checks the returned username afterwards.
+Safety: every Instagram post names the exact ig_user_id of its account (Professor Kaalu is Composio's default account, so never rely on the default) and checks the returned username afterwards.

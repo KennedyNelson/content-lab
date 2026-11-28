@@ -15,5 +15,5 @@ Skills: studio/skills/gsap-skills (MIT, 8 skills: read the matching SKILL.md bef
 ## Which to reach for
 - Product drop / promo (Project Kaizen): GSAP kinetic type + video-shotcraft recipes for 16:9; vertical reels from our own Remotion/HyperFrames with tsParticles accents and the effects pack for any on-camera shot.
 - Sports community: GSAP counters, brackets and scoreboards; Matter-js for ball/confetti moments; tsParticles for win bursts; Lottie for icons.
-- Professor Jhatu: GSAP + Lottie for diagrams; Manim-style maths on the owner's machine if needed.
+- Professor Kaalu: GSAP + Lottie for diagrams; Manim-style maths on the owner's machine if needed.
 - Always: draft low-res first, one idea per frame, nothing in the top 240 / bottom 350 px of 9:16.

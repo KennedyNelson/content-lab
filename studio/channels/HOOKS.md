@@ -8,3 +8,4 @@ The starting hook is the most important part of every video. It decides whether 
 - No greetings, no intros, no "today we will learn". The hook is the first words, not a title card.
 - Keep a curiosity gap open until near the end, then deliver the answer clearly.
 - For knowledge hooks the claim must be true; fact-check and keep the source in the script file.
+- Rage-bait reels (Professor Kaalu, see professor-kaalu/STYLE-SHEET.md): the hook is a playful take people want to argue with, and the true fact at the end settles it.

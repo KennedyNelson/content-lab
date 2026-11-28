@@ -16,7 +16,7 @@ The voice is the most important part of every video. It must sound like a real p
 ## Choosing voices
 - Pick a different, fitting voice per character per reel from the ElevenLabs library (check Hindi/English/regional natives); not fixed unless the owner fixes it.
 - For a new voice, generate a short test of the hardest line (the softest and the loudest), listen to its loudness envelope and length, and retake once if it sounds flat, robotic or hitched. Send audio-only samples to the owner when he is picky.
-- Educational account: warm, clear, friendly teacher voice, still expressive (curiosity, surprise, wonder). Kalu account: casual young-friend voices with real emotion. YouTube: friendly and expressive, advertiser-safe.
+- Educational account (Professor Kaalu): warm, clear, energetic teacher voice, still expressive (curiosity, surprise, wonder); for rage-bait banter reels use distinct casual young-friend voices (Kalu, Battery) with real emotion. Kalu account: casual young-friend voices with real emotion. YouTube: friendly and expressive, advertiser-safe.
 
 ## Process
 - Generate each line separately, trim head and tail silence, squeeze long inner pauses, assemble with 0.04 to 0.12 s gaps.

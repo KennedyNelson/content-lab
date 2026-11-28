@@ -31,7 +31,7 @@ Written 2026-11-21 from the Kalu project, for the new project's first session. T
 - Code Animation Pack and animation styles: studio/styles-pack/, studio/LEMO-INDEX.md, shorts-animation-styles skill.
 - Whisper: faster-whisper model downloads (huggingface.co) are blocked; use sherpa-onnx whisper turbo (rebuild if missing); Playwright + Chromium preinstalled (do not run playwright install).
 - ElevenLabs via Zapier (selected_api App226160CLIAPI, action text_to_speech, eleven_v4) for any voice-over; follow studio/channels/VOICES.md.
-- Posting (only if asked): Composio Instagram INSTAGRAM_POST_IG_USER_MEDIA then ..._PUBLISH, always passing the exact ig_user_id; YouTube via the connected YouTube tool/Zapier. Accounts: Kalu kis_kadar_kaali (28634952752843590), Professor Jhatu professor.jhaatuke (28743020845381144). Never cross-post to the wrong account.
+- Posting (only if asked): Composio Instagram INSTAGRAM_POST_IG_USER_MEDIA then ..._PUBLISH, always passing the exact ig_user_id; YouTube via the connected YouTube tool/Zapier. Accounts: Kalu kis_kadar_kaali (28634952752843590), Professor Kaalu professor_kaalu, formerly professor.jhaatuke (28743020845381144). Never cross-post to the wrong account.
 
 ## Repo and GitHub
 - GitHub account KennedyNelson, repo KennedyNelson/content-lab. add_repo with push access, clone to /home/claude/content-lab (allow ~10 min), register_repo_root. Push with: git push origin HEAD:main. Commits end with the attribution lines the session gives.
