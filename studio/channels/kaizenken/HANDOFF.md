@@ -13,7 +13,7 @@ Written 2026-11-21 from the Kalu project, for the new project's first session. T
 4. Plan beats: for each idea he says, decide a visual (motion-graphic diagram, number counter, animated analogy, code block, animation clip, b-roll, punch-in, plain face). Frames change every 1 to 3 s.
 5. Build overlays in Remotion or HyperFrames over the face footage (transparent or composited); styles from studio/styles-pack and the shorts-animation-styles skill; clean canvas, one idea at a time.
 6. Captions: word-synced, styled, inside the safe area (nothing in the top 240 px or bottom 350 px of 9:16).
-7. Sound: SFX only from studio/sfx_library (index.csv), placed on cuts, reveals and punchlines; music bed ducked under speech; loudness normalised (about -14 LUFS for social). Voice-over, if any, via ElevenLabs per VOICES.md.
+7. Sound: SFX only from studio/sfx_library (index.csv), placed on cuts, reveals and punchlines; music bed ducked under speech; loudness normalised (about -14 LUFS for social). Voice-over, if any, via AI Awaaz per VOICES.md.
 8. Colour/finish: ffmpeg grade (contrast, saturation, subtle vignette/grain), sharpen if soft, stabilise only if needed; final CRF 18-20, aac 192k, yuv420p, faststart.
 9. QA: contact sheet of the final video, check cut points, caption sync against the transcript, loudness (ffmpeg loudnorm/ebur128), silence at head/tail, length, no glitches. Send the owner the file; do not post without his OK unless he sets up automation.
 
@@ -30,7 +30,7 @@ Written 2026-11-21 from the Kalu project, for the new project's first session. T
 - HyperFrames (HeyGen, Apache 2.0): npm i hyperframes; npx hyperframes init <name> -e blank --resolution portrait --non-interactive --skip-transcribe; render with HYPERFRAMES_SKIP_SKILLS=1 PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell npx hyperframes render . -q draft -o out.mp4.
 - Code Animation Pack and animation styles: studio/styles-pack/, studio/LEMO-INDEX.md, shorts-animation-styles skill.
 - Whisper: faster-whisper model downloads (huggingface.co) are blocked; use sherpa-onnx whisper turbo (rebuild if missing); Playwright + Chromium preinstalled (do not run playwright install).
-- ElevenLabs via Zapier (selected_api App226160CLIAPI, action text_to_speech, eleven_v4) for any voice-over; follow studio/channels/VOICES.md.
+- AI Awaaz (MCP server aiawaaz, V3 voices, speed 1.2) for any voice-over; follow studio/channels/VOICES.md.
 - Posting (only if asked): Composio Instagram INSTAGRAM_POST_IG_USER_MEDIA then ..._PUBLISH, always passing the exact ig_user_id; YouTube via the connected YouTube tool/Zapier. Accounts: Kalu kis_kadar_kaali (28634952752843590), Professor Kaalu professor_kaalu, formerly professor.jhaatuke (28743020845381144). Never cross-post to the wrong account.
 
 ## Repo and GitHub

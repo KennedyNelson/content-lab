@@ -9,7 +9,7 @@ Benchmark reels: date-poop Stickman reel (approved, "dialogue speed, changing fr
 
 ## Sound
 - Dialogue natural and fast, tight gaps, no dead air. A punchline is one continuous take (no pauses between words); questions must sound like questions.
-- Voices: normal pitch, emotion through tone (slightly angry means slightly). Never deep or girlish unless asked. ElevenLabs eleven_v4, each line generated separately.
+- Voices: normal pitch, emotion through tone (slightly angry means slightly). Never deep or girlish unless asked. AI Awaaz V3 voices at speed 1.2 (see studio/channels/VOICES.md), each line generated separately.
 - SFX only from the owner's library. Do not end two reels in a row with the same sound. Video ends right on the SFX; hold one reaction until then.
 - Check every line for a repeated word (silence-burst count) and send the voice lines to the owner for review; Claude cannot hear audio.
 

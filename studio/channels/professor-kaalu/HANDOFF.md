@@ -11,7 +11,7 @@ Educational reels, mixed topics every day: crazy facts, space, science, what-if,
 
 ## Rules that apply (all in the repo, studio/channels/)
 - HOOKS.md: a very strong starting hook is MANDATORY on this account.
-- VOICES.md: expressive, realistic ElevenLabs acting (soft, murmur, shy, embarrassed, etc.), eleven_v4 via Zapier, each line separate. Stay on ElevenLabs (owner decided; Starter plan Rs 528/month, 30,000 credits shared by all accounts, check balance before every run).
+- VOICES.md: expressive, realistic AI Awaaz V3 acting with full emotion tags at speed 1.2, a different fitting voice per reel/character, each line separate. AI Awaaz replaced ElevenLabs on 2026-11-28 (owner decision; 150,000-character plan, check get_account before every run).
 - professor-kaalu/STYLE-SHEET.md and RULES.md: this account's look, tone, script format, rage-bait rules.
 - Motion graphics (owner wants this to be a strength): clean canvas, one idea on screen at a time, draw-on diagrams, animated analogies, code blocks that type themselves, counters/timelines, light camera moves. Reusable components should be built once in studio/motion/ (not yet created) and committed so all accounts share them.
 
@@ -32,10 +32,10 @@ Educational reels, mixed topics every day: crazy facts, space, science, what-if,
 - Whisper: faster-whisper model downloads (huggingface.co) are blocked; use sherpa-onnx whisper turbo (rebuild if missing); Hindi output may truncate, use as a rough check only.
 - yt-dlp: installed but YouTube is blocked by the proxy; use vidssave.com in Chrome or ask the owner for the file.
 - Claude cannot hear audio or watch full video: QA uses contact sheets, loudness envelopes and silencedetect.
-- Posting: Composio INSTAGRAM_POST_IG_USER_MEDIA (REELS, video_url = raw GitHub URL of the MP4 hosted on main, share_to_feed true) then INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH (max_wait_seconds 180). Voices: ElevenLabs via Zapier (selected_api App226160CLIAPI, action text_to_speech).
+- Posting: Composio INSTAGRAM_POST_IG_USER_MEDIA (REELS, video_url = raw GitHub URL of the MP4 hosted on main, share_to_feed true) then INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH (max_wait_seconds 180). Voices: AI Awaaz via the aiawaaz MCP connector (generate_speech, V3 voices, speed 1.2).
 
 ## Status 2026-11-28
-- Daily scheduled task trig_01EzkhdZAXvd9G7qK4KwckAz ("Professor Jhatu daily reel", renamed Professor Kaalu) ran once on 2026-11-21 (Venus reel) and was DISABLED on 2026-11-22; it is still off. Its prompt was updated 2026-11-28 for the new name, username check and rules. Switching it back on is the owner's call. The Kalu task is also paused; the FunWithKen task is paused. All accounts share one ElevenLabs Starter plan (30,000 credits a month).
+- Daily scheduled task trig_01EzkhdZAXvd9G7qK4KwckAz ("Professor Jhatu daily reel", renamed Professor Kaalu) ran once on 2026-11-21 (Venus reel) and was DISABLED on 2026-11-22; it is still off. Its prompt was updated 2026-11-28 for the new name, username check and rules. Switching it back on is the owner's call. The Kalu task is also paused; the FunWithKen task is paused. All accounts use the AI Awaaz plan (150,000 characters); ElevenLabs is retired. The daily task cannot use AI Awaaz until the aiawaaz connector and the app.aiawaaz.io host are available to its environment.
 - To change anything about the task (time, language mix, voices), update the task prompt with update_trigger and this folder's RULES.md.
 - Still to do: read insights for the Venus reel (INSTAGRAM_GET_IG_MEDIA_INSIGHTS), then tune STYLE-SHEET.md.
 
