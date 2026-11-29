@@ -24,3 +24,10 @@ Limit to remember: Instagram cannot be downloaded from the workspace, so referen
 
 ## Common toolbox (all accounts share it)
 Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.
+
+## Owner decisions after the first test edit (2026-11-30). These override the playbook above where they differ.
+- Layout: FULL-SCREEN face, always. No card layout (owner rejected it). Only while explaining something (for example the three-exercise list) shrink or share the camera view: the face minimises to a corner or half-screen and the explainer board takes the main area; then back to full-screen face.
+- Overall feel: highly cinematic, very aesthetic, minimal and inspirational. Applies to the grade, type, motion, sound and music.
+- Music: highly cinematic and inspirational (slow build, emotional, aesthetic). Owner now wants music in kaizenKen videos, so this overrides the older "no baked-in music" rule for this channel. Duck under voice. Use only licensed or royalty-free tracks we can legally use; if none can be fetched, ask the owner for the track.
+- Graphics: keep captions and headline chips minimal and elegant; nothing that covers the face in full-screen mode; place text in the safe area.
+- Do not regenerate the 2026-11-30 test video (it is a finished test). Apply these rules from the next video.
