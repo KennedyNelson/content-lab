@@ -11,3 +11,6 @@
 - Colours: Jet Black Pantone 19-0303 TCX, Bright White Pantone 11-0601 TCX only (white on black everywhere: garments, tags, bag). Blue Arise exists (owner's real photos 2026-11-21) but is not listed on the site: blue only for Arise, ask before promoting it as buyable. See brand.css.
 - Products and labels: see PRODUCTS.md. Garment facts common to the lines: unisex, regular fit, XS to XXL, 95% cotton 5% elastane (sleeveless, 220 GSM) with 1x1 white rib, made in India, woven brand label, DTF care sticker, black poly bag, hang tag with QR.
 - Contact/print details for flyers (phone, address, QR to the site): owner to provide; generate any QR only from the real URL.
+
+## Brand-name lettering (from the techpack, 2026-11-29)
+"PROJECT KAIZEN" label lettering is Famous College (7NTypes), all caps, horizontal scale 74% (51.3 pt wide on 69.25 pt tall), tracking 0, kerning P|R -7.3, O|J +16.5, J|E +9.1 (1/1000 em). Techpack page headings use Arial Black. Outlined manufacturer artwork (SVG, PDF, PNG) and a spec sheet are in assets/brand-wordmark/. Check the Famous College commercial licence before using the font file itself; artwork is outlined.
