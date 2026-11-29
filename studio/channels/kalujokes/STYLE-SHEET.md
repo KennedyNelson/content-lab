@@ -25,7 +25,7 @@ Always draw on the accounts kis_kadar_kaali follows (animation style, creativity
 - Owner supplies the idea and jokes; Claude does not invent them.
 
 ## Posting
-- Never post before the owner says so. Caption 2 to 5 words plus exactly 5 hashtags. Log in PUBLISHED.md; read insights after 24 to 48 h.
+- Posting is AUTOMATIC when the automation is on: no owner approval needed (owner, 2026-11-29); post only if every QA check passes, otherwise do not post and report. Caption 2 to 5 words plus exactly 5 hashtags. Log in PUBLISHED.md; read insights after 24 to 48 h.
 - Length decided by the joke, usually 12 to 20 s.
 
 ## Reference accounts (owner follows these from mai_kaala_hu; always take inspiration from them)
@@ -36,7 +36,8 @@ kirahy_mation, local__guyy, animation__world1, wag_guy, _tushtoonz, rcccreator.d
 - Flat 2D, soft solid fills, thin dark outlines, subtle cel shade. Characters wear plain solid tees (blue, mustard) and simple trousers; faces: big white oval eyes with small pupils (eyes always open), simple mouths.
 - One bold setup line in a white rounded box at the top of the frame (Hinglish or English); it sets the whole joke. Our reels use the same single top line.
 - Props carry the joke (TV with sticker, bike, sofa with samosas, garland frame); the payoff is an acted reaction or a visual swap, then an abrupt end.
-- Owner decision (2026-11-21): use BOTH grammars, chosen by script type. One-beat gags, single-situation reactions, short dialogue in one place: kp-style locked frame with puppet acting and a top setup line. Story, escalation or multi-location scripts: fast cuts (new angle every 1 to 2.5 s) like the approved date-poop reel.
+- Owner update (2026-11-29) replaces the 2026-11-21 locked-frame choice: a locked frame feels slightly boring, so do NOT default to it. Every reel has MOVING frames (push-ins, whip pans, angle changes, parallax, camera follows the action) plus video graphics, sound effects (only from sfx_library) and motion graphics that support the concept (counters, callouts, overlays, impact effects, transitions). Keep the one top setup line. Use a held frame only for a single deliberate beat (a reaction or the last gag) inside a moving reel.
+- EXPLANATIONS: whenever a reel explains something (how a thing works, a fact, a rule, a diagram), build that beat with the Professor Kaalu explainer system: `EXPLAINER-STYLE.md` (mirror in this folder), `../professor-kaalu/STYLE-SHEET.md`, code `studio/src/stickman-gary/explain.js`, plus the styles-pack. Comedy stays Kalu's look; explanation beats use the Professor look.
 
 ## Hook (owner correction 2026-11-21): OPTIONAL on this account
 Not a hard rule. Real-life relatable scenario reels (Kalu and girlfriend, Kalu and Battery, phone calls, everyday situations) must have NO opening hook line, since it spoils the ending; start directly in the situation. Reels built on a what-if, shocking claim or puzzle may open with a hook. Mix both; choose per script. See ../HOOKS.md.
