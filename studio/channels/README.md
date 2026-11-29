@@ -1,6 +1,11 @@
 # Content Lab (repo KennedyNelson/content-lab, formerly funwithken-videos)
 The single source of truth for all four accounts. Skills are thin pointers to the folders below; the old repo name/path (funwithken-videos) may still appear in old text: use KennedyNelson/content-lab and /home/claude/content-lab. Anything new that other projects should have (tools, sounds, components, rules) is saved here and committed. Project memory is not shared between projects; this repo is.
 
+## Account split (owner, 2026-11-29)
+- **kalujokes (Kis Kadar Kaali)** = comedy only: jokes, relatability, fun, dark humour, crude humour, embarrassing conversations and scenarios, spicy "masaledar" comedy with a relatability factor. Creative invented-world stories with an emotional ending are welcome. Learnings: `kalujokes/DM-REEL-LEARNINGS.md`.
+- **professor-kaalu (Professor Kaalu)** = informational only: facts, space, science, coding questions, puzzles (rage-bait banter is allowed only when it carries real knowledge). No pure jokes reels.
+- funwithken (YouTube Shorts) = informational, modern, trendy, relatable; kaizenken = owner on camera.
+
 ## Accounts (folder = account name)
 | Folder | Account | Purpose | Posting | Status 2026-11-21 |
 |---|---|---|---|---|

@@ -1,7 +1,11 @@
 # Instagram style sheet (draft from approved reels and owner notes, Nov 2026; owner to confirm)
 Benchmark reels: date-poop Stickman reel (approved, "dialogue speed, changing frames and camera angles were perfect"); Kalu interrupted-by-a-call reel (posted 2026-11-20).
 
+## What this account is (owner, 2026-11-29)
+Comedy only: jokes, relatability, fun, dark and crude humour, embarrassing conversations and scenarios, spicy masaledar humour. Informational reels go to Professor Kaalu. Study `DM-REEL-LEARNINGS.md` (18 saved reels + 4 references) before writing. Unrealistic, creative story premises with an emotional ending are welcome (not only real-life scenarios).
+
 ## Look
+- Use every installed graphics tool wherever it fits (owner, 2026-11-29): Remotion, HyperFrames, Code Animation Pack (studio/styles-pack), Lemo styles, Stickman engine, effects pack (studio/effects), ffmpeg. Add motion graphics (counters, push-ins, whip cuts, overlays) when they help the joke; one clean idea per shot.
 - Style is chosen per idea by Claude from the whole library (Stickman, Comic Art, Pixel, Remotion, Lemo styles). No rule against repeating a style.
 - Fast cuts: new camera angle or zoom punch every 1 to 2.5 s, close-ups on reactions, a visual last beat. Never one locked angle for a whole reel.
 - Characters: Kalu is the lead. Outfit, hairstyle and voice change per reel; Battery's top knot and Priya's ponytail are fixed.

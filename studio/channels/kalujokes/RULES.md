@@ -9,3 +9,5 @@
 - Character, outfit, mouth, Remotion rig and humour-limit details: LEGACY-SKILL.md sections 2 to 2E, 10 to 13 (this file and STYLE-SHEET.md win where they differ).
 
 - When re-enabling the Kalu task (trig_01RDKUhE6z2cLNGnpEorBQ7H), first update its prompt paths: channels/instagram -> channels/kalujokes (folders were renamed to the account names on 2026-11-21).
+
+- Account theme (2026-11-29): comedy only (relatable, dark, crude, embarrassing, spicy). Read DM-REEL-LEARNINGS.md. Creative invented-world stories are allowed. Voices at max emotion (../VOICES.md). Use all installed graphics tools where they help (STYLE-SHEET.md).

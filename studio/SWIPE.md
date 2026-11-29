@@ -35,3 +35,7 @@ Unclassified: wag_guy highlight and Shiva-themed kay reels (devotional) and rufa
 3. Format C: "Song x Reply": Battery dances to a trending Hindi beat, Kalu deadpan statue in sunglasses on the sofa, bystanders (shopkeeper?) frozen.
 
 Re-run in about a month. Sources: instagram.com profiles of the six accounts.
+
+
+## 2026-11-29 addendum
+The owner's DM-saved reels (18) and 4 named references are analysed in channels/kalujokes/DM-REEL-LEARNINGS.md.

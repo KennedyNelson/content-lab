@@ -9,3 +9,5 @@
 - Faceless by default; characters when a story or banter needs them (Kalu and Battery for rage bait). Motion graphics on a clean canvas (studio/styles-pack, HyperFrames, Remotion). Pick the style per video from the whole library.
 - Voices: ../VOICES.md, expressive with real emotion; warm clear voice for pure knowledge reels, distinct young-friend voices for banter. SFX only from ../../sfx_library.
 - Log posts in ../../PUBLISHED.md (account: Professor Kaalu). No reference reels yet: when the owner sends some, study once and write lessons into STYLE-SHEET.md.
+
+- Account split (2026-11-29): this account is informational only. Pure joke, crude or embarrassing-scenario comedy belongs to kalujokes. Use every installed graphics tool where it helps (Remotion, HyperFrames, styles-pack, effects). Voices at max emotion (../VOICES.md). Engineer-and-AI chats work here when they carry real knowledge.

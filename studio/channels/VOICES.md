@@ -29,3 +29,6 @@ The voice is the most important part of every video. It must sound like a real p
 - Credits: plan has 150,000 characters (144,065 left on 2026-11-28). Aim to use the monthly allowance fully on real content (more reels, extra variants, second takes); do not burn it on junk tests. Unconfirmed whether it resets monthly; check get_account regularly.
 - Tests: keep test audio SHORT (one line, under about 120 characters, one voice) so no credits are wasted.
 - Downloads need app.aiawaaz.io allowed in the environment's network settings (allowed for the chat session on 2026-11-28; the daily task environment needs it too).
+
+## Use AI Awaaz to the fullest (owner, 2026-11-29)
+AI Awaaz replaced ElevenLabs everywhere. Always use the newest, most expressive V3 voices at maximum expression and maximum emotion: tags on every line, loud/whisper/pause contrasts inside one reel, real breaths, cracks and laughs, a different voice per character. Spend the monthly characters on real content and extra takes, not junk tests.
