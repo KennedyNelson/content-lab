@@ -1,0 +1,16 @@
+// Look library for Kalu and Battery. RULE (owner 2026-11-29): change hair style, outfit colours and body shape EVERY reel.
+// Fixed identity only: Kalu = dark brown skin; Battery = spectacles. Pick a look not used in the last reels and log it in PUBLISHED.md.
+export const KALU_LOOKS = [
+  { name: 'mohawk-orange-tank', hair: 'mohawk', hairFill: '#15110f', body: '#F28C28', tw: 62, torso: 235, legH: 290, r: 118, shoe: '#222' },
+  { name: 'buzz-red-hoodie', hair: 'buzz', hairFill: '#15110f', body: '#C93A3A', tw: 70, torso: 220, legH: 280, r: 124, shoe: '#F4EFE3' },
+  { name: 'spiky-teal-tee', hair: 'spiky', hairFill: '#15110f', body: '#2BA6A0', tw: 58, torso: 240, legH: 300, r: 116, shoe: '#222' },
+  { name: 'afro-yellow-tee', hair: 'afro', hairFill: '#15110f', body: '#F2C230', tw: 60, torso: 230, legH: 300, r: 120, shoe: '#7A4B2A' },
+  { name: 'bun-purple-tee', hair: 'bun', hairFill: '#15110f', body: '#7A4FC9', tw: 56, torso: 235, legH: 310, r: 114, shoe: '#F4EFE3' },
+];
+export const BATTERY_LOOKS = [ // always spectacles
+  { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },
+  { name: 'quiff-green-tee', hair: 'quiff', hairFill: '#E8772E', body: '#2e9a6a', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },
+  { name: 'part-navy-shirt', hair: 'part', hairFill: '#2A1D16', body: '#2B3F7A', tw: 52, torso: 230, legH: 310, r: 110, shoe: '#EDEDED', skin: '#EBC49A' },
+  { name: 'spiky-pink-tee', hair: 'spiky', hairFill: '#6B4A2B', body: '#E8607A', tw: 56, torso: 220, legH: 290, r: 114, shoe: '#F4EFE3', skin: '#F2C9A5' },
+  { name: 'buzz-grey-hoodie', hair: 'buzz', hairFill: '#2A1D16', body: '#7B8794', tw: 66, torso: 215, legH: 280, r: 118, shoe: '#222', skin: '#E8B98F' },
+];

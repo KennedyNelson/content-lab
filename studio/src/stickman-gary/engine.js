@@ -55,6 +55,11 @@ export function face(o){
   if(hair==='quiff'){const f=o.hairFill||'#E8772E';shape([[-r*.92,-r*.3],[-r*.9,-r*.86],[-r*.3,-r*1.2],[r*.5,-r*1.5],[r*1.3,-r*1.34],[r*.9,-r*.95],[r*.98,-r*.42],[r*.4,-r*.74],[-r*.3,-r*.68]],f,lw,INK,2*ha)}
   if(hair==='afro'){const f=o.hairFill||'#3a2a22';for(let i=0;i<12;i++){const a=3.3+i/11*2.85;oval(Math.cos(a)*r*.92,Math.sin(a)*r*1.05,r*.34,r*.32,f,lw*.7,INK,1.6)}}
   if(hair==='part'){const f=o.hairFill||'#2A1D16';shape([[-r*.86,-r*.25],[-r*.95,-r*.8],[-r*.55,-r*1.12],[r*.1,-r*1.2],[r*.7,-r*1.08],[r*.98,-r*.7],[r*.9,-r*.3],[r*.6,-r*.72],[-r*.05,-r*.8],[-r*.4,-r*.62]],f,lw,INK,1.6*ha);line([[-r*.38,-r*1.12],[-r*.3,-r*.72]],lw*.5,'#5a463a',.6*ha)}
+  if(hair==='spiky'){const f=o.hairFill||'#15110f';const p=[[-r*.95,-r*.2],[-r*.98,-r*.75]];for(let i=0;i<7;i++){const x=-r*.9+i*r*.3;p.push([x-r*.05,-r*1.0]);p.push([x+r*.1,-r*(1.5+(i%2)*.25)])}p.push([r*.98,-r*.75],[r*.95,-r*.2],[r*.5,-r*.72],[-r*.5,-r*.72]);shape(p,f,lw,INK,1.4*ha)}
+  if(hair==='mohawk'){const f=o.hairFill||'#15110f';const p=[[-r*.25,-r*.95]];for(let i=0;i<5;i++){p.push([-r*.22+i*r*.11,-r*(1.5+(i%2)*.3)])}p.push([r*.3,-r*.95]);shape(p,f,lw,INK,1.4*ha);shape([[-r*.9,-r*.35],[-r*.8,-r*.75],[r*.8,-r*.75],[r*.9,-r*.35],[r*.5,-r*.6],[-r*.5,-r*.6]],f,lw*.6,INK,1*ha)}
+  if(hair==='buzz'){const f=o.hairFill||'#15110f';shape([[-r*.88,-r*.25],[-r*.92,-r*.72],[-r*.4,-r*1.05],[r*.4,-r*1.05],[r*.92,-r*.72],[r*.88,-r*.25],[r*.5,-r*.62],[-r*.5,-r*.62]],f,lw*.8,INK,1.2*ha)}
+  if(hair==='bun'){const f=o.hairFill||'#15110f';oval(0,-r*1.38,r*.36,r*.32,f,lw,INK,1.2*ha);shape([[-r*.92,-r*.25],[-r*.95,-r*.8],[-r*.4,-r*1.15],[r*.4,-r*1.15],[r*.95,-r*.8],[r*.92,-r*.25],[r*.5,-r*.68],[-r*.5,-r*.68]],f,lw,INK,1.4*ha)}
+  if(hair==='curly'){const f=o.hairFill||'#3a2a22';for(let i=0;i<9;i++){const a=3.5+i/8*2.5;oval(Math.cos(a)*r*.82,Math.sin(a)*r*.9-r*.1,r*.3,r*.28,f,lw*.7,INK,1.4*ha)}oval(0,-r*1.05,r*.55,r*.35,f,lw*.7,INK,1.2*ha)}
   const s=o.eye||1, b=r*.34*s, ey=-r*.2, ex2=r*.33*s*.98, lk=o.look||[0,0];
   if(o.eyes==='dots'){dot(-r*.3,ey,r*.075);dot(r*.3,ey,r*.075)}
   else if(o.eyes==='closed'){for(const q of[-1,1]){const X=q*r*.33;line([[X-r*.16,ey-r*.02],[X,ey+r*.06],[X+r*.16,ey-r*.02]],lw*.9,INK,.6)}}
