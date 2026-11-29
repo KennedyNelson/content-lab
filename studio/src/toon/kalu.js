@@ -1,3 +1,4 @@
+// RETIRED 2026-11-29 (owner): the old KALU CANON (fedora, sunglasses, black suit; Battery cream suit) is no longer used for new videos. Use src/stickman-gary/looks.js + engine.js man(). Kept only so old episodes still render.
 // KALU CANON (owner directive 2026-11-08): this is THE Kalu for every kaalujokes reel from now on.
 // Look = the café reel "World's shortest conversation ever" (Desi Goggle-Eye Toon, src/toon/kp.js). Do not redesign him per video.
 // Only change what the owner asks for. Settings and props vary; the character does not.

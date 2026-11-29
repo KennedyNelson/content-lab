@@ -1,0 +1,31 @@
+# STYLE SYSTEM: the shared look, motion and sound rules for ALL accounts (owner, 2026-11-29)
+Built during the Professor Kaalu space-jump reels (v1 to v3). Read with HOOK-BANK.md, HOOKS.md and VOICES.md. Account files may add rules but never undo these without the owner. YouTube (FunWithKen, kaizenken) and Instagram (professor-kaalu, kalujokes) all use it; where an account has its own tone (humour level, language) that stays separate.
+
+## 1. Characters (the old canon is RETIRED)
+- Kalu and Battery = the rigged 2D engine `studio/src/stickman-gary/engine.js` (`man()`, `walk()`, faces, puppet pivots), looks from `looks.js`. A DIFFERENT hair, outfit colour and body shape every video. Fixed identity only: Kalu dark brown skin, Battery two separate normal spectacle lenses.
+- NO fedora/sunglasses/black suit Kalu and NO cream-suit Battery (the old "KALU CANON", `src/toon/kalu.js`, `refs/kalu-canon`) and NO cut-out sprite sheet (`refs/characters`). Old text mentioning them is history.
+- Faceless is fine; supporting characters use the same engine. Emotion lives in face and body (brows, eyes, mouth, hop, lean, hands), matching the voice line; hold the pose 0.3 s after the line.
+
+## 2. Explainer look (signature, every explanation beat)
+- Code `studio/src/stickman-gary/explain.js`, spec `studio/channels/professor-kaalu/EXPLAINER-STYLE.md` (shared by all accounts), reference study `professor-kaalu/REFERENCES.md`.
+- Cream or dark board, popping text/elements in #334FB4 (chips), amber for the one wow number, coral/mint for wrong/right, clean minimal UI: tag, source line, progress bar, headline with `*key word*` chips, cards, bars, count-up number, rulers/dot-field diagrams, speaker-dot captions.
+- YouTube note: FunWithKen's "no on-screen counters or labels" means no decorative clutter; numbers, rulers and bars that TEACH the fact (explainer kit) are allowed and wanted. Relatable-comedy/dark/emotional reels stay clean (captions only).
+
+## 3. Motion graphics and effects
+- Real motion: a new shot or camera move every 1 to 3 s (push-ins, walk-ins, jumps, rigged characters, draw-on diagrams, count-ups, ruler travel). Never characters standing still with a tiny shake.
+- CALM MOTION (owner 2026-11-29): background drift max ~420 px/s, camera zoom max ~6 %/s, shake max ~4 px, no streak fields, no rushing clouds, no strobing. "Fast" must feel exciting, never unpleasant.
+- CLEAN SCREEN: no sound-word bursts, banners, stickers or decoration; only word-synced captions and teaching diagrams.
+- Captions: English on screen; highlight ONLY 1 to 2 truly important words per line (numbers, the key claim), never filler.
+- Tools/libraries: engine + explain.js first; styles-pack, Remotion, HyperFrames, effects (`studio/EFFECTS-GUIDE.md`, `MOTION-GUIDE.md`) where they help. Pick the animation style per idea from `studio/STYLE-LIBRARY.md` (Comic Art, Chalkboard, Glow Sketch, Flat Vector, Pixel, Isometric, Whiteboard, etc.), repeats allowed, vary the world/setting every video.
+- Facts shown on screen: use real sourced figures; derived numbers labelled (e.g. "~900" airliner is approximate).
+
+## 4. Hooks and tonality
+- Open with a hook from `HOOK-BANK.md` matched to the scenario (rotate, log it), then the payoff must deliver it. Deliver with the tonality note (V3 tags). Leave a clear 0.5 to 0.7 s silence after a spoken hook (a bare [pause] tag is trimmed by asm.py's CAP; insert real silence or raise CAP). End on the payoff: no extra gag scene that adds nothing.
+
+## 5. Voice and sound
+- AI Awaaz (ElevenLabs retired). V3 voices at max emotion, speed about 1.15 (owner liked Rudra's fast pace), a different fitting voice per character. Current picks for Kalu/Battery reels: Kalu = Rudra (platform:5322), Battery = Veer (platform:5333). Everyone-else voices: VOICES.md. Hindi lines: pure Hindi words (no English-accent words). Claude cannot hear audio; the owner judges tone.
+- NO baked-in background music (same bed on every video = AI slop). Export voice + light sfx only. Instagram: the owner adds a fitting track from Instagram's audio library when posting; Claude suggests 2 to 3 moods per reel or says "no audio". YouTube: upload with voice + sfx only (or no music); never one repeated bed on every Short; if music is wanted, pick a different fitting track per video and say so to the owner.
+- Length 20 to 25 s for explainer reels; Shorts may run to the length the idea needs but stay tight.
+
+## 6. Pipeline facts (engine episodes)
+- Episode folder `studio/episodes/<date>-<slug>/` with `asm.py` (audio assembler), `lines.json`, `raw/l1..lN.mp3`, `data/`. Render from `studio/src/stickman-gary` with `node render.mjs <epRoot> ep-<name> sheet|frames|video`; QA by contact sheet and loudness/silence envelope. Encode CRF 23 (Instagram) or the PROCESS.md settings (YouTube).

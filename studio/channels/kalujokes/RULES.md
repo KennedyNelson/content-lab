@@ -12,3 +12,4 @@
 
 - Account theme (2026-11-29): comedy only (relatable, dark, crude, embarrassing, spicy). Read DM-REEL-LEARNINGS.md. Creative invented-world stories are allowed. Voices at max emotion (../VOICES.md). Use all installed graphics tools where they help (STYLE-SHEET.md).
 - Hook-led reels (what-if, shocking claim, bold take) may open with a hook from ../HOOK-BANK.md and its tonality; relatable situation reels still start inside the scene (see HOOKS.md exception).
+- STYLE SYSTEM (2026-11-29): see ../STYLE-SYSTEM.md. The old Kalu canon (fedora/sunglasses/suit) and Battery's cream suit are retired for new reels (rigged engine + looks.js, new look every reel); the audio rule (no baked-in repeated background music; pick from Instagram's library at posting) and the hook bank apply here too.

@@ -1,3 +1,5 @@
+> **RETIRED 2026-11-29 (owner): the old 'KALU CANON' (Kalu in a black plaid fedora, sunglasses and black suit; Battery in a cream suit) and the old character sheet/sprites are NO LONGER USED for any new video on any account.** New Kalu/Battery = the rigged 2D engine (`src/stickman-gary/engine.js` man()+walk()) with a DIFFERENT look every video from `src/stickman-gary/looks.js` (change hair, outfit colours and body shape each reel; fixed identity only: Kalu dark brown skin, Battery two separate normal spectacle lenses). Hats, sunglasses or suits only as a one-off costume gag, never as the default. Old text below is history only. See `studio/channels/STYLE-SYSTEM.md`.
+
 ---
 name: "instagram-reels-studio"
 description: "Use for any Instagram Reel work for the Kaalu jokes account (kaalujokes): ideas, building, posting via Composio, and insights."

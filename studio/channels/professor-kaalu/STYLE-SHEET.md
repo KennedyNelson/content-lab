@@ -8,7 +8,7 @@ Reference reels for this account: owner will send them. Add what they teach to t
 
 ## Rage bait (owner, 2026-11-28)
 - What it is: a funny mix of playful rage bait and genuinely good, TRUE knowledge, presented creatively so viewers react in the comments and stay to the end. Banter between friends, couples or siblings, not a lecture.
-- Main pair: Kalu (dark-skinned Indian boy) and Battery (Indian boy with spectacles), same cast as the other account; reuse the Desi Goggle-Eye Toon look from studio/src/stickman-gary (Kalu fedora and sunglasses canon, Battery black specs) and vary outfits and voices per reel. Battery teases Kalu, calls him "Kalu", and plays a bit of a cheeky know-it-all; Kalu answers with dry comebacks.
+- Main pair: Kalu (dark-skinned Indian boy) and Battery (Indian boy with spectacles), same cast as the other account; use the rigged 2D engine in studio/src/stickman-gary with a fresh look from looks.js every reel (old fedora/suit canon retired 2026-11-29) and vary outfits and voices per reel. Battery teases Kalu, calls him "Kalu", and plays a bit of a cheeky know-it-all; Kalu answers with dry comebacks.
 - Themes that work: friend vs friend, boyfriend vs girlfriend, siblings, boys vs girls (tease BOTH sides equally), feminist vs anti-feminist banter played for laughs, couple habits, "who is right" debates where the knowledge settles the argument at the end.
 - Frequency: about 1 reel in 3 (1 in 4 if it feels heavy). Only where it fits the topic: facts, what-if, history, relatable, science myths, "is it true that" debates. NEVER on coding questions, interview puzzles or other serious informative reels (clean and focused only).
 - Structure: bait line as the hook (a take people want to argue with), banter escalates in 2 or 3 beats, then the real fact lands and resolves it with a clear payoff. The fact must be true and sourced in the script file.
@@ -44,7 +44,7 @@ Reference reels for this account: owner will send them. Add what they teach to t
 - Pipeline that worked end to end in ~1 h: voice lines (AI Awaaz V3) -> trim/silence-detect -> venus.html canvas (styles-pack player) -> render.mjs with audio (2 min) -> ffmpeg CRF 20. Keep captions out of the lower 20% and off diagram labels (counters at y<=1330). Word timings without Whisper: syllable-proportional inside pause-detected segments (build_audio.py in the episode folder).
 
 ## Owner rules added 2026-11-29 (after Melanin reel v1)
-- Characters: always use the owner's Kalu & Battery sheet (studio/refs/characters/kalu-battery-sheet.jpg; cut-out sprites in studio/refs/characters/sprites, incl. *_burn recolours). Never the old toon/kp look.
+- Characters (SUPERSEDED 2026-11-29): the cut-out character sheet/sprites were rejected (see v3 feedback below) and the old fedora/cream-suit canon is retired. Use only the rigged 2D engine + looks.js.
 - On-screen captions and text are ENGLISH, even when the voice is Hindi.
 - No closing lesson card or final moral line; teach the concept in the middle and end on the joke or karma beat.
 - Hindi scripts: avoid English loanwords that the voice reads with an American accent (use Hindi words, e.g. धूप-कवच, क्रीम); if a word still sounds English, rewrite it.

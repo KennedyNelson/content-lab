@@ -94,7 +94,10 @@ All ten are drawn entirely in code (canvas 2D, or three.js for the 3D ones): no 
 5. The owner's look-and-feel rules still apply: bright and readable unless the look is dark by design (Glow Sketch, Line-and-Dot, Chalkboard are dark-background styles; keep them clean and high-contrast, never murky), no extra on-screen info, voices plus light BGM only (no SFX unless asked), abrupt endings, dynamic shots per the channel skill, vary every video, log the style in `studio/PUBLISHED.md` and `studio/LOOKLOG.md`.
 6. Status: none of the 10 pack looks has been rendered for either channel yet. Check the first one carefully (frames, timing, captions) before sending it to the owner.
 
-### KALU CANON (owner directive 2026-11-08, applies to EVERY reel with Kalu)
+### KALU CANON (RETIRED 2026-11-29, history only; see the banner below)
+> **RETIRED 2026-11-29 (owner): the old 'KALU CANON' (Kalu in a black plaid fedora, sunglasses and black suit; Battery in a cream suit) and the old character sheet/sprites are NO LONGER USED for any new video on any account.** New Kalu/Battery = the rigged 2D engine (`src/stickman-gary/engine.js` man()+walk()) with a DIFFERENT look every video from `src/stickman-gary/looks.js` (change hair, outfit colours and body shape each reel; fixed identity only: Kalu dark brown skin, Battery two separate normal spectacle lenses). Hats, sunglasses or suits only as a one-off costume gag, never as the default. Old text below is history only. See `studio/channels/STYLE-SYSTEM.md`.
+
+(old text:)
 The Kalu from the café reel "World's shortest conversation ever" (instagram.com/reel/DfekaGGkcx2/) is the permanent main Kalu. Use this exact look and the Desi Goggle-Eye Toon animation style for him in every style and every reel; only settings, props and the other characters change.
 - Head: slightly curved square, never oval. Brown skin (#8A5536), light stubble.
 - Black plaid fedora (black crown and brim, dark-grey checks, lighter band). Black wayfarer sunglasses with two separate lenses and glints. Eyes are hidden, so act with brows, mouth and head tilt.
