@@ -15,3 +15,5 @@
 - STYLE SYSTEM (2026-11-29): see ../STYLE-SYSTEM.md. The old Kalu canon (fedora/sunglasses/suit) and Battery's cream suit are retired for new reels (rigged engine + looks.js, new look every reel); the audio rule (no baked-in repeated background music; pick from Instagram's library at posting) and the hook bank apply here too.
 - Camera and graphics (2026-11-29): moving frames, video graphics, SFX and motion graphics that support the idea; no default locked frame. Explanations use the Professor Kaalu style (EXPLAINER-STYLE.md).
 - Research (2026-11-29): no browser. Use PIPELINE.md step 0 (Composio scrapecreators, WebSearch, repo files).
+
+- SFX RULE (owner, 2026-11-29): EVERY Instagram reel (kalujokes and professor-kaalu) must use sound effects from studio/sfx_library: several well-timed ones per reel on reactions, punchlines, graphics and transitions (funnier, spicier). Never post an Instagram reel with no library SFX; log the SFX ids/names in PUBLISHED.md.

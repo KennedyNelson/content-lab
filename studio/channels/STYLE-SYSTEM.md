@@ -29,3 +29,5 @@ Built during the Professor Kaalu space-jump reels (v1 to v3). Read with HOOK-BAN
 
 ## 6. Pipeline facts (engine episodes)
 - Episode folder `studio/episodes/<date>-<slug>/` with `asm.py` (audio assembler), `lines.json`, `raw/l1..lN.mp3`, `data/`. Render from `studio/src/stickman-gary` with `node render.mjs <epRoot> ep-<name> sheet|frames|video`; QA by contact sheet and loudness/silence envelope. Encode CRF 23 (Instagram) or the PROCESS.md settings (YouTube).
+
+- SFX RULE (owner, 2026-11-29): EVERY Instagram reel (kalujokes and professor-kaalu) must use sound effects from studio/sfx_library: several well-timed ones per reel on reactions, punchlines, graphics and transitions (funnier, spicier). Never post an Instagram reel with no library SFX; log the SFX ids/names in PUBLISHED.md. (Applies to all Instagram accounts; QA gate: reject if the mix has no library SFX.)
