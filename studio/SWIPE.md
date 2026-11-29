@@ -39,3 +39,6 @@ Re-run in about a month. Sources: instagram.com profiles of the six accounts.
 
 ## 2026-11-29 addendum
 The owner's DM-saved reels (18) and 4 named references are analysed in channels/kalujokes/DM-REEL-LEARNINGS.md.
+
+## 2026-11-29 browserless pass (Composio scrapecreators, 6 accounts, latest 12 posts each)
+Outlier multiple = plays / account median. Findings feed the first Kalu reel: "friend who splits the bill with a calculator" (relatable-scenario lane, no hook, dry deadpan vs overreacting friend). Sources: instagram profiles of kp_animatess, wag_guy, haskit.insta, rufailanimater and others in FOLLOW-LIST.md. Confidence low (one pass).
