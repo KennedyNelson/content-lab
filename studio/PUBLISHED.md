@@ -129,3 +129,11 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - style: rigged stickman engine (ep-spacejump3.js), signature explainer kit (dark board, ruler, thin-air cards, bars, amber count-up), calm motion; Kalu = spiky teal tee, Battery = quiff green tee.
 - voices: AI Awaaz V3, Kalu = Rudra, Battery = Veer, speed 1.15. No background music baked in (owner adds from Instagram library; API post is voice + light sfx only).
 - length 22.7 s. Owner feedback applied: fewer caption highlights, pause after hook, ending gag cut.
+
+## 2026-11-29 | YouTube (account: FunWithKen YouTube) | Type 2 relatable comedy | "I Said Good Night to Claude. It Said It Back." https://www.youtube.com/watch?v=p0Ek-0ov7UE (public, cat 23, first run on the new pipeline, manual)
+- file 2026-11-29-good-night-claude.mp4; source studio/episodes/2026-11-29-gnight (ep-gnight.js, script.json)
+- idea: engineer (Battery) treats Claude like a girlfriend: says good night and waits for the reply; "did you miss me?" / "I don't experience time between chats..."; friend left him on read; Claude: "I never will." Hook: HOOK-BANK #7 (quiet, wide-eyed, 0.6 s pause).
+- style: rigged engine (engine.js + explain.js caption), night desk room, chat-screen inserts, no music, soft message pops only. Look: Battery curly-lilac-tee (looks.js BATTERY_LOOKS[0]).
+- voices: AI Awaaz V3 speed 1.15: Battery = Veer (platform:5333), Claude = Meera (platform:5319); no retakes
+- credits: 579 characters used (135,715 left)
+- pace: 25 s, 9 lines, 10 shots (wide, screen inserts, close-ups), cut on nearly every line. Research: web search (AI-girlfriend / chatbot-relationship memes trending). STT double-word check not run (silencedetect burst check only).
