@@ -4,11 +4,21 @@
   "description": "Shared animation libraries for all accounts (overlays inside Remotion/HyperFrames/HTML players)",
   "dependencies": {
     "@dimforge/rapier2d-compat": "^0.21.0",
+    "@remotion/captions": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/lottie": "^4.0.547",
+    "@remotion/media-utils": "^4.0.547",
+    "@remotion/motion-blur": "^4.0.547",
+    "@remotion/transitions": "^4.0.547",
     "animejs": "^4.5.0",
     "gsap": "^3.15.1",
+    "hyperframes": "^0.9.106",
     "lottie-web": "^5.13.0",
     "matter-js": "^0.20.0",
     "motion": "^14.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
     "tsparticles": "^4.6.0"
   }
 }
