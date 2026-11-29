@@ -11,3 +11,4 @@
 - When re-enabling the Kalu task (trig_01RDKUhE6z2cLNGnpEorBQ7H), first update its prompt paths: channels/instagram -> channels/kalujokes (folders were renamed to the account names on 2026-11-21).
 
 - Account theme (2026-11-29): comedy only (relatable, dark, crude, embarrassing, spicy). Read DM-REEL-LEARNINGS.md. Creative invented-world stories are allowed. Voices at max emotion (../VOICES.md). Use all installed graphics tools where they help (STYLE-SHEET.md).
+- Hook-led reels (what-if, shocking claim, bold take) may open with a hook from ../HOOK-BANK.md and its tonality; relatable situation reels still start inside the scene (see HOOKS.md exception).

@@ -11,3 +11,4 @@
 - Log posts in ../../PUBLISHED.md (account: Professor Kaalu). No reference reels yet: when the owner sends some, study once and write lessons into STYLE-SHEET.md.
 
 - Account split (2026-11-29): this account is informational only. Pure joke, crude or embarrassing-scenario comedy belongs to kalujokes. Use every installed graphics tool where it helps (Remotion, HyperFrames, styles-pack, effects). Voices at max emotion (../VOICES.md). Engineer-and-AI chats work here when they carry real knowledge.
+- Hooks: pick from ../HOOK-BANK.md (top 10 proven hooks + tonality) whenever the script allows, matched to scenario; rotate; deliver with the tonality note; log the hook in PUBLISHED.md.

@@ -1,5 +1,7 @@
 # Hook rule (owner, 2026-11-21): applies to FunWithKen YouTube and the new educational Instagram account (always). kaalujokes Instagram: OPTIONAL, see the exception below.
 
+**TOP 10 HOOK BANK (owner 2026-11-29): use HOOK-BANK.md for the proven hooks, which one fits which scenario, and how to say them (tonality). Use it on every account whenever the script allows; applies to YouTube Shorts, YouTube videos and Instagram.**
+
 **Exception, kaalujokes (owner correction 2026-11-21):** NOT a hard rule. Real-life relatable scenario reels (Kalu and his girlfriend, Kalu and Battery, call/phone chats, everyday situations) must NOT open with a hook line, because a hook gives away the ending and ruins the punchline. They start straight inside the situation. Hook-led reels (what-if, shocking claim) are still allowed on kaalujokes. Mix both, decided by the script: if announcing the joke up front would spoil the payoff, use no hook.
 
 The starting hook is the most important part of every video. It decides whether the viewer stays to the end. Write 5 candidate hooks per video and keep the strongest.

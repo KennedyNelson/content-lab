@@ -32,3 +32,6 @@ The voice is the most important part of every video. It must sound like a real p
 
 ## Use AI Awaaz to the fullest (owner, 2026-11-29)
 AI Awaaz replaced ElevenLabs everywhere. Always use the newest, most expressive V3 voices at maximum expression and maximum emotion: tags on every line, loud/whisper/pause contrasts inside one reel, real breaths, cracks and laughs, a different voice per character. Spend the monthly characters on real content and extra takes, not junk tests.
+
+## Tonality for hooks (2026-11-29)
+See HOOK-BANK.md: decide the hook's emotion first, write a tonality note in the script, map it to V3 tags (<soft>, <whisper>, <slow>, <emphasis>, <loud>, <build-intensity>, <decrease-intensity>, [pause], [breath], [sigh]). New V3 tags found 2026-11-29: <slow>, <fast>, <build-intensity> (enhance_for_v3 adds them).

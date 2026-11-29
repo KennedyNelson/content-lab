@@ -19,6 +19,7 @@ The single source of truth for all four accounts. Skills are thin pointers to th
 Each account folder has: STYLE-SHEET.md (how it looks/sounds, from approved work), RULES.md (current rules only), references/ (clips and contact sheets), plus HANDOFF.md / PROCESS.md / LEGACY-SKILL.md where they exist.
 
 ## Shared files
+- `HOOK-BANK.md` the 10 proven hooks + tonality guide, used on every account (YouTube Shorts, YouTube videos, Instagram).
 - `HOOKS.md` hook rule (mandatory on YouTube and Professor Kaalu, optional on kalujokes).
 - `VOICES.md` expressive realistic AI Awaaz V3 acting for all accounts.
 - `../design/` image/banner/flyer/pamphlet kit, `../MOTION-GUIDE.md` animation libraries; `../TOOLS.md` tools and install notes; `../EFFECTS-GUIDE.md` which video effect to use for which moment (talking-head edits and any account; pack in `../effects/`, licences in `../ASSETS.md`); `../TOOLKIT-FULL.md` the full animation toolkit text (style picker, build, voices, BGM) archived from the old skill; `../PUBLISHED.md` log of every post, name the account on each line; `../LEMO-INDEX.md`, `../STYLE-LIBRARY.md`, `../styles-pack/`, `../sfx_library/`, `../refs/`, `../src/`, `../episodes/`.
