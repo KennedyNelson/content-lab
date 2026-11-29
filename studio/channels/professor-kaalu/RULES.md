@@ -17,3 +17,4 @@
 - CAPTION HIGHLIGHTS: highlight only the 1-2 truly important words per line (numbers, the key claim). Never highlight filler or whole phrases.
 - HOOK PAUSE: leave a clear 0.5-0.7 s silence after a spoken hook before the payoff (a [pause] tag alone gets trimmed by asm.py's CAP; insert real silence or raise CAP).
 - No gag/extra scene after the payoff number if it adds nothing; end on the payoff.
+- MUSIC (owner 2026-11-29): the owner confirmed a varied, fitting track per reel from Instagram's audio library, quiet enough never to take focus from the video (no lyrics, under the voice); Claude recommends moods per reel. Details ../STYLE-SYSTEM.md section 5.
