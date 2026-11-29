@@ -1,0 +1,15 @@
+# kalujokes pipeline (Kis Kadar Kaali) - flow and topic choice (owner-confirmed 2026-11-29)
+Account job: comedy only (relatable, dark, crude, embarrassing, spicy masaledar). Informational reels go to Professor Kaalu.
+
+## 0. Research BEFORE any topic (mandatory, never skip)
+1. Read the evidence already in the repo: DM-REEL-LEARNINGS.md, DM-REELS-BATCH2-LEARNINGS.md, ../../SWIPE.md, ../../PUBLISHED.md (what we already made).
+2. Read the accounts kis_kadar_kaali follows and the reference reels the owner gave (kirahy_mation, kp_animatess, wag_guy, local__guyy, tillugentlemen, zackvdesi, nikhiltoonz, craftee_films etc.). Use the skill reels-niche-research (outlier multiple = views / that account's own median; above 3x is a signal). Needs the owner's logged-in Chrome with the owner present: run it monthly, and save findings to SWIPE.md. Daily runs use the saved findings; if public data is needed without Chrome, use Composio scrapecreators.
+3. Check what is trending now (WebSearch, current month) only for hooks and situations, not to copy videos.
+4. Never use an idea already in PUBLISHED.md; never copy a script, voice or shot.
+
+## 1. Topic choice
+Pick one of four lanes, not the same lane twice in a row: (a) embarrassing real-life scenario (no hook), (b) dark/absurd premise, (c) invented-world story with an emotional or ironic ending (hook allowed), (d) friend/engineer/AI chat.
+Pass test: a viewer would send it to a specific friend within 5 seconds; the whole joke is clear in one second; limits in LEGACY-SKILL section on humour limits hold. Write the opening line and the last beat first; if the last beat is weak, drop the topic. Tell the owner the research behind the pick in two lines (which reels or pattern it came from).
+
+## 2. Build
+Script (natural Hinglish/English, owner's wording wins if he gave the idea) -> audio first with AI Awaaz V3, max-emotion tags, per-line files (../VOICES.md) -> choose camera grammar (locked frame for one-beat, fast cuts for story) and a style from the whole library plus graphics tools (STYLE-SHEET.md, ../../TOOLS.md) -> render -> QA (frames, duplicated words, SFX only from sfx_library) -> caption (2-5 words + 5 hashtags) -> post only per RULES.md -> log in ../../PUBLISHED.md with style and voices used.
