@@ -50,3 +50,5 @@ Reference reels for this account: owner will send them. Add what they teach to t
 - Hindi scripts: avoid English loanwords that the voice reads with an American accent (use Hindi words, e.g. धूप-कवच, क्रीम); if a word still sounds English, rewrite it.
 - Length: 25 to 30 seconds.
 - Change the animation style per reel from the library (Comic Art, Pixel Art, Chalkboard, Glow Sketch, PS2, Flat Vector, etc.), choosing the best fit for the script. v2 Melanin = Comic Art (ep-melanin2.js).
+- (2026-11-29, v2 feedback) A reel must have real MOTION GRAPHICS: shots change every 1 to 3 s with camera push-ins, whip-pans, travel/walk-ins, jumps, thrown props, animated diagrams. Characters standing still with a tiny shake is rejected. Sprite puppets are fine only if animated this way (ep-melanin3.js is the reference); otherwise drop the sheet and use a library style.
+- Target 20 to 25 s. Hindi dialogue uses pure Hindi words (no English loanwords) to keep an Indian accent; both boys must sound Indian.
