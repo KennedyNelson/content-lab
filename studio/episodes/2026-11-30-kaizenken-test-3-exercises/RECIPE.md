@@ -1,0 +1,8 @@
+# kaizenKen test edit, 2026-11-30 (no raw footage committed)
+Source: owner phone clip 478x850, 24 fps, 74 s (WhatsApp, low res). Output: 39.4 s, 1080x1920, 30 fps, -13.7 LUFS, no music.
+1. Intake: ffmpeg to 30 fps CFR working copy. Transcript: tools/stt.py (Whisper, only first 30 s) + tools/words_sherpa.py (timing). Misheard words fixed by hand (elite level, bodyweight squats) after cross-checking 6 s windows.
+2. Cut: build_edit.py keeps 6 spans (hook, 9-5 credibility, no-gym line, three exercises, basics, close); drops the repeated line and long pauses. Alternating punch-ins 100/109/100/112/100/109 % hide the jump cuts.
+3. Look: footage graded with ffmpeg (eq, colour balance, light grain, NO vignette: it made the face muddy), placed in a rounded 676x1202 card on a navy gradient so graphics never cover the face.
+4. Remotion composition (remotion/): headline chips (Anton, one key-word chip), 2-word word-synced captions below the card (Inter 800, active word in blue chip), board cutaway 22.95-29.75 s (three exercise cards built on the spoken words, amber "3"), top progress bar.
+5. Sound: voice cleaned (highpass, afftdn, compressor), quiet SFX from effects/scripts/sfx.py (pops on chips, ticks on cards, two whooshes on the board), loudnorm -14 LUFS. No music (owner adds).
+Lessons: the 55-effect pack (pop-word, checklist, headline-box, tape-label, huge-strike) assumes a smaller face with headroom; on this tight selfie framing hair and face covered them. Use it when the speaker is framed waist-up, or put the footage in a card first. sfx_library is meme sounds: unsuitable for motivational videos.
