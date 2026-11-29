@@ -6,7 +6,7 @@ Built during the Professor Kaalu space-jump reels (v1 to v3). Read with HOOK-BAN
 - NO fedora/sunglasses/black suit Kalu and NO cream-suit Battery (the old "KALU CANON", `src/toon/kalu.js`, `refs/kalu-canon`) and NO cut-out sprite sheet (`refs/characters`). Old text mentioning them is history.
 - Faceless is fine; supporting characters use the same engine. Emotion lives in face and body (brows, eyes, mouth, hop, lean, hands), matching the voice line; hold the pose 0.3 s after the line.
 
-## 2. Explainer look (signature, every explanation beat)
+## 2. Explainer look (signature, every explanation beat, on EVERY account incl. YouTube; index for YouTube: funwithken/PROFESSOR-KAALU-LIBRARY.md)
 - Code `studio/src/stickman-gary/explain.js`, spec `studio/channels/professor-kaalu/EXPLAINER-STYLE.md` (shared by all accounts), reference study `professor-kaalu/REFERENCES.md`.
 - Cream or dark board, popping text/elements in #334FB4 (chips), amber for the one wow number, coral/mint for wrong/right, clean minimal UI: tag, source line, progress bar, headline with `*key word*` chips, cards, bars, count-up number, rulers/dot-field diagrams, speaker-dot captions.
 - YouTube note: FunWithKen's "no on-screen counters or labels" means no decorative clutter; numbers, rulers and bars that TEACH the fact (explainer kit) are allowed and wanted. Relatable-comedy/dark/emotional reels stay clean (captions only).
