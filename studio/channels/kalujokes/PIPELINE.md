@@ -13,3 +13,9 @@ Pass test: a viewer would send it to a specific friend within 5 seconds; the who
 
 ## 2. Build
 Script (natural Hinglish/English, owner's wording wins if he gave the idea) -> audio first with AI Awaaz V3, max-emotion tags, per-line files (../VOICES.md) -> choose camera grammar (locked frame for one-beat, fast cuts for story) and a style from the whole library plus graphics tools (STYLE-SHEET.md, ../../TOOLS.md) -> render -> QA (frames, duplicated words, SFX only from sfx_library) -> caption (2-5 words + 5 hashtags) -> post only per RULES.md -> log in ../../PUBLISHED.md with style and voices used.
+
+## Mandatory read-first list (added 2026-11-29, every run)
+1. channels/STYLE-SYSTEM.md (incl. section 7 common toolbox) and STYLE-LIBRARY.md: pick the animation style per idea from the whole library.
+2. refs/REFERENCE-MAP.md protocol: open the 2 to 3 closest reference entries and sheets for the chosen lane; state "refs used" in the plan and the report.
+3. channels/VOICES.md ACTING PROTOCOL v2: a direction per line, at least 2 acting devices on every line, fillers/stumbles, hand-edit enhance_for_v3, two takes for key lines.
+4. SFX: several library SFX per reel are required (QA gate).
