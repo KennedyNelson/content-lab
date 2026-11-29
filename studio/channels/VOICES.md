@@ -2,7 +2,7 @@
 The voice is the most important part of every video. It must sound like a real person, with the emotion inside the voice itself, never a flat read.
 
 ## Engine and settings
-- AI Awaaz only (MCP server `aiawaaz`), V3 voices, speed 1.2, one file per line per character. ElevenLabs is retired everywhere (owner, 2026-11-28). Full toolkit: `studio/TOOLKIT-FULL.md` section "Voice toolkit: AI Awaaz".
+- AI Awaaz only (MCP server `aiawaaz`), V3 voices, speed 1.15 to 1.2 (1.15 is the current default, owner liked Rudra at that pace), one file per line per character. ElevenLabs is retired everywhere (owner, 2026-11-28). Full toolkit: `studio/TOOLKIT-FULL.md` section "Voice toolkit: AI Awaaz".
 - Normal pitch by default (owner rule). Deep or girlish only if the script needs it.
 
 ## Acting inside the voice (use to the max)
