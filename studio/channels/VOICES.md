@@ -39,3 +39,14 @@ See HOOK-BANK.md: decide the hook's emotion first, write a tonality note in the 
 
 ## Owner picks (2026-11-29, Professor Kaalu)
 - Kalu = Rudra (V3, platform:5322), Battery = Veer (V3, platform:5333). Owner likes Rudra's fast, nice delivery: keep speed 1.15 with these voices. Reel v3 hook used: HOOK-BANK #1 (tone: soft secret, then loud payoff).
+
+## ACTING PROTOCOL v2 (owner, 2026-11-29: "dialogues lack emotion; must feel like a real human")
+The first Kalu reel had tags on only 4 of 9 lines and flat plain sentences. That is below the bar. From now on:
+1. Write a one-line DIRECTION per line before generating (emotion + intensity 1-5 + physical state: tired, smug, panicked, holding a laugh, fake calm). Put it in lines.json as a third field; log it.
+2. EVERY line carries at least 2 acting devices, never the same pattern twice in a row: opening breath/sigh/chuckle, a mid-line [pause] or trailing "...", <emphasis>/<loud> on the key word, <soft>/<whisper> for aside or shame, <decrease-intensity> for a deadpan fade.
+3. Write like speech, not like a script: fillers (अरे, हम्म, ओह, मतलब, यार), false starts ("मैं... मैं बोल रहा था"), repeated words for shock ("छह? छह पैसे?"), interruptions with em-dash, a laugh that breaks a word. Short beats, broken grammar.
+4. Contrast inside the reel: at least one loud/peak line, one quiet/murmur line, one pause of 0.3 to 0.6 s before the punchline. Deadpan characters get dry low-intensity delivery with one crack; excitable characters get big swings.
+5. Start from `enhance_for_v3` (free) then HAND-EDIT: add the missing breaths/fillers and move tags to where the feeling shifts. Never ship its output untouched.
+6. Key lines (hook, punchline, reaction): generate 2 takes with different tag placement, keep the one whose loudness envelope has more dynamic range and no hitch; the other is the fallback. Budget is ample (130K characters).
+7. Mix: keep natural dynamics (light compression only), no over-trimming of breaths (CAP at least 0.16 s for inner pauses), speed 1.15 except tense/sad lines (1.0 to 1.1). Leave 0.4 to 0.7 s before the punchline.
+8. Claude cannot hear: QA by envelope dynamic range (loud/quiet ratio per line), length vs text, and silencedetect; flag in the report which lines the owner should judge by ear.

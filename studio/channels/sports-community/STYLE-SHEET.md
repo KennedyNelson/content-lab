@@ -18,3 +18,6 @@ Core idea: "No team? No problem. Just show up." Free, open to everyone, any leve
 
 ## Approved / rejected
 (none yet: add each owner decision here in the same session)
+
+## Common toolbox (all accounts share it)
+Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.

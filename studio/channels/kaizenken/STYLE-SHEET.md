@@ -21,3 +21,6 @@ Sources: professor-kaalu/REFERENCES.md (7 reels: clean boards, calf-workout resu
 10. Always draft low-res first, check a contact sheet at 1-s intervals plus loudness, then export the final.
 
 Limit to remember: Instagram cannot be downloaded from the workspace, so references are studied from transcripts, captions and numbers, not frame by frame. If the owner wants frame-level study, send the reel files or screen recordings.
+
+## Common toolbox (all accounts share it)
+Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.

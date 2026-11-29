@@ -18,3 +18,6 @@ Every video needs a strong opening hook in the first second. See ../HOOKS.md. Te
 - Animation style chosen per idea from studio/STYLE-LIBRARY.md plus the engine; effects and motion rules in STYLE-SYSTEM.md section 3 (calm motion, shot change every 1-3 s).
 - Hooks: HOOK-BANK.md with tonality; pause after the hook; end on the payoff. Captions highlight only important words.
 - Sound: voice + light sfx, no baked background music; AI Awaaz V3 about 1.15.
+
+## Common toolbox (all accounts share it)
+Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.

@@ -51,3 +51,6 @@ System: alternating warm-paper light slides (model cut-outs, legs fade out) and 
 
 ## Discipline ad set v2: charcoal spotlight (2026-11-22, owner direction)
 Owner rejected oversized feature numerals (95/5, 210 GSM) and the logo lockup (logo + name + tagline) used as a small image. New rules: use ONLY the antler mark (assets/logo-antlers-white.png) wherever a logo appears; features are small, refined type, never huge. Concept: charcoal studio surface with a spotlight on the model and product, sleek feature grid below (hairline rules, DM Sans 30/22 px), antler top-centre, price + site footer. Three images: front (000, all four USPs), back (017, print + lightweight), 3/4 (004, blend + fabric, occasions, price).
+
+## Common toolbox (all accounts share it)
+Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.

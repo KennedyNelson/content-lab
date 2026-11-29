@@ -43,3 +43,6 @@ kirahy_mation, local__guyy, animation__world1, wag_guy, _tushtoonz, rcccreator.d
 Not a hard rule. Real-life relatable scenario reels (Kalu and girlfriend, Kalu and Battery, phone calls, everyday situations) must have NO opening hook line, since it spoils the ending; start directly in the situation. Reels built on a what-if, shocking claim or puzzle may open with a hook. Mix both; choose per script. See ../HOOKS.md.
 
 - SFX RULE (owner, 2026-11-29): EVERY Kalu (kalujokes / Kis Kadar Kaali) reel must use several well-timed sound effects from studio/sfx_library (reactions, punchlines, graphics, transitions): funnier and spicier. Never post a Kalu reel with no library SFX; log the SFX in PUBLISHED.md. Professor Kaalu is NOT bound by this: use SFX there only when required and appropriate.
+
+## Common toolbox (all accounts share it)
+Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.

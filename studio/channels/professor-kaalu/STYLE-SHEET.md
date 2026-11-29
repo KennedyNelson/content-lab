@@ -71,3 +71,6 @@ Hook line "What if ...?" in the first second; then show what would actually happ
 ## Audio and captions (owner 2026-11-29)
 - No background music baked into the file; audio is picked from Instagram's library when posting (or none). Voices: Kalu=Rudra, Battery=Veer, speed 1.15.
 - Caption chips only on important words (numbers, the key claim). Pause 0.5-0.7 s after the hook. End on the payoff, no extra scenes.
+
+## Common toolbox (all accounts share it)
+Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.
