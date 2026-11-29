@@ -5,3 +5,4 @@ Always check these for animation style, creativity and relatability ideas before
 - Engineer/AI chats: ashutoshwithclaude, agentpoly
 - Live-action relatable (for situations and labels): smsforyouuuu, adiiii_xtty, mujtabakhantv, harrykontkan…, diliigang_, vis_ual_s, raghav.sharr…, udayokay_bye, lucky_comedy0
 The full follow list is not readable without a browser; the owner can paste more handles.
+- zackvdesi: added 2026-11-29 (see SWIPE.md, research/OPEN-VIDEO-MODELS-2026-11-29.md). Flat ~30-colour palette, limited animation holds, one-beat relatable gags, 9 to 18 s.

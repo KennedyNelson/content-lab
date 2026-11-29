@@ -42,3 +42,6 @@ The owner's DM-saved reels (18) and 4 named references are analysed in channels/
 
 ## 2026-11-29 browserless pass (Composio scrapecreators, 6 accounts, latest 12 posts each)
 Outlier multiple = plays / account median. Findings feed the first Kalu reel: "friend who splits the bill with a calculator" (relatable-scenario lane, no hook, dry deadpan vs overreacting friend). Sources: instagram profiles of kp_animatess, wag_guy, haskit.insta, rufailanimater and others in FOLLOW-LIST.md. Confidence low (one pass).
+
+## 2026-11-29 zackvdesi added (followed by owner)
+zackvdesi (2,083 followers, median 6K, hits 3.3M / 1.6M / 1.2M plays) analysed by Composio + frame stats: hits are locked or 3-4 cuts, flat ~30-colour palette, 24-46% held frames (limited animation), 9-18 s, relatable one-beat desi gags ("Friends in every group", "Lg gayi Gov job", "Chacha"). kp_animatess 47.9K: 14.8M / 4.8M / 2.5M plays on 13-19 s one-beat reels. Details: research/OPEN-VIDEO-MODELS-2026-11-29.md. Note: the mega-hit is nearly static, so motion is not the driver, concept and acting are.
