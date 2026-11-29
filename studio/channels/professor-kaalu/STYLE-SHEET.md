@@ -67,3 +67,7 @@ Hook line "What if ...?" in the first second; then show what would actually happ
 - EMOTION: the main characters' dialogue must carry real emotion in voice (V3 tags, delivery) and on the face. Raju (V2) cannot do tags: use a V3 Indian young-male voice for Battery when emotion is needed, or write emotion into punctuation and short lines for Raju.
 - Creative or impossible premises are welcome (a town where you get 1,000,000 steps) when the story pays off, ideally with an emotional or karma ending (Craftee references). We do not have to stay realistic.
 - The "what if all brakes fail" reel was rejected as boring and slow; do not reuse that topic.
+
+## Audio and captions (owner 2026-11-29)
+- No background music baked into the file; audio is picked from Instagram's library when posting (or none). Voices: Kalu=Rudra, Battery=Veer, speed 1.15.
+- Caption chips only on important words (numbers, the key claim). Pause 0.5-0.7 s after the hook. End on the payoff, no extra scenes.

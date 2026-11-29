@@ -58,15 +58,6 @@ function stairs() { // steps descending to the right from terrace edge
   for (let n = 0; n < 6; n++) { const x = TER.st0 + n * 130, y = FLOOR + n * 80; rect(x, y, 140, 1200, n % 2 ? '#B9A878' : '#C9B98A', 8, INK, 1.2); line([[x, y], [x + 130, y]], 8, INK, .6) }
   line([[TER.st0 + 10, FLOOR - 220], [TER.st0 + 760, FLOOR + 400]], 12, INK, 1); for (let n = 0; n < 4; n++) { const x = TER.st0 + 10 + n * 170, y = FLOOR - 220 + n * 160; line([[x, y], [x, y + 200]], 8, INK, .6) }
 }
-// ---------- silent ending gag: Battery freezes, then topples ----------
-function sceneEnd(t) {
-  const u = t - E[3]; c.save(); const z = 1.0; cam(lerp(560, 660, sm(pr(u, 0, 2.4))), 1040, z, 0, Math.sin(u * 60) * (u > 2.3 && u < 2.5 ? 6 : 0), 0); terraceBG(t); stairs();
-  const f = pr(u, 1.2, 2.3), fall = f * f, shake = u < 1.2 ? Math.sin(u * 40) * 5 * pr(u, .3, 1) : 0;
-  puppet(KAL, kF({ mouth: u > 2.4 ? 'grin' : 'smile', brow: u > 2.4 ? .6 : -.3, eye: .9, look: [.8, 0] }), 330, FLOOR, .95, 0, { arms: u > 2.4 ? [[-60, 110, -80, 200], [70, 10, 100, -10]] : [[-110, 90, -20, 160], [110, 90, 20, 160]], lean: Math.sin(t * 3) * .012 });
-  puppet(BAT, bF({ mouth: u > 1.2 ? 'open' : 'wobble', open: .35, brow: u > 1.2 ? -.4 : 1, eye: u > 1.2 ? .45 : 1.3, pupil: u > 1.2 ? .55 : .18, look: [-.3, 0] }), 470 + shake, FLOOR, .95, fall * (Math.PI * .5), { arms: u < 1.2 ? [[-60, -30, -50, -220], [60, -30, 50, -220]] : [[-90, -20, -150, -150], [90, -20, 150, -150]], legs: [[-40, -150, -70, 0], [40, -150, 70, 0]] }, 0);
-  c.restore();
-}
-
 // ---------- scene 1: hook (calm) ----------
 const TJ = () => T[0] + (E[0] - T[0]) * .5;
 function capsule(x, y) { c.save(); c.translate(x, y); line([[-90, -250], [-30, -900]], 5, INK, .5); line([[90, -250], [30, -900]], 5, INK, .5); oval(0, -1250, 520, 380, '#EAF3FF', 8, INK, 1.6); rect(-200, -250, 400, 330, '#F2F4F8', 8, INK, 1.6); rect(-200, -250, 400, 70, '#E0463C', 8, INK, 1.2); oval(-60, -90, 60, 60, '#BFE4F5', 6, INK, 1); rect(120, -175, 110, 230, '#222831', 6, INK, 1); rect(200, 60, 120, 18, '#C8CDD6', 6, INK, 1); c.restore() }
@@ -137,9 +128,8 @@ export function draw(t) {
   if (t < T[1] - .05) sceneJump(t);
   else if (t < T[2] - .05) sceneBanter(t);
   else if (t < T[3] - .05) sceneHeight(t);
-  else if (t < E[3] + .05) sceneSpeed(t);
-  else sceneEnd(t);
-  const ln = L.find(l => t >= l.s - .05 && t <= l.e + .35); X.caption(groups, t, /(sound|faster|39|1,357|thin|fainted|34|50|stairs|Lies)/i, W, 1700, ln && ln.sp);
+  else sceneSpeed(t);
+  const ln = L.find(l => t >= l.s - .05 && t <= l.e + .35); X.caption(groups, t, /^(faster|39|thin|34|1,357)\b/i, W, 1700, ln && ln.sp);
   c.restore();
 }
 export const cues = [];

@@ -12,3 +12,8 @@
 
 - Account split (2026-11-29): this account is informational only. Pure joke, crude or embarrassing-scenario comedy belongs to kalujokes. Use every installed graphics tool where it helps (Remotion, HyperFrames, styles-pack, effects). Voices at max emotion (../VOICES.md). Engineer-and-AI chats work here when they carry real knowledge.
 - Hooks: pick from ../HOOK-BANK.md (top 10 proven hooks + tonality) whenever the script allows, matched to scenario; rotate; deliver with the tonality note; log the hook in PUBLISHED.md.
+
+- NO BAKED-IN BACKGROUND MUSIC (owner 2026-11-29): the same bed on every reel feels like AI slop. Export reels with voice + minimal sfx only (asm.py: no bgm). At posting time the owner adds the best-fitting track from Instagram's audio library; Claude names 2-3 suited tracks/moods per reel in the hand-off, or says "no audio needed". Never re-add the old "sneaky" bed.
+- CAPTION HIGHLIGHTS: highlight only the 1-2 truly important words per line (numbers, the key claim). Never highlight filler or whole phrases.
+- HOOK PAUSE: leave a clear 0.5-0.7 s silence after a spoken hook before the payoff (a [pause] tag alone gets trimmed by asm.py's CAP; insert real silence or raise CAP).
+- No gag/extra scene after the payoff number if it adds nothing; end on the payoff.

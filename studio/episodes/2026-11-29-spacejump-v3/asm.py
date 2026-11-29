@@ -3,10 +3,10 @@ import numpy as np, json, subprocess, re, sys
 from scipy.io import wavfile
 sys.path.insert(0,'../..'); import bgm
 SR=44100; L=json.load(open('lines.json'))
-CAP=[.14]*4
+CAP=[.7,.3,.3,.3]
 GAIN=[.09,.09,.09,.09]
 BEFORE=[.05,.15,.12,.12]
-TAIL=3.2
+TAIL=1.0
 BGM="sneaky"
 def tight(x,cap):
     h=int(.012*SR); e=np.convolve(np.abs(x),np.ones(h)/h,'same'); th=max(.012,e.max()*.05)
@@ -52,7 +52,7 @@ def thud(at,vol=.2):
     tt=np.arange(int(.25*SR))/SR; add(np.sin(2*np.pi*(120-60*tt/0.25)*tt)*np.exp(-tt*16),at,vol)
 whoosh(.05,.4,.05)
 whoosh(T[0]['start']+1.9,.5,.08)
-whoosh(T[2]['start']+2.2,.5,.08); whoosh(T[3]['start']-.1,.4,.06); thud(T[3]['end']+2.3,.22)
+whoosh(T[2]['start']+2.2,.5,.08); whoosh(T[3]['start']-.1,.4,.06)
 for s,y,sp in segs: i0=int(s*SR); v[i0:i0+len(y)]+=y
 v=v/np.abs(v).max()*.89
 n30=int(DUR*30)+1; env={k:[0]*n30 for k in ('k','b','n')}
@@ -62,7 +62,7 @@ for s,y,sp in segs:
     for j,val in enumerate(m):
         idx=int(s*30)+j
         if idx<n30: env[sp][idx]=round(float(np.clip(val/top,0,1)),3)
-b=bgm.make(BGM,DUR)[:N]; b=np.pad(b,(0,N-len(b)))
+b=np.zeros(N)  # NO baked-in background music (owner 2026-11-29): audio is added at posting time from Instagram's library
 duck=np.convolve((np.abs(v)>.02).astype(float),np.ones(int(.25*SR))/int(.25*SR),'same')
 bedgain=.13-.055*np.clip(duck*3,0,1)
 mix=np.clip(v+sfx+b*bedgain,-1,1); mix=mix/max(1,np.abs(mix).max()*1.02)

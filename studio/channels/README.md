@@ -28,3 +28,6 @@ Each account folder has: STYLE-SHEET.md (how it looks/sounds, from approved work
 Scheduled task prompt (one page) -> clone this repo -> read the account folder + HOOKS.md + VOICES.md -> research -> script -> audio first -> picture -> QA -> post with that account's ID -> log in PUBLISHED.md -> report. Skills are short pointers; where an old skill text or LEGACY-SKILL.md disagrees with a file here, the files here win.
 Rule: when the owner approves or rejects something, update that account's STYLE-SHEET.md in the same session. A newer owner note beats an older line; delete the older line.
 Safety: every Instagram post names the exact ig_user_id of its account (Professor Kaalu is Composio's default account, so never rely on the default) and checks the returned username afterwards.
+
+
+**Audio rule (owner 2026-11-29):** no baked-in background music on any reel. Voice + minimal sfx only; the owner adds a fitting track from Instagram's audio library when posting (or leaves it silent).
