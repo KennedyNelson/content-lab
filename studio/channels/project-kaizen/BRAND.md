@@ -12,7 +12,10 @@
 - Products and labels: see PRODUCTS.md. Garment facts common to the lines: unisex, regular fit, XS to XXL, 95% cotton 5% elastane (sleeveless, 220 GSM) with 1x1 white rib, made in India, woven brand label, DTF care sticker, black poly bag, hang tag with QR.
 - Contact/print details for flyers (phone, address, QR to the site): owner to provide; generate any QR only from the real URL.
 
-## Brand-name style in the Discipline ads (owner confirmed 2026-11-29: THIS is the brand name styling he wants)
+## Brand-name style = HEADLINE AD HEADER (owner confirmed 2026-11-29 from d_headline.png: THIS is the one he wants for the brand name)
+DM Sans SemiBold (600), optical size 13.6, ALL CAPS, tracking +400/1000 em (12 px at 30 px), kerning off, warm white #F5F2EC; sub-line FOR SPORTS · GYM · CASUAL · EVERY OCCASION in weight 500, tracking +250. Artwork: assets/brand-wordmark/HEADER-PROJECT-KAIZEN-*.svg/.pdf, spec PROJECT-KAIZEN-header-spec.png.
+
+## Other brand-name style in the Discipline ads (footer URL text)
 DM Sans Medium (500), optical size 14, ALL CAPS, tracking +269/1000 em (7 px at 26 px), kerning off; web address written as one word PROJECTKAIZEN.IN. Poster ad: weight 600, tracking +208; offer badge: weight 700, tracking +250. Outlined artwork (ADSTYLE-*.svg/.pdf) and spec sheet PROJECT-KAIZEN-adstyle-spec.png are in assets/brand-wordmark/. DM Sans is free (OFL).
 
 ## Label lettering (from the techpack, 2026-11-29; the slab wordmark in the logo and woven label, not the ad text style)
