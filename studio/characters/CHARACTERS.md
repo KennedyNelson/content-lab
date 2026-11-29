@@ -1,4 +1,4 @@
-# Kalu & Battery — canon (from kalu-battery-canon-sheet.png)
+# Kalu & Battery — OLD canon (RETIRED 2026-11-29; use studio/channels/STYLE-SYSTEM.md and looks.js)
 Vector rebuild: `vector/` (lib.js, chars.js, body.js; open sheet.html to render, r.js = Playwright screenshot).
 - Proportions: chibi, ~3.5 heads. Soft skin shade on one side, thin dark outline. No freckles, no text on clothes.
 - Kalu: dark brown skin (#5E3A24), wavy black mullet with faded sides, closed friendly smile, black sleeveless tee, black wide-leg trackpants with white side stripes, black sneakers with white soles.
