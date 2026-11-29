@@ -12,5 +12,8 @@
 - Products and labels: see PRODUCTS.md. Garment facts common to the lines: unisex, regular fit, XS to XXL, 95% cotton 5% elastane (sleeveless, 220 GSM) with 1x1 white rib, made in India, woven brand label, DTF care sticker, black poly bag, hang tag with QR.
 - Contact/print details for flyers (phone, address, QR to the site): owner to provide; generate any QR only from the real URL.
 
-## Brand-name lettering (from the techpack, 2026-11-29)
+## Brand-name style in the Discipline ads (owner confirmed 2026-11-29: THIS is the brand name styling he wants)
+DM Sans Medium (500), optical size 14, ALL CAPS, tracking +269/1000 em (7 px at 26 px), kerning off; web address written as one word PROJECTKAIZEN.IN. Poster ad: weight 600, tracking +208; offer badge: weight 700, tracking +250. Outlined artwork (ADSTYLE-*.svg/.pdf) and spec sheet PROJECT-KAIZEN-adstyle-spec.png are in assets/brand-wordmark/. DM Sans is free (OFL).
+
+## Label lettering (from the techpack, 2026-11-29; the slab wordmark in the logo and woven label, not the ad text style)
 "PROJECT KAIZEN" label lettering is Famous College (7NTypes), all caps, horizontal scale 74% (51.3 pt wide on 69.25 pt tall), tracking 0, kerning P|R -7.3, O|J +16.5, J|E +9.1 (1/1000 em). Techpack page headings use Arial Black. Outlined manufacturer artwork (SVG, PDF, PNG) and a spec sheet are in assets/brand-wordmark/. Check the Famous College commercial licence before using the font file itself; artwork is outlined.
