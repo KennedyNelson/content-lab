@@ -7,3 +7,6 @@
 - STYLE SYSTEM (owner 2026-11-29): every video follows ../STYLE-SYSTEM.md: rigged-engine characters with a fresh look each video (old fedora/suit Kalu and cream-suit Battery RETIRED), signature explainer look for knowledge beats (professor-kaalu/EXPLAINER-STYLE.md, src/stickman-gary/explain.js), calm real motion graphics, clean screen, captions highlight only 1-2 key words, hook from HOOK-BANK.md with a 0.5-0.7 s pause after it, end on the payoff, AI Awaaz V3 at about 1.15 (Kalu=Rudra, Battery=Veer when they appear), NO baked-in background music (never the same bed on every Short).
 - MUSIC (owner 2026-11-29): a different fitting track per Short from the YouTube Audio Library at posting time, always quiet, never competing with the voice or the video's focus; or none. Details STYLE-SYSTEM.md section 5.
 - EXPLANATION BOARDS (owner 2026-11-29): any concept explained on a board MUST use the Professor Kaalu explainer system: see PROFESSOR-KAALU-LIBRARY.md (style sheets mirrored here, plus code, sfx and tools index).
+
+## Animate skills (owner 2026-11-30)
+studio/skills/animate-skills (graph, map-route, minimal-graphics, stick-figure) are available as extra styles for informational Shorts when this channel runs. Read studio/skills/animate-skills/README.md first. Rotate styles.

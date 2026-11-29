@@ -20,3 +20,6 @@
 - MUSIC (owner 2026-11-29): the owner confirmed a varied, fitting track per reel from Instagram's audio library, quiet enough never to take focus from the video (no lyrics, under the voice); Claude recommends moods per reel. Details ../STYLE-SYSTEM.md section 5.
 
 - SFX (owner, 2026-11-29): the library-SFX-in-every-reel rule applies to Kalu only. Professor Kaalu uses sound effects only when required and appropriate.
+
+## Animate skills (owner 2026-11-30)
+Besides the common toolbox, use studio/skills/animate-skills (graph, map-route, minimal-graphics, stick-figure) for fact, stats, geography and explainer reels. Read studio/skills/animate-skills/README.md first (install line, rules). Rotate with other styles; add our voice, captions, hook and 5 hashtags.

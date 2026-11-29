@@ -32,3 +32,6 @@
 - Avoid zooming a soft image; keep zoom <= ~1.1 on sources under 2300 px tall. Dark true blacks, no beach/sea backgrounds for Discipline, no brown table.
 - Variety rule (2026-11-21): never use the same pose or near-identical background more than once per ad, and never in adjacent shots. Mix poses (profile, front, back, arm-out), backgrounds (studio grey/white, brick, maroon product-only) and crops. Best crisp Discipline sources: 093 (profile, studio), 087/086 (back, studio), 000/004/016-019 (white wall), 001 (brick), maroon 077-080.
 - Same-model rule (2026-11-21): each ad uses ONE model. Discipline model = the 000-019 shoot (curly hair, jeans). Photos 084-093 (grey/white studio set: profile 093, back 086/087, Arise pair 088) are a DIFFERENT person - never mix into the Discipline ad. Beach shots (005-007) are allowed only if no better same-model option; 007 (front, eye contact) and 006 (back) have the best blacks.
+
+## /breakdown for product videos (owner 2026-11-30)
+For product videos use the /breakdown skill (studio/skills/animate-skills/breakdown): product pulled apart in 3D with every piece labelled, 1080x1920 MP4, from the owner's real product photo (never an invented garment). Read studio/skills/animate-skills/README.md first; install line there. Apply brand.css and the rules in this file, owner approves, owner posts manually.

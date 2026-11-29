@@ -17,6 +17,7 @@ Owner's working folder: ~/Documents/ProjectKaizen on his Mac (Designs, Tshirts, 
 | Product promo video, 16:9 or 9:16 | Remotion/HyperFrames + studio/MOTION-GUIDE.md libraries; studio/skills/video-shotcraft for screenshot-based promos; owner's product clips as base layer |
 | Owner on camera (founder talking, fit check, drop announcement) | studio/EFFECTS-GUIDE.md pack, same workflow as kaizenken/HANDOFF.md |
 | Product reveal / drop teaser / lookbook reel | owner's real photos and clips, GSAP kinetic type, tsParticles accents, zoom punches, SFX from studio/sfx_library, music licensed only |
+| Product teardown / 'what is inside' / feature breakdown video | /breakdown skill (studio/skills/animate-skills/breakdown): 3D exploded view with labels from a real product photo; see studio/skills/animate-skills/README.md |
 | Mockups of product on a model | only from real photos; never invent a garment image |
 
 ## Needed from the owner (open items)
