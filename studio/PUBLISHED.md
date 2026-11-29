@@ -137,5 +137,5 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - voices: AI Awaaz V3 speed 1.15: Battery = Veer (platform:5333), Claude = Meera (platform:5319); no retakes
 - credits: 579 characters used (135,715 left)
 - pace: 25 s, 9 lines, 10 shots (wide, screen inserts, close-ups), cut on nearly every line. Research: web search (AI-girlfriend / chatbot-relationship memes trending). STT double-word check not run (silencedetect burst check only).
-## Kalu Instagram 2026-11-29 "Bill split" (PENDING POST ID)
+## Kalu Instagram 2026-11-29 "Bill split" (POSTED, media 18421277596087268, https://www.instagram.com/reel/DgVMylcJg17/, caption "Tag that calculator friend" + 5 tags, account kis_kadar_kaali)
 - Lane: embarrassing real-life scenario, no hook. Idea: the friend who splits the bill with a calculator. Style: rigged 2D engine cafe, moving camera, calculator count-up, UPI card. Looks: Kalu afro-yellow-tee, Battery part-navy-shirt. Voices: Kalu Rudra 5322, Battery Veer 5333 (AI Awaaz V3, 1.15). SFX: huh, spongebob-fail (library). Research: browserless Composio pass 2026-11-29 (SWIPE.md).
