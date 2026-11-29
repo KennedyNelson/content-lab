@@ -121,3 +121,11 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - voices: ElevenLabs eleven_v4, Kalu = Roger (atempo 1.0-1.06), Battery = Armaan (1.08-1.1), AI = Jessica (1.06, light band filter); no paid retakes: STT check caught "No, no, no" (trimmed to the first "No?") and "Fine, fine" (cut); one TTS call timed out at Zapier and was re-run. BGM lofi; synthesised message pops + typing clicks.
 - credits: 275 used (6,962 -> 7,237 of 30,234; 22,997 left, resets about 2026-12-08)
 - pace: 25.2 s, 9 lines, ~15 shots, cut on every line, 3-shot hook (tight / wider on 'roast' / punch on 'NO!'), punch-in on 'IS', punch on 'SORRY', two phone inserts, wide two-shot for the savage line then Battery's slow betrayed turn on 'punishment'. Research: web search (Composio scrapecreators returned empty lists for both queries, about $0.002).
+
+## 2026-11-29 | Instagram (account: Professor Kaalu, professor_kaalu) | Topic type: space/science fact with Kalu-Battery banter (rage bait: mild disbelief teasing, no skin jokes) | "Faster than sound"
+- link: https://www.instagram.com/reel/DgVKPVUCcKi/ (media id 18143705233624779), posted 2026-11-29 ~21:03 IST via Composio, username verified professor_kaalu, caption "Faster than sound" + 5 hashtags
+- idea: Felix Baumgartner's 2012 Red Bull Stratos jump from 38,969 m: 34 s to beat the speed of sound, max 1,357 km/h (Mach 1.25). Sources: Red Bull Stratos final data, Guinness World Records, Wikipedia. ~900 km/h airliner and 1,086 km/h sound-at-altitude are approximate/derived.
+- language: Hindi voice, English captions. Hook used: HOOK-BANK #1 "Nobody talks about this" (soft secret then loud payoff, 0.6 s pause).
+- style: rigged stickman engine (ep-spacejump3.js), signature explainer kit (dark board, ruler, thin-air cards, bars, amber count-up), calm motion; Kalu = spiky teal tee, Battery = quiff green tee.
+- voices: AI Awaaz V3, Kalu = Rudra, Battery = Veer, speed 1.15. No background music baked in (owner adds from Instagram library; API post is voice + light sfx only).
+- length 22.7 s. Owner feedback applied: fewer caption highlights, pause after hook, ending gag cut.
