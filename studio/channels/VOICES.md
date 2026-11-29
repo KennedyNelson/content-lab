@@ -35,3 +35,7 @@ AI Awaaz replaced ElevenLabs everywhere. Always use the newest, most expressive 
 
 ## Tonality for hooks (2026-11-29)
 See HOOK-BANK.md: decide the hook's emotion first, write a tonality note in the script, map it to V3 tags (<soft>, <whisper>, <slow>, <emphasis>, <loud>, <build-intensity>, <decrease-intensity>, [pause], [breath], [sigh]). New V3 tags found 2026-11-29: <slow>, <fast>, <build-intensity> (enhance_for_v3 adds them).
+
+
+## Owner picks (2026-11-29, Professor Kaalu)
+- Kalu = Rudra (V3, platform:5322), Battery = Veer (V3, platform:5333). Owner likes Rudra's fast, nice delivery: keep speed 1.15 with these voices. Reel v3 hook used: HOOK-BANK #1 (tone: soft secret, then loud payoff).
