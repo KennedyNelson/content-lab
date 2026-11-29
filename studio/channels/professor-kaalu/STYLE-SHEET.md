@@ -60,3 +60,10 @@ Reference reels for this account: owner will send them. Add what they teach to t
 
 ## New format: WHAT IF (owner idea 2026-11-29)
 Hook line "What if ...?" in the first second; then show what would actually happen, step by step, with the crazy facts and the twist that makes it surprising; end on the most surprising fact or a sharp joke (no moral card). Example topic: what if the brakes of every vehicle running right now failed at the same instant. Research with web search first (facts, numbers, sources); keep claims verifiable; 20 to 25 s; faceless or with Kalu and Battery reacting; pick a fresh look and style each time.
+
+## Owner rules added 2026-11-29 evening (after the space-jump reel and 11 reference reels)
+- SIGNATURE EXPLAINER STYLE is now fixed: read EXPLAINER-STYLE.md (spec) and use studio/src/stickman-gary/explain.js for every explanation beat. Reference analysis in REFERENCES.md. Cream or dark board, #334FB4 pop colour, Anton caps headlines with a blue key-word chip, mono source line, one amber wow number, ink-pill captions.
+- CALM MOTION: no fast-scrolling backgrounds (the space-jump clouds were uncomfortable). Background max 420 px/s, no streak fields, camera zoom max 6 percent per second. Show speed with counters.
+- EMOTION: the main characters' dialogue must carry real emotion in voice (V3 tags, delivery) and on the face. Raju (V2) cannot do tags: use a V3 Indian young-male voice for Battery when emotion is needed, or write emotion into punctuation and short lines for Raju.
+- Creative or impossible premises are welcome (a town where you get 1,000,000 steps) when the story pays off, ideally with an emotional or karma ending (Craftee references). We do not have to stay realistic.
+- The "what if all brakes fail" reel was rejected as boring and slow; do not reuse that topic.
