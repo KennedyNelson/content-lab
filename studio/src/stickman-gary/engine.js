@@ -60,12 +60,12 @@ export function face(o){
   if(hair==='buzz'){const f=o.hairFill||'#15110f';shape([[-r*.88,-r*.25],[-r*.92,-r*.72],[-r*.4,-r*1.05],[r*.4,-r*1.05],[r*.92,-r*.72],[r*.88,-r*.25],[r*.5,-r*.62],[-r*.5,-r*.62]],f,lw*.8,INK,1.2*ha)}
   if(hair==='bun'){const f=o.hairFill||'#15110f';oval(0,-r*1.38,r*.36,r*.32,f,lw,INK,1.2*ha);shape([[-r*.92,-r*.25],[-r*.95,-r*.8],[-r*.4,-r*1.15],[r*.4,-r*1.15],[r*.95,-r*.8],[r*.92,-r*.25],[r*.5,-r*.68],[-r*.5,-r*.68]],f,lw,INK,1.4*ha)}
   if(hair==='curly'){const f=o.hairFill||'#3a2a22';for(let i=0;i<9;i++){const a=3.5+i/8*2.5;oval(Math.cos(a)*r*.82,Math.sin(a)*r*.9-r*.1,r*.3,r*.28,f,lw*.7,INK,1.4*ha)}oval(0,-r*1.05,r*.55,r*.35,f,lw*.7,INK,1.2*ha)}
-  const s=o.eye||1, b=r*.34*s, ey=-r*.2, ex2=r*.33*s*.98, lk=o.look||[0,0];
+  const sp0=!!o.specs, s=(o.eye||1)*(sp0?.72:1), b=r*.34*s, ey=-r*.2, ex2=sp0?r*.42:r*.33*s*.98, lk=o.look||[0,0];
   if(o.eyes==='dots'){dot(-r*.3,ey,r*.075);dot(r*.3,ey,r*.075)}
   else if(o.eyes==='closed'){for(const q of[-1,1]){const X=q*r*.33;line([[X-r*.16,ey-r*.02],[X,ey+r*.06],[X+r*.16,ey-r*.02]],lw*.9,INK,.6)}}
   else if(o.eyes==='x'){for(const q of[-1,1]){const X=q*r*.32;line([[X-r*.12,ey-r*.12],[X+r*.12,ey+r*.12]],lw,INK,.6);line([[X+r*.12,ey-r*.12],[X-r*.12,ey+r*.12]],lw,INK,.6)}}
   else{for(const q of[-1,1]){const X=q*ex2,R=b;oval(X,ey,R,R*1.12,'#FFFFFF',lw,INK,1.4);if(o.veins)veins(X,ey,R);const pr=R*(o.pupil||.34);dot(X+lk[0]*R*.45,ey+lk[1]*R*.45,pr)}}
-  if(o.specs){const R=b*(o.specs==='thin'?1.02:1.12),fr=o.specCol||'#141414',th=o.specs==='thin';for(const q of[-1,1]){const X=q*ex2;c.save();c.beginPath();if(th)c.ellipse(X,ey,R*1.05,R*.88,0,0,7);else c.roundRect(X-R,ey-R*.92,R*2,R*1.84,R*.45);c.lineWidth=lw*(th?.62:1.25);c.strokeStyle=fr;c.stroke();if(!th){c.fillStyle='rgba(180,220,255,.18)';c.fill()}c.restore()}const lt=th?lw*.6:lw;line([[-ex2+R,ey-R*.15],[ex2-R,ey-R*.15]],lt,fr,0);line([[-ex2-R,ey-R*.2],[-r*.84,ey-R*.05]],lt,fr,0);line([[ex2+R,ey-R*.2],[r*.84,ey-R*.05]],lt,fr,0)}
+  if(o.specs){const R=b*1.38,fr='#141414';for(const q of[-1,1]){const X=q*ex2;c.save();c.beginPath();c.ellipse(X,ey,R,R*.92,0,0,7);c.fillStyle='rgba(190,225,255,.22)';c.fill();c.lineWidth=lw*.8;c.strokeStyle=fr;c.stroke();c.restore()}line([[-ex2+R,ey-R*.15],[ex2-R,ey-R*.15]],lw*.7,fr,0);line([[-ex2-R,ey-R*.1],[-r*.88,ey]],lw*.7,fr,0);line([[ex2+R,ey-R*.1],[r*.88,ey]],lw*.7,fr,0)}
   // nose bump
   if(o.nose!==false)oval(r*.03,r*.16+ (s-1)*r*.2,r*.13,r*.1,sk,lw*.85,INK,1.1);
   // brows
