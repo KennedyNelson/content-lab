@@ -1,0 +1,37 @@
+[
+{
+"line": 0,
+"sp": "k",
+"start": 0.05,
+"end": 5.912,
+"text": "Here's the hard truth. The binary search you learned was broken. For twenty years."
+},
+{
+"line": 1,
+"sp": "b",
+"start": 6.612,
+"end": 9.427,
+"text": "What?! That's impossible! It was mathematically proven!"
+},
+{
+"line": 2,
+"sp": "k",
+"start": 9.567,
+"end": 14.684,
+"text": "Proven in 1986. Yet one line hid the bug. mid = low + high, over two."
+},
+{
+"line": 3,
+"sp": "k",
+"start": 14.824,
+"end": 18.782,
+"text": "An int maxes out at about two billion. Go past it and the sum flips negative."
+},
+{
+"line": 4,
+"sp": "k",
+"start": 18.922,
+"end": 22.304,
+"text": "Java carried it for nine years. The fix? Reorder the maths."
+}
+]

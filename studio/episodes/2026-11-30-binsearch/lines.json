@@ -1,0 +1,5 @@
+[["k","Here's the hard truth. The binary search you learned was broken. For twenty years.","Here's the hard truth. The binary search you learned was broken. For twenty years."],
+ ["b","What?! That's impossible! It was mathematically proven!","What?! That's impossible! It was mathematically proven!"],
+ ["k","Proven in nineteen eighty-six. Yet one line hid the bug. mid equals low plus high, over two.","Proven in 1986. Yet one line hid the bug. mid = low + high, over two."],
+ ["k","An int maxes out at about two billion. Go past it and the sum flips negative.","An int maxes out at about two billion. Go past it and the sum flips negative."],
+ ["k","Java carried it for nine years. The fix? Reorder the maths.","Java carried it for nine years. The fix? Reorder the maths."]]
