@@ -1,0 +1,12 @@
+{"title":"Sharks Are Older Than Trees","type":"Type 1 funny knowledge","hook":"HOOK-BANK #1 'Nobody talks about this' (tone: hushed secret, then firm reveal on TREES; speed 1.05; 0.6 s silence after the hook line)",
+"look":"Kalu buzz-red-hoodie (KALU_LOOKS[1]), Battery spiky-pink-tee (BATTERY_LOOKS[3]); world: aquarium shark tunnel at night + ancient Devonian shore with tiny moss; dark-board explainer (deep-time axis, 450/385/65 count-ups)",
+"voices":"AI Awaaz V3: Kalu=Rudra platform:5322 (1.05 hook, 1.15 rest), Battery=Veer platform:5333 1.15; one file per line; STT check clean (no doubled words)",
+"pacing_brief":"28.9 s, 7 lines, ~12 shots; hook in first second, 0.6 s pause, disbelief beat, 3 board beats (one wow number each), moss world, realisation close-up, payoff gag on the shore; end on the shark's line + smirk",
+"facts":[
+ "Sharks (earliest shark-like scales) ~450 million years ago (Ordovician)",
+ "First trees (Wattieza / Archaeopteris) ~385 million years ago (Devonian)",
+ "Gap ~65 million years; land plants then were mosses/liverworts only a few cm tall"],
+"sources":["https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees","https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees","https://scienceblog.com/d-sharks-have-existed-for-roughly-450-million-years-and-for-the-first-60-million-of-them-there-wasnt-a-single-tree-anywhere-on-the-planet-just-mosses-and-liverworts-a-few-centimetres-tall/","https://dutchsharksociety.org/are-sharks-older-than-trees/"],
+"research":"web search 2026-11-30: animal deep-time facts are evergreen Shorts performers; chosen for the jaw-drop fact + relatable disbelief",
+"sfx":"synthesised soft whoosh/pop/ding helpers in asm.py (explainer kit), no music",
+"credits_chars":719}
