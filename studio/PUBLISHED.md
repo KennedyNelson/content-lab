@@ -139,3 +139,15 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - pace: 25 s, 9 lines, 10 shots (wide, screen inserts, close-ups), cut on nearly every line. Research: web search (AI-girlfriend / chatbot-relationship memes trending). STT double-word check not run (silencedetect burst check only).
 ## Kalu Instagram 2026-11-29 "Bill split" (POSTED, media 18421277596087268, https://www.instagram.com/reel/DgVMylcJg17/, caption "Tag that calculator friend" + 5 tags, account kis_kadar_kaali)
 - Lane: embarrassing real-life scenario, no hook. Idea: the friend who splits the bill with a calculator. Style: rigged 2D engine cafe, moving camera, calculator count-up, UPI card. Looks: Kalu afro-yellow-tee, Battery part-navy-shirt. Voices: Kalu Rudra 5322, Battery Veer 5333 (AI Awaaz V3, 1.15). SFX: huh, spongebob-fail (library). Research: browserless Composio pass 2026-11-29 (SWIPE.md).
+
+## 2026-11-30 | YouTube (account: FunWithKen YouTube) | Type 1 funny knowledge | "Sharks Are Older Than Trees" https://www.youtube.com/watch?v=byISt23Rvpg (public, cat 27 Education, lang en, scheduled daily run)
+- file 2026-11-30-sharks-older-than-trees.mp4; source studio/episodes/2026-11-30-sharks (ep-sharks.js, lines.json with per-line direction, script.json with sources)
+- idea: in an aquarium shark tunnel Kalu: "Nobody talks about this... sharks are older than trees." Battery laughs it off; dark-board deep-time axis: sharks ~450 M years, first trees ~385 M, 65 M years with no trees (only moss); ancient shore with tiny moss; Battery whispers "so when the very first tree grew..." / payoff: the first tree sprouts on the shore, a shark surfaces and side-eyes it: "Who's the new guy?" (tree gets nervous). Ends on the payoff.
+- hook: HOOK-BANK #1 "Nobody talks about this" (hushed secret then firm reveal, speed 1.05, 0.6 s silence after)
+- style: rigged engine + signature explainer kit (dark board, blue chips, amber count-ups 450/385/65, coral NO TREES chip, source line LIVE SCIENCE · NHM LONDON); calm motion (slow push-ins, shark glides ≤230 px/s)
+- look: Kalu buzz-red-hoodie, Battery spiky-pink-tee; world: aquarium shark tunnel at night (glass arch, light rays, bubbles, fish, seaweed, walkway) + Devonian shore (bare rock, moss, Archaeopteris-style first tree with a face)
+- voices: AI Awaaz V3, Kalu = Rudra (platform:5322), Battery = Veer (platform:5333), 1.15 (hook 1.05); one take each, STT check clean (no doubled words)
+- sound: voice + synthesised soft whoosh/pop/ding (asm.py helpers), NO music; suggested YouTube Audio Library moods (quiet, under -20 dB): calm underwater ambient, light curious pizzicato, or none
+- credits: 719 AI Awaaz characters (134,190 left)
+- pace: 28.9 s, 7 lines, ~12 shots; loudness -16.6 LUFS. Research: web search (sharks-older-than-trees evergreen deep-time fact; Live Science, Discover Wildlife, scienceblog).
+- QA fixes: tunnel arch mask covered the shark in the hook shots (fixed), tree face moved onto the canopy so it reads, payoff framing widened so the shark is not cut.
