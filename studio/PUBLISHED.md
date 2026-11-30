@@ -151,3 +151,12 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - credits: 719 AI Awaaz characters (134,190 left)
 - pace: 28.9 s, 7 lines, ~12 shots; loudness -16.6 LUFS. Research: web search (sharks-older-than-trees evergreen deep-time fact; Live Science, Discover Wildlife, scienceblog).
 - QA fixes: tunnel arch mask covered the shark in the hook shots (fixed), tree face moved onto the canopy so it reads, payoff framing widened so the shark is not cut.
+
+## 2026-11-30 | Instagram (account: Professor Kaalu, professor_kaalu) | Topic type: coding / interview-algorithm fact (no rage bait) | "Binary search was broken"
+- link: https://www.instagram.com/reel/DgXnyFJBUIU/ (media id 18123848968978933), posted 2026-11-30 ~20:00 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), username verified professor_kaalu, caption "Binary search was broken" + 5 hashtags
+- idea: the binary-search line int mid = (low + high) / 2; was proved correct in Programming Pearls (1986), escaped detection for ~two decades, and sat in Java's library about nine years; it overflows past the int max 2,147,483,647 and flips negative; fix: reorder the maths (low + (high - low) / 2). Sources: Joshua Bloch, Google Research blog 2 Jun 2006; Bentley, Programming Pearls. 1.5B+1.5B -> -1,294,967,296 is a labelled derived example.
+- language: English voice, English captions. Hook used: HOOK-BANK #4 "Here's the hard truth" (firm, low, speed 1.1, 0.7 s silence).
+- style: rigged engine (ep-binsearch.js) + signature explainer kit; interview-room whiteboard, cream and dark boards, code card, amber count-up 2,147,483,647 and 9; calm motion.
+- looks: Kalu bun-purple-tee, Battery buzz-grey-hoodie. Voices: AI Awaaz V3, Kalu = Rudra (5322), Battery = Veer (5333).
+- length 23.4 s, -17.8 LUFS, no baked music. Credits: ~1,170 characters used (132,956 left).
+- QA fixes: ink limbs invisible on dark boards (cream cards behind the mini Kalu, hook board made cream); room camera crop; script cut once to fit 25 s.

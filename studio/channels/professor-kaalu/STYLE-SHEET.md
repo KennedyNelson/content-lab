@@ -74,3 +74,7 @@ Hook line "What if ...?" in the first second; then show what would actually happ
 
 ## Common toolbox (all accounts share it)
 Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.
+
+## Learned 2026-11-30 (binary-search reel)
+- Engine characters have ink (near-black) limbs: on DARK explainer boards they vanish. Put a small cream card behind them (mini() in ep-binsearch.js) or use a cream board.
+- Scheduled run: raw GitHub URL of the MP4 on main worked at once for Instagram; wait for the target time with 10-minute sleeps.
