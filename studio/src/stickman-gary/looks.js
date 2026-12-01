@@ -14,4 +14,5 @@ export const BATTERY_LOOKS = [ // always spectacles
   { name: 'part-navy-shirt', hair: 'part', hairFill: '#2A1D16', body: '#2B3F7A', tw: 52, torso: 230, legH: 310, r: 110, shoe: '#EDEDED', skin: '#EBC49A' },
   { name: 'spiky-pink-tee', hair: 'spiky', hairFill: '#6B4A2B', body: '#E8607A', tw: 56, torso: 220, legH: 290, r: 114, shoe: '#F4EFE3', skin: '#F2C9A5' },
   { name: 'buzz-grey-hoodie', hair: 'buzz', hairFill: '#2A1D16', body: '#7B8794', tw: 66, torso: 215, legH: 280, r: 118, shoe: '#222', skin: '#E8B98F' },
+  { name: 'afro-teal-hoodie', hair: 'afro', hairFill: '#2A1D16', body: '#1F8A9B', tw: 62, torso: 222, legH: 295, r: 114, shoe: '#F4EFE3', skin: '#EBC49A' }, // [5] 2026-12-01 cleopatra
 ];
