@@ -6,6 +6,7 @@ export const KALU_LOOKS = [
   { name: 'spiky-teal-tee', hair: 'spiky', hairFill: '#15110f', body: '#2BA6A0', tw: 58, torso: 240, legH: 300, r: 116, shoe: '#222' },
   { name: 'afro-yellow-tee', hair: 'afro', hairFill: '#15110f', body: '#F2C230', tw: 60, torso: 230, legH: 300, r: 120, shoe: '#7A4B2A' },
   { name: 'bun-purple-tee', hair: 'bun', hairFill: '#15110f', body: '#7A4FC9', tw: 56, torso: 235, legH: 310, r: 114, shoe: '#F4EFE3' },
+  { name: 'curly-olive-sweater', hair: 'curly', hairFill: '#15110f', body: '#6E7B3C', tw: 64, torso: 228, legH: 292, r: 120, shoe: '#3A3A3A' }, // [5] 2026-12-01 momvoice
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },

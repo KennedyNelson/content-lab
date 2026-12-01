@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-01", "channel": "FunWithKen YouTube", "content_type": "Type 4 emotional (with real science)",
+ "title": "Your Mom's Voice Works Like a Hug",
+ "hook": "HOOK-BANK #2 'I wish somebody would have told me this' (tone: regretful sigh then warm; 0.65 s real silence after)",
+ "pacing_brief": "~34.6 s, 7 lines, shot change every 1.5-3 s: office wide -> close -> phone draft -> close -> board (2010 study chip, 61 count-up, speech/math cards, strangers) -> hug vs call cards with bars -> texting card -> delete draft -> calling screen -> eyes closed -> split screen Mom/Kalu; ends on the payoff (Mom's 'Did you eat?' and his smile).",
+ "lines": "lines.json",
+ "facts": [
+  {"claim": "In 2010 researchers stressed 61 girls aged 7-12 with a public speech and mental maths in front of strangers (TSST-C).", "source": "Seltzer, Ziegler & Pollak 2010, Proc. R. Soc. B 277:2661 (https://pmc.ncbi.nlm.nih.gov/articles/PMC2982050); UW-Madison news (https://news.wisc.edu/for-comfort-moms-voice-works-as-well-as-a-hug)"},
+  {"claim": "Comfort from mom in person (incl. hug) or only by phone gave similar oxytocin rise and cortisol fall.", "source": "same paper; Scientific American blog (https://www.scientificamerican.com/blog/observations/a-phone-call-from-mom-reduces-stress-as-well-as-a-hug/)"},
+  {"claim": "In a later study, girls who only instant-messaged mom showed no oxytocin rise and cortisol stayed as high as with no contact ('texting' in the script = instant messaging).", "source": "Seltzer et al. 2012, Evolution and Human Behavior 33(1):42-45 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3277914); Science News (https://www.sciencenews.org/article/moms-talk-daughters-hormones-listen)"}
+ ],
+ "note": "The studies were on girls 7-12; the script says 'girls' on the board; Kalu's own call is the story, not a claim about adults.",
+ "voices": {"Kalu": "Rudra platform:5322 (1.1 hook, 1.15, 1.05)", "Mom": "Kavya platform:5329 (1.1)"},
+ "credits_used": 494
+}
