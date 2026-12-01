@@ -172,3 +172,13 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - credits: 494 AI Awaaz characters (132,462 left)
 - pace: 34.6 s, 7 lines, ~17 shots; -17.5 LUFS. Research: web search (Seltzer 2010 / 2012 studies; Scientific American, UW-Madison news, Science News, PMC).
 - QA fixes: phone covered the faces in the call shots (hand moved to the ear), empty board during "In 2010" (added 2010 STUDY chip + university line), texting chip overlapped the caption (cards moved up), split-screen framing of Kalu re-centred so the caption no longer sits on his face.
+
+## 2026-12-01 | Instagram (account: Professor Kaalu, professor_kaalu) | Topic type: history / perception of time (no rage bait) | "Cleopatra was closer to us"
+- link: https://www.instagram.com/reel/DgaMNo5RN6Q/ (media id 17897313129683819), posted 2026-12-01 ~19:57 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), username verified professor_kaalu, caption "Cleopatra was closer to us" + 5 hashtags
+- file 2026-12-01-cleopatra-pyramid-moon.mp4 (repo root); source studio/episodes/2026-12-01-cleopatra (asm.py, lines.json, script.json with sources), studio/src/stickman-gary/ep-cleopatra.js
+- idea: Cleopatra (born 69 BC) lived ~2,500 years after the Great Pyramid (c. 2560 BC) but only ~2,000 years before the Moon landing (1969). Derived numbers labelled approximate on screen. Sources: Britannica, Wikipedia, World Atlas, History Collection, ScienceBlog.
+- language: Hindi voice, English captions. Hook: HOOK-BANK #10 "Have you ever noticed that..." (curious, rising pitch, speed 1.12, 0.62 s real silence after).
+- style: rigged engine + signature explainer kit (cream board, timeline, blue chips, amber count-ups 2,500 and 2,000, source line); night Egypt-gallery museum + desert payoff scene; calm motion.
+- looks: Kalu mohawk-orange-tank (KALU_LOOKS[0]), Battery afro-teal-hoodie (NEW, BATTERY_LOOKS[5]); Cleopatra figure gold dress + headdress.
+- voices: AI Awaaz V3, Kalu = Rudra (5322), Battery = Veer (5333), 1.1 to 1.18. Credits ~690 characters (131,806 left). No baked music, soft synthesized whoosh/pop/ding.
+- length 24.8 s, -17.6 LUFS. QA fixes: first script 29.8 s so lines 1-4 were shortened and regenerated; Battery overlapped the bust so characters were moved; number overlapped the headline; payoff pyramid clipped. STT doubled-word check not run (sherpa not installed); silencedetect and script text checked.
