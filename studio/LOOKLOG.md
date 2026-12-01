@@ -11,3 +11,4 @@
 - 2026-11-23 YouTube "He Saved 8,000 by Spending 12,000": Desi Goggle-Eye Toon; Kalu canon + yellow coffee mug, Battery black specs, both standing; peach apartment entrance at morning, teal open door, brass mirror, yellow curtains, cardboard box tower; mystery teal egg gadget; BGM sunny.
 2026-11-29 gnight: Battery curly-lilac-tee, night desk room, chat inserts (YouTube)
 2026-11-30 sharks (YouTube): Kalu buzz-red-hoodie, Battery spiky-pink-tee; aquarium shark tunnel at night + Devonian shore with moss and a nervous first tree; dark-board deep-time axis
+2026-12-01 momvoice (YouTube): Kalu curly-olive-sweater (new), Mom bun grey-streak magenta saree; empty office at night with rain + Mom's warm kitchen; dark-board hormone cards, phone inserts, split-screen call

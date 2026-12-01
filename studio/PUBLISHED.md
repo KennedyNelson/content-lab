@@ -160,3 +160,15 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - looks: Kalu bun-purple-tee, Battery buzz-grey-hoodie. Voices: AI Awaaz V3, Kalu = Rudra (5322), Battery = Veer (5333).
 - length 23.4 s, -17.8 LUFS, no baked music. Credits: ~1,170 characters used (132,956 left).
 - QA fixes: ink limbs invisible on dark boards (cream cards behind the mini Kalu, hook board made cream); room camera crop; script cut once to fit 25 s.
+
+## 2026-12-01 | YouTube (account: FunWithKen YouTube) | Type 4 emotional (real science) | "Your Mom's Voice Works Like a Hug" https://www.youtube.com/watch?v=5rtsTtAO4Bk (public, cat 24 Entertainment, lang en, scheduled daily run)
+- file 2026-12-01-moms-voice-like-a-hug.mp4; source studio/episodes/2026-12-01-momvoice (ep-momvoice.js, lines.json with per-line direction, script.json with sources)
+- idea: late night in an empty office, Kalu has typed "I'm fine." to Mom but not sent it. Board: 2010 UW-Madison study, 61 girls (7-12) stressed by a speech + maths test in front of strangers; a hug from Mom or just a phone call gave the same result (love hormone up, stress down); a later study: instant-messaging Mom did nothing, stress stayed high. Payoff: he deletes "I'm fine.", presses call, split screen: Mom laughs "Hello, beta? So late? Did you eat?", he closes his eyes and smiles. Ends on the payoff.
+- hook: HOOK-BANK #2 "I wish somebody would have told me this" (regretful sigh then warm, speed 1.1, 0.65 s real silence after)
+- style: rigged engine + signature explainer kit (dark board, blue chips, amber count-up 61, mint/coral hormone bars, coral STRESS STAYED HIGH chip, source line SELTZER ET AL. PROC R SOC B 2010 / EVOL HUM BEHAV 2012); phone chat + calling-screen inserts; split-screen ending; calm motion (rain 300 px/s, slow push-ins)
+- look: Kalu curly-olive-sweater (NEW, looks.js KALU_LOOKS[5]); Mom bun with grey streak, magenta saree with yellow pallu, bindi; world: empty office at night with rain on the glass and city lights + Mom's warm kitchen (teal tiles, red lamp, steaming pot, night window)
+- voices: AI Awaaz V3, Kalu = Rudra (platform:5322; 1.1 hook, 1.15, 1.05 for the quiet lines), Mom = Kavya (platform:5329, 1.1, first use); one take each, STT check clean (no doubled words)
+- sound: voice + synthesised soft rain room tone, whoosh/pop/ding, backspace ticks, Indian ringback tone; NO music. Suggested YouTube Audio Library moods (quiet, under -20 dB, no vocals): soft solo piano, warm ambient pad, or none
+- credits: 494 AI Awaaz characters (132,462 left)
+- pace: 34.6 s, 7 lines, ~17 shots; -17.5 LUFS. Research: web search (Seltzer 2010 / 2012 studies; Scientific American, UW-Madison news, Science News, PMC).
+- QA fixes: phone covered the faces in the call shots (hand moved to the ear), empty board during "In 2010" (added 2010 STUDY chip + university line), texting chip overlapped the caption (cards moved up), split-screen framing of Kalu re-centred so the caption no longer sits on his face.
