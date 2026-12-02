@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-02", "channel": "FunWithKen YouTube", "content_type": "Type 2 relatable comedy (with one real fact)",
+ "title": "His Gym Playlist Was One Sad Song, 412 Times",
+ "hook": "HOOK-BANK #10 'Have you ever noticed that...' (tone: curious, conversational, rising pitch on 'exposes you?'; speed 1.1; 0.62 s real silence after)",
+ "idea": "Year-end music recap season (early December). On a morning metro Battery brags his recap is pure gym music; the recap shows one sad song played 412 times, mostly at 2:47 am. Kalu: gyms are closed at 2:47. Battery snaps; Kalu shares the real finding that the top feeling sad songs bring is nostalgia, not sadness, and they can comfort. Battery: 'So... I was healing?' He presses play: 413. Ends on the payoff.",
+ "pacing_brief": "~33.4 s, 9 lines, shot change every 1-3 s: medium two-shot -> Kalu close -> Battery close -> smug flex -> recap card TOP SONG with amber 412 count-up -> slide to 2:47 AM card -> Kalu holding a laugh -> Battery mortified -> snap/deflate -> cream board (772 count-up, dot crowd) -> SADNESS struck, #1 NOSTALGIA, CAN EVEN COMFORT YOU -> Battery soft smile -> player: play pressed, 412 -> 413 -> wide two-shot, headphones on, eyes closed; Kalu deadpan.",
+ "lines": "lines.json",
+ "facts": [
+  {"claim": "In an online survey of 772 people, nostalgia (not sadness) was the most frequent emotion evoked by sad music.", "source": "Taruffi & Koelsch 2014, 'The paradox of music-evoked sadness: an online survey', PLOS ONE 9(10):e110490, doi:10.1371/journal.pone.0110490 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4203803): 'N = 772' ... 'nostalgia rather than sadness is the most frequent emotion evoked by sad music'"},
+  {"claim": "Sad music can comfort listeners.", "source": "same abstract: 'listening to sad music can lead to beneficial emotional effects such as regulation of negative emotion and mood as well as consolation'"},
+  {"claim": "Year-end music recaps arrive in early December (trend context only, no brand named on screen).", "source": "Official Charts, 'When does Spotify Wrapped 2026 come out?' (https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/)"}
+ ],
+ "fiction": "The recap app (generic 'Your year in music'), the song 'rain on my window (slowed)', 412/413 plays and 2:47 am are invented story details, not claims.",
+ "voices": {"Kalu": "Rudra platform:5322 (1.1 hook, 1.15)", "Battery": "Veer platform:5333 (1.15; 1.05 on 'So... I was healing?')"},
+ "credits_used": 478,
+ "qa": "STT per line clean (no doubled words); captions aligned with sherpa zipformer word times + hand fixes (align.py); final -17.3 LUFS, peak -1.4 dBFS"
+}
