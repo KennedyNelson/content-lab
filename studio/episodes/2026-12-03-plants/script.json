@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "channel": "FunWithKen YouTube",
+  "content_type": "Type 1 funny knowledge (myth-bust with a dry dark edge)",
+  "title": "Your Plants Aren't Cleaning Your Air",
+  "hook": "HOOK-BANK #9 'You're not gonna like this' (serious, slow, sinking warning, speed 1.05, 0.62 s real silence after)",
+  "pacing_brief": "~29 s, 8 lines, cut on every line, 2 dark-board explainer beats (sealed box, 1 m2 grid count-up), payoff = jungle of pots burying Battery; ends on the payoff",
+  "trend": "Delhi winter smog season: people rushing to buy 'air-purifying' plants (ThePrint, Storyboard18, India TV, Nov 2025 onward)",
+  "lines": "see lines.json (text, caption, direction)",
+  "facts": [
+    {"claim": "A 2019 review (a dozen studies over 30 years) found it would take 100 to 1,000 plants per square metre of floor to match a building's air handling, or just a couple of open windows", "source": "Drexel University news, 'Study: Actually, Potted Plants Don't Improve Air Quality', 6 Nov 2019, https://drexel.edu/news/archive/2019/November/potted-plants-do-not-improve-air-quality ; Cummings & Waring, J Expo Sci Environ Epidemiol 2019, https://www.nature.com/articles/s41370-019-0175-9 ; National Geographic, https://www.nationalgeographic.com/science/article/houseplants-dont-purify-indoor-air"},
+    {"claim": "NASA's 1989 plant tests were run in sealed lab chambers; typical chambers were about 1 m3 or smaller", "source": "Drexel news (same page): 'conducted in a sealed chamber in a lab'; 'often with a volume of a cubic meter or smaller'"},
+    {"claim": "'About a thousand more plants' (derived)", "source": "Derived: a ~10 m2 room x 100 plants/m2 (the minimum) = ~1,000; labelled on screen as '~10 m2 ROOM x 100 PER m2 (MINIMUM)'"}
+  ],
+  "fictional": "Battery's 30 plants and his room are fictional",
+  "voices": {"Kalu": "Rudra platform:5322 (1.05 hook, 1.15)", "Battery": "Veer platform:5333 (1.15, 1.05 whisper)"},
+  "music": "none baked in; suggested YouTube Audio Library moods (quiet, under -20 dB, no vocals): light curious pizzicato, soft quirky marimba, or none"
+}
