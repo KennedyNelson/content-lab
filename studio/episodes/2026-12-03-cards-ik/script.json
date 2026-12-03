@@ -1,0 +1,9 @@
+{"topic":"52 cards: a well-shuffled order is almost certainly new in history","type":"maths / probability fact, with rage bait + karma","language":"Hindi voice, English captions",
+"hook":"HOOK-BANK #6 You might disagree (calm challenge, half smile, soft open; 0.5-0.6 s silences after the bank phrase and after the hook line)",
+"voices":"AI Awaaz V3: Kalu = Rudra (platform:5322, 1.1-1.2), Battery = Veer (platform:5333, 1.1-1.18). Spoken text and direction in lines.json",
+"sources":["McGill Office for Science and Society https://mcgill.ca/oss/node/7151 (about 8x10^67 orders; a shuffled arrangement is likely unique)",
+"Quanta Magazine 2026-06-17 https://www.quantamagazine.org/seven-perfect-shuffles-randomize-a-deck-of-cards-but-how-many-sloppy-ones-20260617/ (8 followed by 67 zeros; about seven riffles for a carefully cut deck)",
+"Harvey Mudd Math Fun Facts https://math.hmc.edu/funfacts/seven-shuffles/ (Bayer & Diaconis 1992)",
+"NOAA Ocean Service https://oceanservice.noaa.gov/facts/oceanwater.html (ocean volume, about 1.335e9 km3)"],
+"derived_approx":["52! = 8.0658e67, 68 digits (computed): an 8 followed by 67 more digits","8.2e9 people x 1e9 shuffles/s x 13.8e9 years = about 3.6e36 (shown as approx 4e36) = about 4e-32 of all orders","one 0.05 mL drop / all ocean water = about 3.7e-26, so the share reached is smaller than one drop in all the oceans"],
+"note":"The claim is probabilistic and assumes a well-shuffled (random) deck: voice says 'almost certainly', screen says 'ALMOST CERTAINLY - IF WELL SHUFFLED'."}
