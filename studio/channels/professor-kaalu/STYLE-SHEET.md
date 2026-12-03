@@ -78,3 +78,9 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 ## Learned 2026-11-30 (binary-search reel)
 - Engine characters have ink (near-black) limbs: on DARK explainer boards they vanish. Put a small cream card behind them (mini() in ep-binsearch.js) or use a cream board.
 - Scheduled run: raw GitHub URL of the MP4 on main worked at once for Instagram; wait for the target time with 10-minute sleeps.
+
+## Learned 2026-12-03 (52-cards reel)
+- Hindi STT check works with sherpa-onnx Whisper turbo, but long clips are cut off: transcribe ~1.5 s windows (studio/tools/stt_hi_window.py), including the line endings.
+- A probability claim must be hedged in the VOICE too ("लगभग पक्का"), not only on screen.
+- A hook pause set to 0.55 s in asm.py measured 0.48 at -35 dB; set 0.6 to land at 0.5 s or more. CAP accepts a per-pause list for one line (episode 2026-12-03-cards-ik/asm.py).
+- Camera zoom multiplies background drift: keep drift x zoom under 420 px/s.

@@ -226,3 +226,13 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - SFX (sfx_library only, no music): windows-xp-critical-error-full-version, nuagghhhh-scream, punch-gaming-sound-effect-hd, B04_aayein, undertakers-bell.
 - 24.8 s, -16 LUFS. Research: Composio pass on kirahy_mation, nikhiltoonz, _tushtoonz (SWIPE 2026-12-03); craftee_films invented-rule formula.
 - QA fixes: half-cut faces reframed, reversed brows, mug/phone covering eyes, board layout, teleport ghost, a 0.7 s freeze on the board (push-in added), Priya's ponytail at the final frame edge. Checked with silencedetect/durations; no speech-to-text pass.
+
+## 2026-12-03 | Instagram (account: Professor Kaalu, professor_kaalu) | Topic type: maths / probability fact, RAGE BAIT yes (with karma) | "Your shuffle made history"
+- link: https://www.instagram.com/reel/DgfVnUyIhUt/ (media id 18390101725235047), posted 2026-12-03 ~19:59 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), username verified professor_kaalu, caption "Your shuffle made history" + 5 hashtags
+- file 2026-12-03-52-cards-new-order.mp4 (repo root); source studio/episodes/2026-12-03-cards-ik (asm.py, lines.json, script.json with sources), studio/src/stickman-gary/ep-cards52.js
+- idea: a well-shuffled 52-card deck is almost certainly in an order never seen before. Battery mocks "can you even count?"; 52! = an 8 followed by 67 more digits; everyone on Earth shuffling a billion times a second since the universe began reaches less than "one drop in the ocean" of the orders. Karma: Battery drops his cards and ends adrift in a card boat.
+- language: Hindi voice, English captions. Hook: HOOK-BANK #6 "You might disagree" (calm challenge, soft open, ~0.5 s silences).
+- style: rigged engine + signature explainer kit; night sleeper-train compartment, riffle close-up, cream card boards, dark number boards (digits typing out, amber 8 and 4x10^36), ocean-and-drop payoff; calm motion.
+- looks: Kalu spiky-emerald-jacket (KALU_LOOKS[9]), Battery curly-sky-hoodie + red muffler (BATTERY_LOOKS[9]). Voices: AI Awaaz V3, Kalu = Rudra (5322), Battery = Veer (5333), 1.1 to 1.2. Credits 445 characters (129,348 left).
+- length 24.5 s, -17.8 LUFS, no baked music, light synthesized whoosh/pop/ding.
+- QA fixes: low-contrast cream headlines on light sets; characters half cut off in two shots; digits typed too late; window drift slowed for the zoomed shot; hook line re-recorded to say "almost certainly"; hook pause widened. STT (Whisper turbo, windowed) found no doubled words.
