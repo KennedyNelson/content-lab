@@ -13,3 +13,4 @@
 2026-11-30 sharks (YouTube): Kalu buzz-red-hoodie, Battery spiky-pink-tee; aquarium shark tunnel at night + Devonian shore with moss and a nervous first tree; dark-board deep-time axis
 2026-12-01 momvoice (YouTube): Kalu curly-olive-sweater (new), Mom bun grey-streak magenta saree; empty office at night with rain + Mom's warm kitchen; dark-board hormone cards, phone inserts, split-screen call
 2026-12-02 recap (YouTube): Kalu quiff-maroon-bomber (new), Battery bun-mustard-sweater + white headphones (new); metro carriage on a December morning; recap-story phone cards + cream-board sad-music survey
+2026-12-03 plants (YouTube): Kalu part-rust-sweater (new, stocky), Battery mohawk-violet-hoodie (new, tall slim); small flat on a smoggy winter day crammed with ~30 potted plants; dark-board sealed box + 1 m² grid; payoff jungle buries Battery
