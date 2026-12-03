@@ -46,3 +46,6 @@ Not a hard rule. Real-life relatable scenario reels (Kalu and girlfriend, Kalu a
 
 ## Common toolbox (all accounts share it)
 Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, styles-pack/, LEMO-INDEX.md, EFFECTS-GUIDE.md + effects/, MOTION-GUIDE.md + motion/, engine, Remotion/HyperFrames/ffmpeg, sfx_library. COMMON TOOLBOX: use any of them that fits the idea.
+
+## Learned 2026-12-03
+- Full-screen explainer boards need their own slow push-in or pulsing element: once all cards are up they register as a freeze (check with `ffmpeg -vf freezedetect=n=-60dB:d=0.5`).

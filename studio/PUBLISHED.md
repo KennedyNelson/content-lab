@@ -215,3 +215,14 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - credits: 430 AI Awaaz characters (130,115 left)
 - pace: 29.3 s, 8 lines, ~14 shots; -18.1 LUFS (loudnorm in the final encode). Research: web search (Delhi smog plant-buying trend: ThePrint, Storyboard18, India TV; facts: Drexel news 2019, Cummings & Waring JESEE 2019, National Geographic).
 - QA fixes: empty board before the sealed box (box now pops with the line), Kalu half-cropped in the "SEEN" shot (camera recentred on Battery), opening wide shot tightened, board source sub-lines too faint (blue-soft, larger), "30 years" line touching the grid label (moved up), mix at -22.7 LUFS (normalised).
+
+## 2026-12-03 | Instagram (account: kaalujokes, kis_kadar_kaali) | Lane (c) invented-world story, ironic ending | "Paanch minute"
+- link: https://www.instagram.com/reel/DgfNgdrRtpo/ (media id 18103648679161149), posted 2026-12-03 19:58 IST via Composio (account instagram_rugate-iceman, ig_user_id 28634952752843590), username verified kis_kadar_kaali, share_to_feed true, caption "Bas paanch minute, baby 🛁" + #kaalujokes #desicomedy #relatable #hinglishcomedy #girlfriend
+- file 2026-12-03-paanch-minute-reel.mp4 (repo root); source studio/episodes/2026-12-03-paanchmin (asm.py, lines.json, script.json), studio/src/stickman-gary/ep-paanch.js
+- idea: in a world where "5 minute" comes true, Kalu, mid-bath, tells Priya "on the way, 5 minutes". Battery warns him; 5 minutes later he lands in her drawing room in foam and a pink towel in front of her dad. Last line: "Uncle aapko saaf suthra ladka chahiye tha na?" Soap bubble pops on dad's nose.
+- style: rigged engine + signature explainer board for the rule; moving camera (push-ins, angle changes, spiral teleport, countdown card); one top setup line; no spoken hook.
+- looks: Kalu curly-foam-pink-towel (NEW, KALU_LOOKS[8]); Battery buzz-white-banian (NEW, BATTERY_LOOKS[8]); Priya high ponytail, teal kurti; her dad (new).
+- voices: AI Awaaz V3, 1.2: Priya = Nisha, Kalu = Chirag, Battery = Aarav, Dad = Siddharth (IDs in script.json). 322 characters incl. one retake of the punchline (129,793 left).
+- SFX (sfx_library only, no music): windows-xp-critical-error-full-version, nuagghhhh-scream, punch-gaming-sound-effect-hd, B04_aayein, undertakers-bell.
+- 24.8 s, -16 LUFS. Research: Composio pass on kirahy_mation, nikhiltoonz, _tushtoonz (SWIPE 2026-12-03); craftee_films invented-rule formula.
+- QA fixes: half-cut faces reframed, reversed brows, mug/phone covering eyes, board layout, teleport ghost, a 0.7 s freeze on the board (push-in added), Priya's ponytail at the final frame edge. Checked with silencedetect/durations; no speech-to-text pass.
