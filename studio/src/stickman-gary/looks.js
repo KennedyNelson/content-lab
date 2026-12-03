@@ -9,6 +9,7 @@ export const KALU_LOOKS = [
   { name: 'curly-olive-sweater', hair: 'curly', hairFill: '#15110f', body: '#6E7B3C', tw: 64, torso: 228, legH: 292, r: 120, shoe: '#3A3A3A' }, // [5] 2026-12-01 momvoice
   { name: 'quiff-maroon-bomber', hair: 'quiff', hairFill: '#15110f', body: '#8E2B3A', tw: 60, torso: 236, legH: 300, r: 116, shoe: '#F4EFE3' }, // [6] 2026-12-02 recap
   { name: 'part-rust-sweater', hair: 'part', hairFill: '#15110f', body: '#B5532E', tw: 68, torso: 222, legH: 285, r: 122, shoe: '#C9A227' }, // [7] 2026-12-03 plants (stocky)
+  { name: 'curly-foam-pink-towel', hair: 'curly', hairFill: '#15110f', body: '#6b3f22', tw: 62, torso: 232, legH: 292, r: 118, shoe: '#2B6FD6' }, // [8] 2026-12-03 IG paanch minute (bath: shampoo foam + pink towel)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },
@@ -19,4 +20,5 @@ export const BATTERY_LOOKS = [ // always spectacles
   { name: 'afro-teal-hoodie', hair: 'afro', hairFill: '#2A1D16', body: '#1F8A9B', tw: 62, torso: 222, legH: 295, r: 114, shoe: '#F4EFE3', skin: '#EBC49A' }, // [5] 2026-12-01 cleopatra
   { name: 'bun-mustard-sweater', hair: 'bun', hairFill: '#2A1D16', body: '#D9A033', tw: 70, torso: 212, legH: 282, r: 116, shoe: '#2B3F7A', skin: '#E8B98F' }, // [6] 2026-12-02 recap (+ white headphones)
   { name: 'mohawk-violet-hoodie', hair: 'mohawk', hairFill: '#2A1D16', body: '#6D4AC8', tw: 54, torso: 244, legH: 318, r: 108, shoe: '#F4EFE3', skin: '#EBC49A' }, // [7] 2026-12-03 plants (tall, slim)
+  { name: 'buzz-white-banian', hair: 'buzz', hairFill: '#2A1D16', body: '#FAF7EE', tw: 58, torso: 232, legH: 298, r: 112, shoe: '#E8553D', skin: '#E8B98F' }, // [8] 2026-12-03 IG paanch minute
 ];

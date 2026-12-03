@@ -45,3 +45,11 @@ Outlier multiple = plays / account median. Findings feed the first Kalu reel: "f
 
 ## 2026-11-29 zackvdesi added (followed by owner)
 zackvdesi (2,083 followers, median 6K, hits 3.3M / 1.6M / 1.2M plays) analysed by Composio + frame stats: hits are locked or 3-4 cuts, flat ~30-colour palette, 24-46% held frames (limited animation), 9-18 s, relatable one-beat desi gags ("Friends in every group", "Lg gayi Gov job", "Chacha"). kp_animatess 47.9K: 14.8M / 4.8M / 2.5M plays on 13-19 s one-beat reels. Details: research/OPEN-VIDEO-MODELS-2026-11-29.md. Note: the mega-hit is nearly static, so motion is not the driver, concept and acting are.
+
+## 2026-12-03 browserless quick pass (Composio scrapecreators; 3 FOLLOW-LIST accounts, latest 12 each)
+Outlier multiple = plays / account median.
+- kirahy_mation (15,028 followers, median 90,837): 56.1x 5,091,270 "Rojgaar" 8.9 s (Dd9EF5rp39t); 52.9x 4,802,950 "Baby ek baar i love you bolo" 18.3 s, girlfriend phone call that gets him caught (DePGuynJeaU); 19.5x 1,766,360 "Ladki wali ne ha kar di" 17.4 s, dad / rishta expectation flip (Dfroff6hjqL). Transcripts read for the last two.
+- nikhiltoonz (3,172, median 17,277): 274.8x 4,748,230 "Tag Him" 13.7 s (Dew2q8IBF1C); 76.5x 1,321,207 11 s (DfhoMnMhM6D).
+- _tushtoonz (6,996, median 28,408): 171.8x 4,879,862 8.8 s tag-a-friend crude gag (Detzre0BZVa); 111.3x 3,161,089 (Dd6BmWIB7Iz); 30.1x 855,614 "Pov" wedding-night gag (DgPzJp9TVNV).
+- Formula taken (not scripts): partner on the phone + a lie that gets exposed + a stern-dad judgement beat, one cheeky last line. Confidence low (36 reels, 3 accounts). Web search for trends gave only generic pages.
+- Used for the 2026-12-03 Kalu reel "Paanch minute".
