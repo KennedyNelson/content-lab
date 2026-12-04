@@ -19,7 +19,7 @@ Every Short must also contain at least TWO items from studio/EFFECTS-GUIDE.md / 
 - No outlined boxes, no card borders or shadows, no chips or pills behind words, no caption pills. Text sits directly on the board; the key word is a colour (blue on cream, soft blue on dark, amber for the one wow number). Cards are at most a barely-there tint, only when grouping is needed.
 - Minimalism: one idea per screen, max 3 elements, big type, lots of empty space, simple line diagrams, one accent colour plus the wow colour. Teach with motion (draw-on, count-up, slide) not with decoration.
 - Captions: plain text with a dark soft outline for legibility, key word coloured, no box.
-- Reaction stamps (explain.js `stamp`) are the only boxed element still allowed: max 1 per Short.
+- Allowed filled shapes (meaning only): the green/red `banner()`, the gold `poster()` headline, one `stamp()`, and a faint grouping tint. See REFERENCE-LESSONS.md for the full element table learned from the Professor Kaalu reference reels.
 - Old outlined look only through `setClean(false)` for legacy episodes.
 
 ## 3. HOOKS: research first, 8 candidates, keep the strongest

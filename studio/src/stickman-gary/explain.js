@@ -131,3 +131,19 @@ export function tint(W, H, name, a = .22) { const col = { warm: '#F5B63A', laven
 export function rewind(W, H, u, mode = 'dark') { if (u <= 0 || u >= 1) return; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = .55 * Math.sin(u * Math.PI); c.fillStyle = '#2A1F4A'; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 14; i++) { const y = rnd(i + Math.floor(u * 6)) * H, hh = 8 + rnd(i * 3) * 34, off = (rnd(i * 7 + Math.floor(u * 6)) - .5) * 60; c.globalAlpha = .5 * Math.sin(u * Math.PI); c.fillStyle = PAL.cream; c.fillRect(off, y, W, hh) }
   c.globalAlpha = Math.min(1, Math.sin(u * Math.PI) * 2); c.fillStyle = PAL.cream; c.font = `${86}px ${FONT.head}`; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText('<< REWIND', 70, 150); c.textAlign = 'right'; c.font = `700 44px ${FONT.mono}`; c.fillText('00:00:' + String(Math.round((1 - u) * 8)).padStart(2, '0'), W - 70, 150); c.restore() }
+
+// =====================================================================================================
+// REFERENCE-DRIVEN ADDITIONS (owner 2026-12-05, from the kirikaczmarek + facesoffilth reels; see channels/funwithken/REFERENCE-LESSONS.md)
+// Clean mode allows exactly two filled shapes: the MEANING BANNER (green = good, red = bad, no outline) and the GOLD POSTER headline (text only).
+// =====================================================================================================
+// MEANING BANNER: flat filled strip behind ONE key phrase; green = works/safe, red = bad/danger, blue = neutral. Slams in from the left. Max one on screen.
+export function banner(text, x, y, o = {}) {
+  const u = o.u == null ? 1 : o.u; if (u <= 0) return; const col = { green: PAL.mint, red: PAL.coral, blue: PAL.blue }[o.kind || 'green'] || o.kind, size = o.size || 96;
+  c.save(); c.font = `${size}px ${FONT.head}`; const w = c.measureText(text.toUpperCase()).width + 70, h = size * 1.32; c.translate(x + (1 - outCubic(u)) * -260, y); c.globalAlpha = clamp(u * 3);
+  c.fillStyle = col; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 12); c.fill(); c.fillStyle = PAL.cream; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(text.toUpperCase(), 0, 4); c.restore() }
+// GOLD POSTER headline: big condensed caps, gold gradient fill, dark stroke, slams in (scale 1.5 -> 1) with a thin ruler underline. Text only, no box.
+export function poster(text, x, y, o = {}) {
+  const u = o.u == null ? 1 : o.u; if (u <= 0) return; const size = o.size || 150, z = u < .3 ? lerp(1.5, 1, outCubic(u / .3)) : 1 + Math.sin((u - .3) * 12) * .02 * (1 - u);
+  c.save(); c.translate(x, y); c.scale(z, z); c.globalAlpha = clamp(u * 4); c.font = `${size}px ${FONT.head}`; c.textAlign = 'center'; c.textBaseline = 'middle'; const t = text.toUpperCase(), w = c.measureText(t).width; const fit = w > 940 ? 940 / w : 1; c.scale(fit, fit);
+  c.lineJoin = 'round'; c.lineWidth = size * .09; c.strokeStyle = 'rgba(10,14,34,.9)'; c.strokeText(t, 0, 0); const g = c.createLinearGradient(0, -size * .5, 0, size * .5); g.addColorStop(0, '#FFE49A'); g.addColorStop(.55, '#F5B63A'); g.addColorStop(1, '#C98410'); c.fillStyle = g; c.fillText(t, 0, 0);
+  c.fillStyle = 'rgba(246,239,223,.55)'; c.fillRect(-w / 2 * clamp(u * 1.4), size * .56, w * clamp(u * 1.4), 4); c.restore() }
