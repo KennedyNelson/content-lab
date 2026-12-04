@@ -249,3 +249,16 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - pace: 30.2 s, 8 lines, ~11 shots; -18.4 LUFS. Research: web search (Oxford news, ScienceDaily, Live Science; Meta newsroom 2015).
 - QA fixes: wide opening shot too small/empty (tightened), legacy board cards too high with empty lower half (moved down, enlarged), payoff phone covered Battery's reaction (phone smaller, moved left), hand-fixed caption timings for the hook, whisper and last line.
 - push note: git proxy refused KennedyNelson/content-lab; pushed via the funwithken-videos rename route (TOOLS.md).
+
+## 2026-12-04 | Instagram (account: kaalujokes, kis_kadar_kaali) | Lane (b) dark/absurd premise | "Paanch sau"
+- link: https://www.instagram.com/reel/Dgh6atViDLC/ (media id 18148951228592930), posted 2026-12-04 19:55 IST via Composio (account instagram_rugate-iceman, ig_user_id 28634952752843590), username verified kis_kadar_kaali, share_to_feed true, caption "Udhaar wapas lene ka tareeka 💀" + #kaalujokes #desicomedy #darkhumor #udhaar #relatable
+- file 2026-12-04-paanch-sau-reel.mp4 (repo root); source studio/episodes/2026-12-04-paanchsau (asm.py, lines.json with direction, script.json), studio/src/stickman-gary/ep-paanchsau.js
+- idea: friend will not return ₹500, so Kalu plays dead. Battery wails and swears he was about to return it; Kalu sits up with a QR card; Battery "dies" too; Kalu: "murde ka angootha bhi chalta hai", presses his thumb on the phone, ₹500 PAID, Battery's eyes snap open.
+- style: rigged 2D engine, moving camera (push-ins, dutch angles, close-ups, thumb insert, payment screen); one top setup line; no spoken hook; Roman Hinglish captions.
+- looks: Kalu quiff-cobalt-kurta (NEW, KALU_LOOKS[11]); Battery part-cream-kurta (NEW, BATTERY_LOOKS[11]); world: mauve front room at dusk, garlanded photo, draped platform.
+- voices: AI Awaaz V3, 1.2: Kalu = Kunal (AIA-ZM8X-Z736-GDJH, first use), Battery = Nikhil (AIA-QA53-3Z7M-QNPN, first use); punchline take 2 of 2. 229 characters (128,688 left).
+- SFX (sfx_library only, no music track): meme-violin-sad-violin, cid, spongebob-fail, D02_ye_leee, B25_arre_nhi.
+- 17.0 s, -15.9 LUFS. QA: Whisper turbo on final mix, no doubled words; silencedetect and freezedetect clean; contact sheet reviewed.
+- QA fixes: faces clipped at frame edges (reframed), Battery's fall passed in front of the platform too early, oversized fingerprint prop, phone overlapping in the final shot, QR card covering Battery's face.
+- research: Composio pass on kp_animatess (Df2DATLII6- 121x), wag_guy (DgXZRByiAAd 17.6x), zackvdesi (DgHTypyzkJr 174x); SWIPE.md 2026-12-04.
+- push note: pushed to origin (funwithken-videos, the old name of content-lab).
