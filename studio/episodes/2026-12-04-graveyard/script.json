@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "channel": "FunWithKen YouTube",
+  "content_type": "Type 3 mild dark comedy (with real facts)",
+  "title": "Facebook Is Slowly Becoming a Graveyard",
+  "hook": "HOOK-BANK #4 'Here's the hard truth' (firm, grounded, lower pitch, no smile; speed 1.05; 0.64 s real silence after)",
+  "pacing_brief": "~30 s, 8 lines, cut on every line, 2 explainer boards (dark: Oxford projection chart with ~2070 count-up; cream: legacy contact CAN'T/CAN cards), payoff = memorialised profile card with Battery's gulab-jamun face; ends on the payoff",
+  "trend": "December wedding season (world); digital afterlife / what happens to your accounts after death is a recurring viral curiosity topic",
+  "lines": "see lines.json (text, caption, direction)",
+  "facts": [
+    {"claim": "If no new users join after 2018, dead Facebook users could outnumber living ones by about 2070 (on screen labelled 'SCENARIO: NO NEW USERS AFTER 2018')", "source": "Öhman & Watson, 'Are the dead taking over Facebook? A Big Data approach to the future of death online', Big Data & Society 2019 (Oxford Internet Institute); University of Oxford news https://ox.ac.uk/node/1504611 ; ScienceDaily 2019-04-27 https://www.sciencedaily.com/releases/2019/04/190427104813.htm ; Live Science https://www.livescience.com/65351-dead-facebook-profiles-will-outnumber-living.html"},
+    {"claim": "A Facebook legacy contact can update a memorialised account's profile picture and cover photo, pin a post and answer friend requests, but cannot log in or read your messages; memorialised profiles show 'Remembering' next to the name", "source": "Meta newsroom 'Adding a Legacy Contact', Feb 2015, https://about.fb.com/news/2015/02/adding-a-legacy-contact/"}
+  ],
+  "voices": {"Kalu": "Rudra platform:5322 (1.05 hook, 1.1-1.15)", "Battery": "Veer platform:5333 (1.05 whisper, 1.15)"},
+  "credits_used": 431,
+  "stt_check": "sherpa Whisper base.en on every take: no doubled words"
+}
