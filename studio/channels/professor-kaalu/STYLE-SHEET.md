@@ -88,3 +88,6 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 ## Learned 2026-12-04 (1000-bottles reel)
 - Final loudness: use linear gain plus a limiter (ffmpeg volume=+7dB,alimiter=limit=0.84:level=false for a -24 LUFS mix). Single-pass loudnorm lifted the quiet parts and the hook pause no longer registered on silencedetect.
 - English V3 lines run long: for 20 to 25 s keep the whole script near 55 words.
+
+## Everyday-mysteries style (owner 2026-12-05)
+See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningful), per-section tints, numbered part tags, number bubbles, gauges, personified objects, presenter-in-bottom-third option, melodic near-pause-free delivery with a beat after the hook.

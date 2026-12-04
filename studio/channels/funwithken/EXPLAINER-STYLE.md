@@ -1,4 +1,4 @@
-<!-- MIRROR of professor-kaalu/EXPLAINER-STYLE.md for FunWithKen (owner 2026-11-29). Source of truth: professor-kaalu/EXPLAINER-STYLE.md. When one changes, copy it to the other. -->
+<!-- MIRROR of professor-kaalu/EXPLAINER-STYLE.md for FunWithKen. Source of truth: professor-kaalu/EXPLAINER-STYLE.md. -->
 # Professor Kaalu: SIGNATURE EXPLAINER STYLE (fixed template, owner brief 2026-11-29)
 Every explanation beat, diagram, counter and caption in every reel uses this system so viewers recognise us instantly. Code: `studio/src/stickman-gary/explain.js` (import it, do not re-invent colours or fonts). Evidence and per-reel analysis: `REFERENCES.md`. When the owner changes anything, edit this file AND explain.js in the same session.
 
@@ -44,3 +44,17 @@ Every explanation beat, diagram, counter and caption in every reel uses this sys
 
 ## 8. Checklist before sending any reel
 1. Palette only from PAL. 2. Headline Anton caps with blue chip word. 3. Source line present. 4. Nothing in the background faster than 420 px/s. 5. Captions English, pill style. 6. Emotional performance reviewed on the face and in the voice tags. 7. One wow number. 8. Contact sheet checked for overlaps.
+
+## 9. KIT v2 ELEMENTS (added 2026-12-05 from REFERENCES-2.md; code in explain.js)
+Signature stays (cream/dark boards, #334FB4, Anton/Inter). These elements add the vocabulary of the loved reference reels:
+- `tint(W,H,name,a)`: soft per-section wash over the board (warm, lavender, mint, rose, sky) at alpha ~.18; change it at each chapter/part (the references change background colour per chapter).
+- `tag(text,...)` numbered section tags ("PART #1", "MYTH #2", "SECRET INGREDIENT") at each chapter start.
+- `bubble(text,...)` number bubbles beside the part (-70%, <1%); blue normally, amber only for the beat's one wow number.
+- `leader(x1,y1,x2,y2,text,mode,{u})` line draws to a small name label.
+- `gauge(cx,cy,r,f,mode,{rainbow,left,right,value})` pH/meter/risk dial with moving needle (the one multi-colour element allowed).
+- `checkRows(items,...)` stacked checklist cards (warn/bad/ok) sliding in; `terminal(...)` "SCANNING... / SYSTEM OK" panel with 4 lights.
+- `faceOn(cx,cy,s,mood,t)` gives any object a face (happy/sad/angry/shock/proud) for personified parts.
+- `stamp(text,x,y,{color,rot,u})` REACTION STAMPS ("NOPE!", "GENIUS!", "NOT MY FAULT!"). They are allowed because they carry meaning and attach to an object; at most 2 per reel, never decoration; this does NOT reopen sound-word bursts (SPLAT, SIZZLE) or banners, which stay banned by CLEAN SCREEN.
+- `rewind(W,H,u)` VHS rewind glitch transition ("let's rewind") over ~0.8 s; calm, no flashing.
+- Demo/test: src/stickman-gary/ep-kitdemo.js (render sheet to see all elements).
+- Presenter layout option (reference A): Kalu or Battery in the bottom-left third acting every beat, explainer visual above, captions just above the presenter; or object-only layout (reference B) with the typewriter line + poster headline chips.

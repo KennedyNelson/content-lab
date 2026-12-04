@@ -23,3 +23,5 @@
 
 ## Animate skills (owner 2026-11-30)
 Besides the common toolbox, use studio/skills/animate-skills (graph, map-route, minimal-graphics, stick-figure) for fact, stats, geography and explainer reels. Read studio/skills/animate-skills/README.md first (install line, rules). Rotate with other styles; add our voice, captions, hook and 5 hashtags.
+
+- EVERYDAY MYSTERIES lane (owner 2026-12-05): informative AND funny reels about things people never think about but that exist in everyday life, structured per EVERYDAY-MYSTERIES.md and learned from REFERENCES-2.md (kit v2 elements in explain.js, section 9 of EXPLAINER-STYLE.md). Use for about 1 reel in 2. Format copied, subjects must stay clean/advertiser-safe.

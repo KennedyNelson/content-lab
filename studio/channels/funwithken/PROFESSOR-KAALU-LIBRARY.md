@@ -16,3 +16,6 @@ RULE: whenever a Short has an explanation board or any concept explained on a bo
 
 ## How a YouTube run uses it
 Step 2 of PROCESS.md: if the idea has an explanation board, build the board beats with explain.js in the engine and follow EXPLAINER-STYLE.md; YouTube differences only: advertiser-friendly tone, English, length by idea, music from the YouTube Audio Library at posting (quiet, never stealing focus).
+
+## Added 2026-12-05
+`EVERYDAY-MYSTERIES.md`, `REFERENCES-2.md` (mirrors here), frames `studio/refs/explainer-refs-2/`, and kit v2 functions (stamp, bubble, leader, gauge, checkRows, terminal, faceOn, tint, rewind) in `explain.js`; demo `ep-kitdemo.js`.
