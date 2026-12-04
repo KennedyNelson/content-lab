@@ -39,8 +39,8 @@ kirahy_mation, local__guyy, animation__world1, wag_guy, _tushtoonz, rcccreator.d
 - Owner update (2026-11-29) replaces the 2026-11-21 locked-frame choice: a locked frame feels slightly boring, so do NOT default to it. Every reel has MOVING frames (push-ins, whip pans, angle changes, parallax, camera follows the action) plus video graphics, sound effects (only from sfx_library) and motion graphics that support the concept (counters, callouts, overlays, impact effects, transitions). Keep the one top setup line. Use a held frame only for a single deliberate beat (a reaction or the last gag) inside a moving reel.
 - EXPLANATIONS: whenever a reel explains something (how a thing works, a fact, a rule, a diagram), build that beat with the Professor Kaalu explainer system: `EXPLAINER-STYLE.md` (mirror in this folder), `../professor-kaalu/STYLE-SHEET.md`, code `studio/src/stickman-gary/explain.js`, plus the styles-pack. Comedy stays Kalu's look; explanation beats use the Professor look.
 
-## Hook (owner correction 2026-11-21): OPTIONAL on this account
-Not a hard rule. Real-life relatable scenario reels (Kalu and girlfriend, Kalu and Battery, phone calls, everyday situations) must have NO opening hook line, since it spoils the ending; start directly in the situation. Reels built on a what-if, shocking claim or puzzle may open with a hook. Mix both; choose per script. See ../HOOKS.md.
+## Hook (owner 2026-12-05): MANDATORY and powerful on every reel
+See ../HOOKS.md universal rule. Open inside the situation with its strongest, most shocking or relatable line or visual (works on mute); never announce the punchline. The old 'no hook for situation reels' correction is retired.
 
 - SFX RULE (owner, 2026-11-29): EVERY Kalu (kalujokes / Kis Kadar Kaali) reel must use several well-timed sound effects from studio/sfx_library (reactions, punchlines, graphics, transitions): funnier and spicier. Never post a Kalu reel with no library SFX; log the SFX in PUBLISHED.md. Professor Kaalu is NOT bound by this: use SFX there only when required and appropriate.
 

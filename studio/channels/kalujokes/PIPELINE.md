@@ -8,7 +8,7 @@ Account job: comedy only (relatable, dark, crude, embarrassing, spicy masaledar)
 4. Never use an idea already in PUBLISHED.md; never copy a script, voice or shot.
 
 ## 1. Topic choice
-Pick one of four lanes, not the same lane twice in a row: (a) embarrassing real-life scenario (no hook), (b) dark/absurd premise, (c) invented-world story with an emotional or ironic ending (hook allowed), (d) friend/engineer/AI chat.
+Pick one of four lanes, not the same lane twice in a row: (a) embarrassing real-life scenario (strong hook line from inside the situation, no spoiler), (b) dark/absurd premise, (c) invented-world story with an emotional or ironic ending (hook allowed), (d) friend/engineer/AI chat.
 Pass test: a viewer would send it to a specific friend within 5 seconds; the whole joke is clear in one second; limits in LEGACY-SKILL section on humour limits hold. Write the opening line and the last beat first; if the last beat is weak, drop the topic. Tell the owner the research behind the pick in two lines (which reels or pattern it came from).
 
 ## 2. Build

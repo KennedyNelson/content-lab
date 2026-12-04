@@ -47,6 +47,6 @@ Lessons: (a) the engineer-and-AI chat is a proven relatable lane (use for kalujo
 We do not have to stay realistic. Unique, unthought-of premises ("everyone gets 1,000,000 steps") plus strong storytelling and an emotional or ironic ending are welcome on kalujokes and build real connection. Mix them with real-life scenario reels. A creative story may open with a hook line even though real-life scenarios do not.
 
 ## Use in a script
-- Pick the lane per idea: (1) embarrassing real-life scenario, no hook; (2) dark absurd premise; (3) invented-world story with an ending that lands emotionally; (4) engineer or friend and AI chat.
+- Pick the lane per idea: (1) embarrassing real-life scenario (powerful first-line hook, no spoiler); (2) dark absurd premise; (3) invented-world story with an ending that lands emotionally; (4) engineer or friend and AI chat.
 - Test: would a friend send this to another friend within five seconds? If not, sharpen the relatable moment.
 - Voice carries the joke: AI Awaaz V3, max tags (see ../VOICES.md).
