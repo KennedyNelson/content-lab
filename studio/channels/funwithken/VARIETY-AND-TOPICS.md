@@ -1,4 +1,5 @@
 # FunWithKen: VARIETY, CLEAN BOARDS, HOOKS AND BOLD TOPICS (owner 2026-12-05, binding; wins over older lines in RULES/PROCESS/STYLE-SYSTEM sections 1-2)
+Also read REFERENCE-LESSONS.md (element-by-element lessons from the loved Professor Kaalu reference reels) before choosing the look.
 Owner feedback: "always using the stickman style for Kalu and Battery ... very boring"; "choose from the different style sheets we have stored"; "explanation board: more clean, no unnecessary outline boxes on the text"; "topics more surprising and awe-inspiring"; "very powerful starting hooks"; "use all installed tools"; adult-leaning / taboo-but-normal topics (sex education etc.) explained creatively.
 
 ## 1. STYLE FAMILIES and the rotation rule
