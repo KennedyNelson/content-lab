@@ -1,4 +1,5 @@
 # >>> 2026-12-05 owner directive: dialogue MUST be maximum-emotion with maximum variation (newest AI Awaaz model, see ../VOICES.md top block + tools/emotion_check.py); captions have NO background box and are slightly smaller (see ../STYLE-SYSTEM.md). Binding for this account. <<<
+- CHARACTERS ARE OPTIONAL (owner 2026-12-05, all accounts): reels may be character-free minimal creative explainers on-theme; see ../STYLE-SYSTEM.md.
 
 # kalujokes rules (current only)
 - STATUS: automation PAUSED by the owner (2026-11-21). Do not run the daily task or post until he re-enables it.

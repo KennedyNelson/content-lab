@@ -1,4 +1,5 @@
 # >>> 2026-12-05 owner directive: dialogue MUST be maximum-emotion with maximum variation (newest AI Awaaz model, see ../VOICES.md top block + tools/emotion_check.py); captions have NO background box and are slightly smaller (see ../STYLE-SYSTEM.md). Binding for this account. <<<
+- CHARACTERS ARE OPTIONAL (owner 2026-12-05 02:56 IST, all accounts): not every reel needs Kalu/Battery or any character. Concept explainers can be character-free: minimal, creative, funny, relatable, unique, on-theme (kit v1+v2 boards, diagrams, gauges, typographic/object animation, personified or abstract visuals). Vary: roughly half of explainer reels may be character-free; characters stay for banter/rage-bait/story beats. Voice emotion and box-free caption rules still apply (narration must act).
 
 # Professor Kaalu rules (current only)
 - STATUS (2026-11-28): the daily scheduled task is PAUSED (it ran once on 2026-11-21, disabled 2026-11-22). Do not post anywhere until the owner switches the task back on.

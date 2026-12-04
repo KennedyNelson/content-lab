@@ -1,4 +1,5 @@
 # >>> 2026-12-05 owner directive: dialogue MUST be maximum-emotion with maximum variation (newest AI Awaaz model, see ../VOICES.md top block + tools/emotion_check.py); captions have NO background box and are slightly smaller (see ../STYLE-SYSTEM.md). Binding for this account. <<<
+- CHARACTERS ARE OPTIONAL (owner 2026-12-05, all accounts): reels may be character-free minimal creative explainers on-theme; see ../STYLE-SYSTEM.md.
 
 # FunWithKen rules (current only)
 - STATUS: LIVE again (2026-11-21), a trial of a few days. One video a day by the daily task (any manual run is published public; PRIVATE only for a video that fails QA).
