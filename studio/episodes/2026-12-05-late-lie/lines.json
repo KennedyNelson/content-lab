@@ -1,0 +1,7 @@
+[["k","[sigh] अबे कहाँ है तू? <emphasis>एक घंटा</emphasis> हो गया यार!","fed up, 4: tired, anger rising"],
+["b","अरे... [breath] बस भाई! निकल गया, <emphasis>दो मिनट</emphasis> में पहुँच रहा हूँ!","fake alert, 3: just woke, overcompensating"],
+["k","अच्छा? हम्म... <decrease-intensity>अभी कहाँ पहुँचा?</decrease-intensity>","deadpan suspicious, 2"],
+["b","अरे यार... <soft>ट्रैफ़िक</soft> में हूँ भाई, बहुत जाम है यार... [breath]","lying half asleep, 2: yawn"],
+["k","हम्म... [pause] भाई, मैं तेरे घर के <emphasis>नीचे</emphasis> खड़ा हूँ।","calm deadpan, 3, one crack on 'neeche' (PUNCH)"],
+["b","... [pause] <soft>कौन सा घर?</soft>","frozen panic denial, 4, tiny voice"],
+["k","[chuckle] साले, <loud>रज़ाई हटा</loud> और खिड़की से देख!","amused fury, 5, loud"]]
