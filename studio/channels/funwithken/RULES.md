@@ -11,3 +11,6 @@
 ## Animate skills (owner 2026-11-30)
 studio/skills/animate-skills (graph, map-route, minimal-graphics, stick-figure) are available as extra styles for informational Shorts when this channel runs. Read studio/skills/animate-skills/README.md first. Rotate styles.
 - EVERYDAY MYSTERIES (owner 2026-12-05): funny knowledge Shorts follow funwithken/EVERYDAY-MYSTERIES.md and REFERENCES-2.md (mirrors) with the kit v2 elements in explain.js (EXPLAINER-STYLE.md section 9).
+
+## Reference digest (2026-12-05)
+Same informational grammar as channels/professor-kaalu/RULES.md 'Reference digest': see refs/dm-reels-2026-12-04/ANALYSIS.md and refs/FLAT2D-STYLE-SPEC.md.

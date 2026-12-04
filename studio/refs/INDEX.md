@@ -28,3 +28,5 @@ Each video has a `-sheet.jpg` next to it: a quick contact sheet (a frame every ~
 ## Our own outputs are NOT references
 Finished reels and videos live under `studio/episodes/` and the repo root. Do not copy them here.
 - kalu-battery-sheet-2026-11-30.jpg: owner's current Kalu and Battery character sheet (blue tee/long messy hair Kalu, green tee/glasses side-part Battery), sent 2026-11-30 for the Wan reference test.
+
+- **dm-reels-2026-12-04/** (owner, 2026-12-05): screen recording of ~10 DM'd reels. FAVOURITE = zackvdesi 'Ek Baal Le Kr Aao' (flat 2D bright cartoon, one locked frame). Also kp_animatess car reel, nikhiltoonz, baichodikamkar 'Tatti ka safar' (informational flat infographic comic), plus 3D/explainer refs. Read `ANALYSIS.md` there and `refs/FLAT2D-STYLE-SPEC.md` (build recipe) BEFORE building any reel. Four trimmed clips + contact sheets stored.

@@ -10,6 +10,7 @@ Instagram cannot be downloaded from the workspace. So most references are stored
 | FunWithKen | same 11 (mirror) + old YouTube refs in refs/stickman (3 stills), refs/neon-pit | channels/funwithken/REFERENCES.md |
 | kaizenKen | 8 (7 shared with Professor + 1 talking-head reel, ashokreddyai) | channels/kaizenken/STYLE-SHEET.md |
 | Project Kaizen, sports-community | none yet | n/a |
+| DM reels batch 3 (2026-12-04, shared by all) | 10 reels from one screen recording; 4 clips + sheets stored in refs/dm-reels-2026-12-04/ (flat 2D favourite: zackvdesi baba reel) | refs/FLAT2D-STYLE-SPEC.md, refs/dm-reels-2026-12-04/ANALYSIS.md |
 
 ## How they are used today
 The lessons were DEDUCED into the style sheets / learnings files (formulas, grammar, do/don't). The scheduled tasks read PIPELINE + STYLE-SHEET + RULES, so they get the deduced rules every run, but they do NOT open the individual reference notes or sheets each time. That is the gap.
