@@ -1,3 +1,7 @@
+# >>> OWNER DIRECTIVE 2026-12-05 (BINDING, every account) <<<
+- VOICE: newest AI Awaaz model (V3 Expressive today; check list_models each run), MAXIMUM emotion and variation in every line, speed varied per line, tag-stacked, emotion gate with studio/tools/emotion_check.py. Full rules: VOICES.md top block. Explainer narration must act, not read.
+- CAPTIONS: NO background box, pill or card behind captions. Text only, slightly smaller (60 px, was 74), heavy dark outline for readability, only the 1-2 key words coloured amber. Implemented in explain.js caption(); any other caption renderer (toon.js, Remotion) must follow the same look.
+
 # STYLE SYSTEM: the shared look, motion and sound rules for ALL accounts (owner, 2026-11-29)
 Built during the Professor Kaalu space-jump reels (v1 to v3). Read with HOOK-BANK.md, HOOKS.md and VOICES.md. Account files may add rules but never undo these without the owner. YouTube (FunWithKen, kaizenken) and Instagram (professor-kaalu, kalujokes) all use it; where an account has its own tone (humour level, language) that stays separate.
 

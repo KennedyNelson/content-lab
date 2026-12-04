@@ -1,3 +1,5 @@
+# >>> 2026-12-05 owner directive: dialogue MUST be maximum-emotion with maximum variation (newest AI Awaaz model, see ../VOICES.md top block + tools/emotion_check.py); captions have NO background box and are slightly smaller (see ../STYLE-SYSTEM.md). Binding for this account. <<<
+
 # Professor Kaalu rules (current only)
 - STATUS (2026-11-28): the daily scheduled task is PAUSED (it ran once on 2026-11-21, disabled 2026-11-22). Do not post anywhere until the owner switches the task back on.
 - Account: Instagram professor_kaalu (formerly professor.jhaatuke, formerly "Professor Jhatu"), ig_user_id 28743020845381144, Composio account alias instagram_geira-imam (verified 2026-11-28). Post with this ID and alias only and verify the returned username is professor_kaalu. Never use the Kalu account (28634952752843590).

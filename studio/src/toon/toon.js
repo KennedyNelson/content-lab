@@ -85,9 +85,9 @@ export function finish(t) {
 // word captions (white, black outline, yellow keyword), popped on start
 export function captions(groups, t, keys, y = 1690) {
   let g = null; for (const k of groups) if (t >= k.s - .04 && t < k.e) g = k; if (!g) return;
-  const u = clamp((t - g.s) / .11), z = lerp(.75, 1, back(u)); c.save(); c.translate(W / 2, y); c.scale(z, z); c.font = '900 84px Inter'; c.textBaseline = 'middle';
+  const u = clamp((t - g.s) / .11), z = lerp(.75, 1, back(u)); c.save(); c.translate(W / 2, y); c.scale(z, z); c.font = '900 70px Inter'; c.textBaseline = 'middle';
   const parts = g.txt.split(' '), sp = 24, ws = parts.map(p => c.measureText(p).width); const tw = ws.reduce((a, b) => a + b, 0) + sp * (parts.length - 1); const fit = tw > 960 ? 960 / tw : 1; c.scale(fit, fit); let x = -tw / 2;
-  c.textAlign = 'left'; parts.forEach((p, i) => { c.lineJoin = 'round'; c.strokeStyle = '#000'; c.lineWidth = 18; c.strokeText(p, x, 0); c.fillStyle = keys.test(p) ? '#FFD93B' : '#FFFFFF'; c.fillText(p, x, 0); x += ws[i] + sp }); c.restore();
+  c.textAlign = 'left'; parts.forEach((p, i) => { c.lineJoin = 'round'; c.strokeStyle = '#000'; c.lineWidth = 15; c.strokeText(p, x, 0); c.fillStyle = keys.test(p) ? '#FFD93B' : '#FFFFFF'; c.fillText(p, x, 0); x += ws[i] + sp }); c.restore();
 }
 export function groupWords(ws) {
   const o = []; let cur = []; const flush = () => { if (cur.length) { o.push({ txt: cur.map(w => w.w).join(' '), s: cur[0].s, e: cur[cur.length - 1].e }); cur = [] } };

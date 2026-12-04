@@ -68,13 +68,11 @@ export function bar(x, y, w, h, f, mode, o = {}) { c.save(); const d = isDark(mo
 // ---------- speaker-coded caption (use over stories and over boards) ----------
 // Calm lower-third: ink pill, cream text, key words as blue chips. who: 'k' | 'b' | 'n' -> small speaker dot colour (Kalu cream-ringed blue, Battery amber, narrator none).
 export function caption(groups, t, keys, W, y, who) {
+  // OWNER 2026-12-05: NO background box/pill behind captions, slightly smaller text. Readability comes from a dark outline; key words are coloured (amber), not boxed.
   let g = null; for (const k of groups) if (t >= k.s - .03 && t < k.e) g = k; if (!g) return;
-  const u = clamp((t - g.s) / .14), z = lerp(.94, 1, outBack(u)); c.save(); c.translate(W / 2, y); c.scale(z, z); c.globalAlpha = clamp(u * 3);
-  c.font = `800 74px ${FONT.body}`; const parts = g.txt.split(' '), sp = 22, ws = parts.map(p => c.measureText(p).width + (keys.test(p) ? 36 : 0)); const tw = ws.reduce((a, b) => a + b, 0) + sp * (parts.length - 1); const fit = tw > 900 ? 900 / tw : 1; c.scale(fit, fit);
-  if (CLEAN) { c.textBaseline = 'middle'; c.textAlign = 'left'; c.lineJoin = 'round'; const tw2 = parts.reduce((q, p) => q + c.measureText(p).width, 0) + sp * (parts.length - 1); let xx = -tw2 / 2; if (who === 'b' || who === 'k') { c.fillStyle = who === 'b' ? PAL.amber : PAL.blueSoft; c.beginPath(); c.arc(-tw2 / 2 - 34, 4, 13, 0, 7); c.fill() } parts.forEach((p, i) => { const hi = keys.test(p), cw = c.measureText(p).width; c.lineWidth = 16; c.strokeStyle = 'rgba(8,10,22,.88)'; c.strokeText(p, xx, 4); c.fillStyle = hi ? PAL.amber : PAL.cream; c.fillText(p, xx, 4); xx += cw + sp }); c.restore(); return }
-  c.fillStyle = 'rgba(15,19,34,.82)'; c.beginPath(); c.roundRect(-tw / 2 - 44, -64, tw + 88, 128, 40); c.fill();
-  if (who === 'b' || who === 'k') { c.fillStyle = who === 'b' ? PAL.amber : PAL.blueSoft; c.beginPath(); c.arc(-tw / 2 - 44, -64, 17, 0, 7); c.fill() }
-  let x = -tw / 2; c.textBaseline = 'middle'; c.textAlign = 'left'; parts.forEach((p, i) => { const hi = keys.test(p); if (hi) { c.fillStyle = PAL.blue; c.beginPath(); c.roundRect(x, -50, ws[i], 100, 26); c.fill() } c.fillStyle = PAL.cream; c.fillText(p, x + (hi ? 18 : 0), 4); x += ws[i] + sp }); c.restore() }
+  const u = clamp((t - g.s) / .14), z = lerp(.95, 1, outBack(u)); c.save(); c.translate(W / 2, y); c.scale(z, z); c.globalAlpha = clamp(u * 3);
+  c.font = `900 60px ${FONT.body}`; const parts = g.txt.split(' '), sp = 18, ws = parts.map(p => c.measureText(p).width); const tw = ws.reduce((a, b) => a + b, 0) + sp * (parts.length - 1); const fit = tw > 940 ? 940 / tw : 1; c.scale(fit, fit);
+  let x = -tw / 2; c.textBaseline = 'middle'; c.textAlign = 'left'; c.lineJoin = 'round'; c.lineWidth = 13; parts.forEach((p, i) => { const hi = keys.test(p); c.strokeStyle = 'rgba(15,19,34,.96)'; c.strokeText(p, x, 4); c.fillStyle = hi ? PAL.amber : PAL.cream; c.fillText(p, x, 4); x += ws[i] + sp }); c.restore() }
 // ---------- calm-motion helpers ----------
 // RULE: nothing in the BACKGROUND moves faster than MAXBG px/s; camera zoom <= 6 %/s; shake amplitude <= 4 px; no full-screen streak fields.
 export const MAXBG = 420;
