@@ -12,6 +12,7 @@ export const KALU_LOOKS = [
   { name: 'curly-foam-pink-towel', hair: 'curly', hairFill: '#15110f', body: '#6b3f22', tw: 62, torso: 232, legH: 292, r: 118, shoe: '#2B6FD6' }, // [8] 2026-12-03 IG paanch minute (bath: shampoo foam + pink towel)
   { name: 'spiky-emerald-jacket', hair: 'spiky', hairFill: '#15110f', body: '#1F7A4D', tw: 66, torso: 230, legH: 295, r: 120, shoe: '#F4EFE3' }, // [9] 2026-12-03 IG 52 cards
   { name: 'bun-marigold-kurta', hair: 'bun', hairFill: '#15110f', body: '#E39B1B', tw: 56, torso: 250, legH: 300, r: 114, shoe: '#7A4B2A' }, // [10] 2026-12-04 YT graveyard (wedding kurta, tall and lean)
+  { name: 'quiff-cobalt-kurta', hair: 'quiff', hairFill: '#15110f', body: '#2F55B8', tw: 60, torso: 228, legH: 292, r: 120, shoe: '#222' }, // [11] 2026-12-04 IG paanch sau
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },
@@ -25,4 +26,5 @@ export const BATTERY_LOOKS = [ // always spectacles
   { name: 'buzz-white-banian', hair: 'buzz', hairFill: '#2A1D16', body: '#FAF7EE', tw: 58, torso: 232, legH: 298, r: 112, shoe: '#E8553D', skin: '#E8B98F' }, // [8] 2026-12-03 IG paanch minute
   { name: 'curly-sky-hoodie', hair: 'curly', hairFill: '#2A1D16', body: '#5BB3E8', tw: 60, torso: 218, legH: 286, r: 116, shoe: '#222', skin: '#EBC49A' }, // [9] 2026-12-03 IG 52 cards (+ red muffler)
   { name: 'spiky-maroon-nehru', hair: 'spiky', hairFill: '#2A1D16', body: '#7A1F3D', tw: 70, torso: 214, legH: 280, r: 120, shoe: '#D9A033', skin: '#E8B98F' }, // [10] 2026-12-04 YT graveyard (wedding Nehru jacket, short and round)
+  { name: 'part-cream-kurta', hair: 'part', hairFill: '#4a3020', body: '#EFE2C4', tw: 58, torso: 224, legH: 290, r: 114, shoe: '#7A4B2A', skin: '#E8B98F' }, // [11] 2026-12-04 IG paanch sau
 ];

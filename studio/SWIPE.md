@@ -53,3 +53,11 @@ Outlier multiple = plays / account median.
 - _tushtoonz (6,996, median 28,408): 171.8x 4,879,862 8.8 s tag-a-friend crude gag (Detzre0BZVa); 111.3x 3,161,089 (Dd6BmWIB7Iz); 30.1x 855,614 "Pov" wedding-night gag (DgPzJp9TVNV).
 - Formula taken (not scripts): partner on the phone + a lie that gets exposed + a stern-dad judgement beat, one cheeky last line. Confidence low (36 reels, 3 accounts). Web search for trends gave only generic pages.
 - Used for the 2026-12-03 Kalu reel "Paanch minute".
+
+## 2026-12-04 browserless quick pass (Composio scrapecreators; 3 FOLLOW-LIST accounts, latest 12 each)
+Outlier multiple = plays / account median of latest 12.
+- kp_animatess (48,903 followers, median 125,540): 121.3x 15,227,152 "Ek baar fail karwa do bhagwan" 19.1 s (Df2DATLII6-; transcript read: friend cries because he might pass, papa threatens marriage if he fails); 39.9x 5,004,691 "Men will be men" 13.2 s (DgAXPbDIxu0); 20.7x 2,599,245 "Bhol bhala Boyfriend" 16.1 s (DgaBwPFI1yj).
+- wag_guy (507,646, median 409,929): 17.6x 7,220,395 "Ab to bahut der ho chuki hai" 13.0 s (DgXZRByiAAd; transcript: calm confirmation of an instruction when it is too late); 6.2x 2,550,478 (Dgg6J2rCEv2).
+- zackvdesi (2,103, median 19,481): 174x 3,390,527 "Friends in every group" 9.6 s (DgHTypyzkJr); 81.8x "Lg gayi Gov job" 18.0 s; 63.3x "Chacha" 10.0 s.
+- Formula taken (not scripts): a friend-type everyone knows, one location, the expected reaction flips, one cold last line, 10-19 s. Web search for December trends gave only generic pages. Confidence low (36 reels, 3 accounts).
+- Used for the 2026-12-04 Kalu reel "Paanch sau" (friend who will not return ₹500; playing dead).
