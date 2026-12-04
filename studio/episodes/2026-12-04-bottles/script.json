@@ -1,0 +1,7 @@
+{"topic":"Interview puzzle: 1,000 bottles, exactly 1 bad, find it with 10 test strips in one round (binary numbering)","type":"brain / interview puzzle (no rage bait)","language":"English voice, English captions",
+"hook":"HOOK-BANK #3 Let me save you some time (confident, brisk, friendly; ~0.57 s silence after it)",
+"voices":"AI Awaaz V3: Kalu = Rudra (platform:5322, 1.1-1.18), Battery = Veer (platform:5333, 1.12-1.18). Spoken text and direction in lines.json",
+"sources":["PBS: Can you solve the poison wine challenge https://www.pbs.org/video/can-you-solve-the-poison-wine-challenge-kzohvo","A King, 1000 Bottles of Wine, 10 Prisoners and a Drop of Poison https://medium.com/i-math/a-king-1000-bottles-of-wine-10-prisoners-and-a-drop-of-poison-2dd1959a8dd2","DEV Community, using binary to solve the poisoned barrel puzzle https://dev.to/michi/using-binary-to-solve-the-poisoned-barrel-puzzle-4hhg"],
+"computed":["numbers 1..1000 all have distinct 10-digit binary codes; 2^10 = 1,024","693 = 512+128+32+16+4+1 = 1010110101 (illustrative example)","2^20 = 1,048,576"],
+"assumptions":"exactly one bad bottle and a perfectly reliable test (stated on screen on the payoff)",
+"caption":"10 strips, 1000 bottles #puzzle #interviewquestions #binary #maths #brainteaser"}

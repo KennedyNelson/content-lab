@@ -1,0 +1,65 @@
+[
+{
+"line": 0,
+"sp": "k",
+"start": 0.04,
+"end": 1.558,
+"text": "Let me save you some time."
+},
+{
+"line": 1,
+"sp": "k",
+"start": 2.378,
+"end": 5.595,
+"text": "One bad bottle in a thousand... and you need only 10 test strips!"
+},
+{
+"line": 2,
+"sp": "b",
+"start": 5.675,
+"end": 7.914,
+"text": "10?! For a thousand? No way..."
+},
+{
+"line": 3,
+"sp": "k",
+"start": 7.994,
+"end": 9.98,
+"text": "Number every bottle in binary."
+},
+{
+"line": 4,
+"sp": "k",
+"start": 10.06,
+"end": 12.257,
+"text": "Where its digit is 1... that strip gets a drop."
+},
+{
+"line": 5,
+"sp": "k",
+"start": 12.337,
+"end": 14.378,
+"text": "Wait just once... red means 1."
+},
+{
+"line": 6,
+"sp": "b",
+"start": 14.458,
+"end": 15.68,
+"text": "It's spelling the bottle!"
+},
+{
+"line": 7,
+"sp": "k",
+"start": 15.84,
+"end": 17.464,
+"text": "Number 693... Caught."
+},
+{
+"line": 8,
+"sp": "k",
+"start": 17.764,
+"end": 20.541,
+"text": "And with 20 strips? Over a million bottles!"
+}
+]
