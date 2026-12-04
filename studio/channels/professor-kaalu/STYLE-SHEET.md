@@ -23,7 +23,7 @@ Reference reels for this account: owner will send them. Add what they teach to t
 - Hindi, English, or any other language, but ONE language per reel, never mixed in a reel. Every topic can be made in more than one language as separate reels.
 
 ## Tone and pace
-- Exciting, energetic, friendly and warm. Advertiser-safe for knowledge reels (no swearing, no hate, no sexual content); rage-bait reels follow the limits above.
+- Exciting, energetic, friendly and warm. Knowledge reels: no swearing, no hate; adult-leaning everyday subjects are allowed in the EVERYDAY MYSTERIES lane (educational, non-explicit, see EVERYDAY-MYSTERIES.md); rage-bait reels follow the limits above.
 - Quick, never slow or boring. Frames keep changing (a new picture or angle every 1 to 3 s), but every beat must be easy to understand on first listen. Do not stack facts.
 - Captions on screen for every spoken word group; no other unnecessary text.
 
@@ -51,7 +51,7 @@ Reference reels for this account: owner will send them. Add what they teach to t
 - Length: 25 to 30 seconds.
 - Change the animation style per reel from the library (Comic Art, Pixel Art, Chalkboard, Glow Sketch, PS2, Flat Vector, etc.), choosing the best fit for the script. v2 Melanin = Comic Art (ep-melanin2.js).
 - (2026-11-29, v2 feedback) A reel must have real MOTION GRAPHICS: shots change every 1 to 3 s with camera push-ins, whip-pans, travel/walk-ins, jumps, thrown props, animated diagrams. Characters standing still with a tiny shake is rejected. Sprite puppets are fine only if animated this way (ep-melanin3.js is the reference); otherwise drop the sheet and use a library style.
-- Target 20 to 25 s. Hindi dialogue uses pure Hindi words (no English loanwords) to keep an Indian accent; both boys must sound Indian.
+- Target 20 to 25 s (everyday-mystery explainers 30 to 60 s). Hindi dialogue uses pure Hindi words (no English loanwords) to keep an Indian accent; both boys must sound Indian.
 - (2026-11-29, v3 feedback) Sprite-sheet puppets are REJECTED: they look like stills glued together and head swaps show duplicate overlapping layers. Use the rigged 2D engine (studio/src/stickman-gary/engine.js man()+walk()) so characters really walk, gesture, hop and react. Reference: ep-melanin4.js.
 - No giggles or [chuckle] tags unless the script truly needs a laugh; never after the first or last line by default.
 - (2026-11-29, v4 feedback) VARIETY EVERY REEL: change hair style, outfit colours and body shape for both characters (library: studio/src/stickman-gary/looks.js; pick a look not used recently). Fixed identity only: Kalu = dark brown skin; Battery = spectacles. Also vary the world/setting and, where possible, the animation style or engine.

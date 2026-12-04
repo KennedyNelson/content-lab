@@ -1,7 +1,7 @@
 # REFERENCES-2: two explainer reels the owner loves (screen recording 2026-12-05)
 Owner brief: they are informative AND funny, about things people never think about but that exist in everyday life. Learn the animation, motion graphics, visual elements, audio expression, script and theme; use them in the scheduled automation. Frames: studio/refs/explainer-refs-2/ (sheets with time stamps). Claude cannot hear audio: the audio notes come from measured pitch, loudness and pauses plus the on-screen words; the owner should confirm tone by ear.
 
-NOTE ON TOPICS: both reels are about embarrassing body/hygiene subjects (adult-leaning). We copy the FORMAT, structure, humour devices and the "taboo-but-universal question" theme, NOT the subjects. Our account stays advertiser-safe (see EVERYDAY-MYSTERIES.md for clean topics).
+NOTE ON TOPICS: both reels are about embarrassing body/hygiene subjects (adult-leaning). OWNER 2026-12-05: such subjects are ALLOWED for us (see EVERYDAY-MYSTERIES.md guardrails); copy format, structure, humour devices and the taboo-but-universal angle.
 
 ## A. @kirikaczmarek, "What does [it] actually taste like?" (~88 s; "Science that makes you go WAIT, WHAT?"; AI-generated)
 **Look.** Presenter character (cartoon woman, pink sweater) fixed in the bottom-left third, always visible, acting every beat (hands up, point, head in hands, squint). Big explainer visual fills the upper 60 %. Captions sit just above the presenter. Every SECTION has its own pastel background (navy starry title, ice blue, cream, lavender, cream-yellow, blush, mint, pink, beige): the colour change marks "new chapter". Torn-paper title card in the first second.
@@ -27,7 +27,7 @@ NOTE ON TOPICS: both reels are about embarrassing body/hygiene subjects (adult-l
 6. **Chapter structure**: numbered parts / myths, each with a tag, its own background tint or banner colour, and a clean transition.
 7. **Reassurance + share close**: myth-bust, "when to worry", then a share/comment prompt and a one-line takeaway. (Our rule: no closing moral card; a short share/comment prompt is allowed.)
 8. **Never static**: new visual every 1-2.5 s, captions every ~1 s, voice almost pause-free but melodic.
-9. **Length**: both run 88-113 s. Our default stays 20-25 s unless the owner says otherwise; take the chapter structure but cut to 2-3 parts.
+9. **Length**: both run 88-113 s. OWNER 2026-12-05: our length for this lane is 30-60 s (never over 60 s); use the chapter structure with 3-4 parts.
 
 ## How we apply it (binding for the scheduled automation)
 - Read EVERYDAY-MYSTERIES.md (topic and script template) and EXPLAINER-STYLE.md section 9 (kit v2 elements) before every reel.

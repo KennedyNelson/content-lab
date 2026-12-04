@@ -40,7 +40,7 @@ Every explanation beat, diagram, counter and caption in every reel uses this sys
 - Characters stay stickmen (rigged engine) in a lit, varied set; the explanation parts cut to boards.
 
 ## 7. Pace
-- 20 to 25 s for fact reels, up to 45 s for a true story. A beat changes every 1.5 to 3 s. First second = hook, first 3 s = wow promise.
+- 20 to 25 s for fact reels, 30-60 s (max 60) for everyday-mystery explainers, up to 45 s for a true story. A beat changes every 1.5 to 3 s. First second = hook, first 3 s = wow promise.
 
 ## 8. Checklist before sending any reel
 1. Palette only from PAL. 2. Headline Anton caps with blue chip word. 3. Source line present. 4. Nothing in the background faster than 420 px/s. 5. Captions English, pill style. 6. Emotional performance reviewed on the face and in the voice tags. 7. One wow number. 8. Contact sheet checked for overlaps.
