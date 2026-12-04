@@ -84,3 +84,7 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 - A probability claim must be hedged in the VOICE too ("लगभग पक्का"), not only on screen.
 - A hook pause set to 0.55 s in asm.py measured 0.48 at -35 dB; set 0.6 to land at 0.5 s or more. CAP accepts a per-pause list for one line (episode 2026-12-03-cards-ik/asm.py).
 - Camera zoom multiplies background drift: keep drift x zoom under 420 px/s.
+
+## Learned 2026-12-04 (1000-bottles reel)
+- Final loudness: use linear gain plus a limiter (ffmpeg volume=+7dB,alimiter=limit=0.84:level=false for a -24 LUFS mix). Single-pass loudnorm lifted the quiet parts and the hook pause no longer registered on silencedetect.
+- English V3 lines run long: for 20 to 25 s keep the whole script near 55 words.

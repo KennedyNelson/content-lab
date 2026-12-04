@@ -262,3 +262,14 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - QA fixes: faces clipped at frame edges (reframed), Battery's fall passed in front of the platform too early, oversized fingerprint prop, phone overlapping in the final shot, QR card covering Battery's face.
 - research: Composio pass on kp_animatess (Df2DATLII6- 121x), wag_guy (DgXZRByiAAd 17.6x), zackvdesi (DgHTypyzkJr 174x); SWIPE.md 2026-12-04.
 - push note: pushed to origin (funwithken-videos, the old name of content-lab).
+
+## 2026-12-04 | Instagram (account: Professor Kaalu, professor_kaalu) | Topic type: brain / interview puzzle (RAGE BAIT no) | "10 strips, 1000 bottles"
+- link: https://www.instagram.com/reel/Dgh6fEOgoNz/ (media id 18121038182150293), posted 2026-12-04 19:57 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), username verified professor_kaalu, share_to_feed true, caption "10 strips, 1000 bottles" + #puzzle #interviewquestions #binary #maths #brainteaser
+- file 2026-12-04-1000-bottles-10-strips.mp4 (repo root); source studio/episodes/2026-12-04-bottles (asm.py, lines.json, script.json with sources), studio/src/stickman-gary/ep-bottles.js
+- idea: exactly one of 1,000 juice bottles is bad; number each in binary, give strip k a drop from every bottle whose digit k is 1, wait once, and the red strips spell the number (example 693). Payoff: 20 strips cover 1,048,576 bottles. Assumes a perfect test (stated on screen).
+- language: English voice, English captions. Hook: HOOK-BANK #3 "Let me save you some time" (confident, brisk; ~0.57 s silence after).
+- style: rigged engine + signature explainer kit (1,000-dot bottle grid, test strips, binary digit tiles, amber count-ups); dusk juice-bottling lab world; calm motion.
+- looks: Kalu afro-coral-tee (KALU_LOOKS[12]), Battery mohawk-mustard-sweatshirt + teal apron (BATTERY_LOOKS[12]).
+- voices: AI Awaaz V3, Kalu = Rudra (5322), Battery = Veer (5333), 1.1 to 1.18. 529 characters incl. 4 shorter retakes (128,159 left).
+- length 21.2 s, -17.5 LUFS, no baked music, light synthesized whoosh/pop/ding.
+- QA fixes: first takes too long (4 lines shortened and regenerated); window glare behind headlines dimmed; reveal card moved off the characters; sum count-up finished before the cut; empty-board moments tightened. STT (Whisper base.en) matched the script, no doubled words.
