@@ -8,3 +8,5 @@
 - Third-party IP: no leagues' logos, club crests, player photos or team names as if affiliated; no copyrighted music. Generic sports imagery and our own graphics are fine.
 - Look: brand.css (provisional) and STYLE-SHEET.md. Video 9:16 1080x1920 30 fps (nothing in the top 240 / bottom 350 px), 16:9 for web; draft first; hook in the first second (../HOOKS.md).
 - Print rules and image sizes: ../../design/README.md.
+
+**HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**

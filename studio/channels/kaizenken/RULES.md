@@ -9,3 +9,5 @@
 - Hooks: strong opening default (../HOOKS.md). Voices only if voice-over is needed (../VOICES.md). Replies to the owner in English only.
 - Effects: before every edit read ../../EFFECTS-GUIDE.md and use the best effects from ../../effects/ for each moment (owner instruction 2026-11-21). Test stills first.
 - Hooks: use ../HOOK-BANK.md (top 10 proven hooks + tonality) for YouTube videos and shorts; match scenario, deliver with the right tone.
+
+**HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**

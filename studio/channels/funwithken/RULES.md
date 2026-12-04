@@ -19,3 +19,5 @@ Same informational grammar as channels/professor-kaalu/RULES.md 'Reference diges
 
 ## OWNER 2026-12-05 (night): variety, clean boards, bold topics
 Binding file: `VARIETY-AND-TOPICS.md` (this folder). In short: rotate style families (stickman engine max 1 in 5), clean boards without outline boxes, at least two effects per Short, hook research with all installed tools and 8 scored candidates, awe-inspiring/surprising topics, taboo-but-normal adult-education lane about 1 Short in 3 with guardrails. The line above "Advertiser-friendly: no hate, no sexual content" still bans explicit sexual content, nudity and slurs; educational adult topics explained creatively are allowed by the owner. Log `family:` in PUBLISHED.md.
+
+**HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**

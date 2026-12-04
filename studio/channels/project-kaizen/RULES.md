@@ -35,3 +35,5 @@
 
 ## /breakdown for product videos (owner 2026-11-30)
 For product videos use the /breakdown skill (studio/skills/animate-skills/breakdown): product pulled apart in 3D with every piece labelled, 1080x1920 MP4, from the owner's real product photo (never an invented garment). Read studio/skills/animate-skills/README.md first; install line there. Apply brand.css and the rules in this file, owner approves, owner posts manually.
+
+**HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**
