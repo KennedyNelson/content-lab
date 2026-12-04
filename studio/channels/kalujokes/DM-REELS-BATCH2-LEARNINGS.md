@@ -1,5 +1,5 @@
-# kalujokes learnings, batch 2: reels sent to kis_kadar_kaali from billubakchod2700 (read 2026-11-29)
-Source: the owner's second account (billubakchod2700) sent 14 reels to kis_kadar_kaali. Used ONLY as inspiration for kalujokes, not for the Billu account. Read at human speed in the owner's logged-in Chrome: creator, on-screen text, scene; no audio heard, none played in full. Formula copied, never the video.
+# kalujokes learnings, batch 2: reels sent to kaalu.boi from billubakchod2700 (read 2026-11-29)
+Source: the owner's second account (billubakchod2700) sent 14 reels to kaalu.boi. Used ONLY as inspiration for kalujokes, not for the Billu account. Read at human speed in the owner's logged-in Chrome: creator, on-screen text, scene; no audio heard, none played in full. Formula copied, never the video.
 
 ## The 14 reels
 | Creator | What is on screen |
@@ -34,4 +34,4 @@ Count: 14 reels, all live action; 9 carry a POV or label text in the first frame
 4. "POV: relatives are leaving": the doorstep goodbye that takes 40 minutes; final beat: they walk back in for one more thing.
 
 ## Standing owner direction (2026-11-29)
-All accounts followed by kis_kadar_kaali are standing inspiration for animation style, creativity and relatability ideas. Use them with the stored style sheets, video graphics and animations (studio/styles-pack, Lemo, Remotion, HyperFrames, Stickman, effects pack). Check them before writing a script; re-read the follow list monthly with the reels-niche-research skill.
+All accounts followed by kaalu.boi are standing inspiration for animation style, creativity and relatability ideas. Use them with the stored style sheets, video graphics and animations (studio/styles-pack, Lemo, Remotion, HyperFrames, Stickman, effects pack). Check them before writing a script; re-read the follow list monthly with the reels-niche-research skill.

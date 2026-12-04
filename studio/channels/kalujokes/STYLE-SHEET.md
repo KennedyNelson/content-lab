@@ -5,7 +5,7 @@ Benchmark reels: date-poop Stickman reel (approved, "dialogue speed, changing fr
 Comedy only: jokes, relatability, fun, dark and crude humour, embarrassing conversations and scenarios, spicy masaledar humour. Informational reels go to Professor Kaalu. Study `DM-REEL-LEARNINGS.md` (18 saved reels + 4 references) before writing. Unrealistic, creative story premises with an emotional ending are welcome (not only real-life scenarios).
 
 ## Inspiration sources (owner, 2026-11-29)
-Always draw on the accounts kis_kadar_kaali follows (animation style, creativity, relatability) plus DM-REEL-LEARNINGS.md and DM-REELS-BATCH2-LEARNINGS.md, then build with our own style sheets, graphics and animation tools. Copy the formula, never the video.
+Always draw on the accounts kaalu.boi follows (animation style, creativity, relatability) plus DM-REEL-LEARNINGS.md and DM-REELS-BATCH2-LEARNINGS.md, then build with our own style sheets, graphics and animation tools. Copy the formula, never the video.
 
 ## Look
 - Use every installed graphics tool wherever it fits (owner, 2026-11-29): Remotion, HyperFrames, Code Animation Pack (studio/styles-pack), Lemo styles, Stickman engine, effects pack (studio/effects), ffmpeg. Add motion graphics (counters, push-ins, whip cuts, overlays) when they help the joke; one clean idea per shot.

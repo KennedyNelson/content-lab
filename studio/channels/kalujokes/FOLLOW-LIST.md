@@ -1,4 +1,4 @@
-# Accounts kis_kadar_kaali follows / owner references (inspiration list, owner 2026-11-29)
+# Accounts kaalu.boi follows / owner references (inspiration list, owner 2026-11-29)
 Always check these for animation style, creativity and relatability ideas before a script. Edit this list when the owner adds accounts.
 - 2D desi animation: kp_animatess (permanent styling reference), kirahy_mation, wag_guy, local__guyy, _tushtoonz, rcccreator.d, dream_illustrationn, animation__world1 (not a style source), tillugentlemen, zackvdesi, nikhiltoonz
 - 3D / story: craftee_films, theoddflick, theoddtilt, the3dnubcut, 3dverse09, rearend_stori…, flabbergastory, interdimensional.adbreak, cineblod_stud…

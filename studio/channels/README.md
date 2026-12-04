@@ -11,7 +11,7 @@ The single source of truth for all four accounts. Skills are thin pointers to th
 ## Accounts (folder = account name)
 | Folder | Account | Purpose | Posting | Status 2026-11-21 |
 |---|---|---|---|---|
-| `kalujokes/` | Instagram kaalujokes (Composio kis_kadar_kaali, ID 28634952752843590; username mai_kaala_hu) | spicy, dark, very relatable animated comedy reels | daily task, 8 pm IST | PAUSED by owner |
+| `kalujokes/` | Instagram kaalujokes (Composio kaalu.boi, ID 28634952752843590; username mai_kaala_hu) | spicy, dark, very relatable animated comedy reels | daily task, 8 pm IST | PAUSED by owner |
 | `professor-kaalu/` | Instagram Professor Kaalu (professor_kaalu, formerly professor.jhaatuke, ID 28743020845381144) | exciting educational reels: puzzles, coding questions, crazy facts, what-if, plus rage-bait banter mixed with real knowledge | daily task (paused) | renamed 2026-11-28; task PAUSED |
 | `funwithken/` | YouTube Shorts FunWithKen | informational, modern, trendy, relatable | daily task, 9 am IST | LIVE again (trial of a few days) |
 | `kaizenken/` | owner's own channel (on camera) | talking-head videos Claude edits | owner posts manually | project kaizenKen, no task |

@@ -3,7 +3,7 @@ Written 2026-11-21 from the Kalu project, updated 2026-11-28 (rename, new tone, 
 
 ## Account
 - Name: Professor Kaalu (renamed 2026-11-28 from Professor Jhatu). Instagram handle: professor_kaalu (formerly professor.jhaatuke). Instagram user ID: 28743020845381144 (unchanged by the rename; Composio account alias instagram_geira-imam; username verified as professor_kaalu on 2026-11-28).
-- Composio also holds the Kalu account (kis_kadar_kaali, ID 28634952752843590). The Professor Kaalu account is currently Composio's DEFAULT, so EVERY post call must pass this exact ig_user_id and the account alias, and after publishing verify the returned username is professor_kaalu. Never post this account's reels with the Kalu ID or the reverse.
+- Composio also holds the Kalu account (kaalu.boi, ID 28634952752843590). The Professor Kaalu account is currently Composio's DEFAULT, so EVERY post call must pass this exact ig_user_id and the account alias, and after publishing verify the returned username is professor_kaalu. Never post this account's reels with the Kalu ID or the reverse.
 - Daily scheduled task: created 2026-11-21 (trial of a few days); its prompt is the one-page recipe, rules are in this folder.
 
 ## Concept (owner brief)
