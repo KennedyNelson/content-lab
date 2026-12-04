@@ -290,3 +290,4 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - length 48.75 s, -18.1 LUFS, no baked music, light synthesised whoosh/pop/ding. Suggested IG audio moods: light quirky pizzicato, soft comedic plucks, or none.
 - QA: silencedetect showed 0.7 s hook pause, no freezes. First pass lost the hook silence (trimmed at line end), fixed by BEFORE[1]=.7. No STT in this environment, so doubled words not machine-checked: owner please listen once.
 - post note: first container errored (raw URL not yet fetchable); recreated and published fine.
+- YouTube: https://www.youtube.com/watch?v=6psoCC602tI (public, category 27, made_for_kids false, "Educational, 18+ viewers" in description)
