@@ -277,3 +277,16 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 ## 2026-12-05 "You can get pregnant from 5 days ago" (2026-12-05-fertile-window.mp4)
 - family: B clean kinetic board | lane: B taboo-but-normal (sex education, educational 18+) | hook: "Nobody tells you this... Sex on Monday can make you pregnant on Saturday." score 4.75 | effects: kinetic headline, draw-on timeline, push-in, count-up, gold poster, meaning banners, whoosh SFX | voice: AI Awaaz V3 Ananya 5315 | no BGM
 - sources: ACOG (sperm up to 5 days, egg 12-24 h, window ~6 days), Mayo Clinic (3-5 days), Planned Parenthood, Wilcox et al. NEJM 1995
+
+## 2026-12-05 | Instagram (account: Professor Kaalu, professor_kaalu) | Topic type: EVERYDAY MYSTERY (adult-leaning, first one; RAGE BAIT no) | "Why gas smells"
+- link: https://www.instagram.com/reel/Dgil3uBOtY2/ (media id 18360037633221929), posted 2026-12-05 02:14 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), username verified professor_kaalu, share_to_feed true, caption "Why gas smells (science)" + #science #facts #funfacts #health #didyouknow
+- file 2026-12-05-gas-reel.mp4 (repo root); source studio/episodes/2026-12-05-gas (asm.py, lines.json with English captions, raw/), studio/src/stickman-gary/ep-gas.js
+- idea: in a lift, Kalu asks why nobody talks about passing gas; Battery panics. Part 1: 99% of it is odourless (N2, H2, CO2, CH4). Part 2: the smell is under 1%, sulfur gases (hydrogen sulfide etc.) made by gut bacteria. Part 3: holding it in is not dangerous, gas is absorbed into blood and breathed out. Payoff: "not your fault, your gut crew's hard work" (NOT MY FAULT! stamp). Lift empties as bystanders flee.
+- facts: ~10-15 times/day, ~0.5-1.5 L/day; >99% five odourless gases; H2S, methanethiol, dimethyl sulfide <1%. Sources: Colorado State VIVO flatus page, Suarez/Levitt Gut 1998, Hackensack Meridian Health (Dr Ligresti), Chemistry World, Medical News Today, Live Science.
+- language: Hindi voice (pure Hindi), English captions. Hook: HOOK-BANK #10 "Have you ever noticed" (curious, rising), 0.7 s real silence after the hook.
+- style: rigged engine + explainer kit v1+v2 (tint per part, part tags, leader labels, number bubbles, pie, faceOn bacteria with hard hats, 2 meaningful stamps NOPE!/NOT MY FAULT!); lift world + bottom-third presenters; calm motion.
+- looks: Kalu mohawk-denim-jacket (KALU_LOOKS[13]), Battery afro-berry-sweater (BATTERY_LOOKS[13]); bystanders purple bun / grey buzz+red tie.
+- voices: AI Awaaz V3, Kalu = Rudra (5322), Battery = Veer (5333), 1.1-1.15, one take per line. 794 characters (127,370 left).
+- length 48.75 s, -18.1 LUFS, no baked music, light synthesised whoosh/pop/ding. Suggested IG audio moods: light quirky pizzicato, soft comedic plucks, or none.
+- QA: silencedetect showed 0.7 s hook pause, no freezes. First pass lost the hook silence (trimmed at line end), fixed by BEFORE[1]=.7. No STT in this environment, so doubled words not machine-checked: owner please listen once.
+- post note: first container errored (raw URL not yet fetchable); recreated and published fine.
