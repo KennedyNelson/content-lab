@@ -153,3 +153,8 @@
 
 - 2026-12-05 | kaalu.boi (was kis_kadar_kaali) | "Neeche khada hoon" | https://www.instagram.com/reel/DgincCORJCT/ | family: A (flat 2D cartoon, toon engine; NOT stickman) | lane: (a) relatable lie, no hook | style: bright cutaway building, face-only acting, top white caption box with red keyword, roman Hinglish word captions | effects: whip-pan blur between floors, slow push-ins, punch-in + white flash on the punchline | voices: Rudra (Kalu), Veer (Battery), AI Awaaz v3 max emotion | SFX (library): windows-xp-critical-error, huh, faaah | research basis: DM-REEL-LEARNINGS + FLAT2D-STYLE-SPEC (zackvdesi, kp_animatess, nikhiltoonz refs) | caption: "Kaun sa ghar? 😭" + 5 hashtags
 - 2026-12-05 NOTE: Instagram username changed kis_kadar_kaali -> kaalu.boi (owner). ig_user_id 28634952752843590 and alias instagram_rugate-iceman unchanged; verify by username kaalu.boi.
+
+## 2026-12-05 (IG professor_kaalu) — All-nighter = hard work? (English, rage-bait + science)
+- Link: https://www.instagram.com/reel/DgipY1YIA1U/ (media 17918914332508929), 37.1 s, -18.3 LUFS, Rudra (Kalu) / Veer (Battery), AI Awaaz V3 Expressive
+- Facts: 17 h awake ≈ 0.05% BAC, 24 h ≈ 0.10% (Williamson & Feyer 2000; NIOSH). Looks: Kalu part-sage-hoodie [14], Battery buzz-peach-tee [14].
+- First test of new rules: box-free 60 px captions; per-line emotion protocol (two takes on hook/reactions/payoff); emotion_check all lines ok (pitch SD 4.2–11.2 st, mean-pitch spread 14.4 st, loudness spread 4.6 dB). STT doubled-word check NOT run (sherpa_onnx missing in this sandbox).
