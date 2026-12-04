@@ -277,6 +277,7 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 ## 2026-12-05 "You can get pregnant from 5 days ago" (2026-12-05-fertile-window.mp4)
 - family: B clean kinetic board | lane: B taboo-but-normal (sex education, educational 18+) | hook: "Nobody tells you this... Sex on Monday can make you pregnant on Saturday." score 4.75 | effects: kinetic headline, draw-on timeline, push-in, count-up, gold poster, meaning banners, whoosh SFX | voice: AI Awaaz V3 Ananya 5315 | no BGM
 - sources: ACOG (sperm up to 5 days, egg 12-24 h, window ~6 days), Mayo Clinic (3-5 days), Planned Parenthood, Wilcox et al. NEJM 1995
+- YouTube: https://www.youtube.com/watch?v=6psoCC602tI (public, category 27, made_for_kids false, "Educational, 18+ viewers" in description)
 
 ## 2026-12-05 | Instagram (account: Professor Kaalu, professor_kaalu) | Topic type: EVERYDAY MYSTERY (adult-leaning, first one; RAGE BAIT no) | "Why gas smells"
 - link: https://www.instagram.com/reel/Dgil3uBOtY2/ (media id 18360037633221929), posted 2026-12-05 02:14 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), username verified professor_kaalu, share_to_feed true, caption "Why gas smells (science)" + #science #facts #funfacts #health #didyouknow
@@ -290,4 +291,3 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - length 48.75 s, -18.1 LUFS, no baked music, light synthesised whoosh/pop/ding. Suggested IG audio moods: light quirky pizzicato, soft comedic plucks, or none.
 - QA: silencedetect showed 0.7 s hook pause, no freezes. First pass lost the hook silence (trimmed at line end), fixed by BEFORE[1]=.7. No STT in this environment, so doubled words not machine-checked: owner please listen once.
 - post note: first container errored (raw URL not yet fetchable); recreated and published fine.
-- YouTube: https://www.youtube.com/watch?v=6psoCC602tI (public, category 27, made_for_kids false, "Educational, 18+ viewers" in description)
