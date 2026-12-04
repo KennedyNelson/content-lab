@@ -1,6 +1,8 @@
 # STYLE SYSTEM: the shared look, motion and sound rules for ALL accounts (owner, 2026-11-29)
 Built during the Professor Kaalu space-jump reels (v1 to v3). Read with HOOK-BANK.md, HOOKS.md and VOICES.md. Account files may add rules but never undo these without the owner. YouTube (FunWithKen, kaizenken) and Instagram (professor-kaalu, kalujokes) all use it; where an account has its own tone (humour level, language) that stays separate.
 
+> OWNER 2026-12-05 SUPERSEDES: the stickman engine is no longer the default look and explainer boxes/outlines are removed; read section 8 and channels/funwithken/VARIETY-AND-TOPICS.md first.
+
 ## 1. Characters (the old canon is RETIRED)
 - Kalu and Battery = the rigged 2D engine `studio/src/stickman-gary/engine.js` (`man()`, `walk()`, faces, puppet pivots), looks from `looks.js`. A DIFFERENT hair, outfit colour and body shape every video. Fixed identity only: Kalu dark brown skin, Battery two separate normal spectacle lenses.
 - NO fedora/sunglasses/black suit Kalu and NO cream-suit Battery (the old "KALU CANON", `src/toon/kalu.js`, `refs/kalu-canon`) and NO cut-out sprite sheet (`refs/characters`). Old text mentioning them is history.
@@ -37,3 +39,9 @@ All accounts (kalujokes, professor-kaalu, funwithken, kaizenken, project-kaizen,
 
 ## 7. Everyday mysteries lane and kit v2 (owner 2026-12-05)
 Informative AND funny reels about universal everyday things nobody talks about: `professor-kaalu/EVERYDAY-MYSTERIES.md` (topic rules, script template, humour devices, delivery) and `professor-kaalu/REFERENCES-2.md` (analysis of the two loved reels; frames in `studio/refs/explainer-refs-2/`). Kit v2 elements (stamp, bubble, leader, gauge, checkRows, terminal, faceOn, tint, rewind) are in `studio/src/stickman-gary/explain.js`, spec in `professor-kaalu/EXPLAINER-STYLE.md` section 9. Applies to every account that explains something on a board (FunWithKen knowledge Shorts included). Reaction stamps are allowed (max 2, meaningful); sound-word bursts and decorative banners stay banned.
+
+## 8. VARIETY AND CLEAN BOARDS (owner 2026-12-05, supersedes sections 1 and 2 where they conflict)
+- Do NOT default to the rigged stickman engine for Kalu/Battery or for any video: pick the style family per idea from the whole library (`funwithken/VARIETY-AND-TOPICS.md` section 1), rotate families, vary animations, motion graphics and video effects (at least two effects per video from EFFECTS-GUIDE/MOTION-GUIDE).
+- Explanation boards are CLEAN: `explain.js` CLEAN mode (default) has no outlined boxes, shadows, chips or caption pills; text sits on the board, key word coloured; minimalism rules in VARIETY-AND-TOPICS.md section 2. The old 6 px outlined cards in section 2 above are history.
+- Hooks: research with all installed tools, 8 candidates scored, keep >= 4.5/5 (VARIETY-AND-TOPICS.md section 3). Topics must be surprising and awe-inspiring; the taboo-but-normal adult-education lane is approved with guardrails (section 5 there).
+- Owner reference recording sent 2026-12-05 (animation style, effects, motion graphics, minimal boards): see refs/owner-refs-2026-12-05/README.md for status; analyse it as soon as it is in the repo and fold the findings into this section.

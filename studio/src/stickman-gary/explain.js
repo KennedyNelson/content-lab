@@ -17,6 +17,10 @@ export const outBack = (u) => { u = clamp(u); const k = 1.45; return 1 + (k + 1)
 export const outCubic = (u) => 1 - Math.pow(1 - clamp(u), 3);
 let c;
 export function bindExplain(ctx) { c = ctx }
+// CLEAN MODE (owner 2026-12-05, DEFAULT ON): no outlined boxes, no shadows, no chips/pills behind text. Text sits straight on the board; the key word is coloured; cards are a barely-there tint.
+// setClean(false) restores the old outlined-card look (legacy episodes only).
+export let CLEAN = true;
+export const setClean = (v) => { CLEAN = !!v };
 const isDark = (m) => m === 'dark';
 const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x) };
 // ---------- board ----------
@@ -30,6 +34,7 @@ export function board(W, H, mode, t = 0) {
 }
 // ---------- header furniture ----------
 export function tag(text, x, y, mode, a = 1) { // blue pill (top-left)
+  if (CLEAN) { c.save(); c.globalAlpha = a; c.font = `800 30px ${FONT.mono}`; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillStyle = PAL.blue; c.beginPath(); c.arc(x + 12, y + 31, 9, 0, 7); c.fill(); c.fillStyle = isDark(mode) ? PAL.cream : PAL.ink; c.fillText(text.toUpperCase(), x + 36, y + 33); const w0 = c.measureText(text.toUpperCase()).width + 36; c.restore(); return w0 }
   c.save(); c.globalAlpha = a; c.font = `800 34px ${FONT.body}`; const w = c.measureText(text).width + 56; c.fillStyle = PAL.blue; c.beginPath(); c.roundRect(x, y, w, 62, 31); c.fill(); c.fillStyle = PAL.cream; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText(text, x + 28, y + 33); c.restore(); return w }
 export function source(text, W, y, mode, a = 1) { // mono citation, top-right (credibility line)
   c.save(); c.globalAlpha = a; c.font = `700 28px ${FONT.mono}`; c.fillStyle = isDark(mode) ? PAL.muteDark : PAL.mute; c.textAlign = 'right'; c.textBaseline = 'middle'; c.fillText(text, W - 56, y); c.restore() }
@@ -41,18 +46,20 @@ export function headline(lines, W, y, t, t0, mode, size = 118) {
   const d = isDark(mode); c.save(); c.textBaseline = 'middle'; lines.forEach((ln, li) => {
     const u = pr(t, t0 + li * .12, t0 + li * .12 + .4); if (u <= 0) return; const z = lerp(.86, 1, outBack(u)), yy = y + li * size * 1.12 + (1 - outCubic(u)) * 26;
     const parts = ln.split(/(\*[^*]+\*)/).filter(Boolean).map(p => p.startsWith('*') ? { w: p.slice(1, -1), hi: true } : { w: p, hi: false });
-    c.font = `${size}px ${FONT.head}`; const pad = 22, ws = parts.map(p => c.measureText(p.w.toUpperCase()).width + (p.hi ? pad * 2 : 0)); const tw = ws.reduce((a, b) => a + b, 0); const fit = tw > W - 120 ? (W - 120) / tw : 1;
+    c.font = `${size}px ${FONT.head}`; const pad = CLEAN ? 0 : 22, ws = parts.map(p => c.measureText(p.w.toUpperCase()).width + (p.hi ? pad * 2 : 0)); const tw = ws.reduce((a, b) => a + b, 0); const fit = tw > W - 120 ? (W - 120) / tw : 1;
     c.save(); c.globalAlpha = clamp(u * 2.2); c.translate(W / 2, yy); c.scale(z * fit, z * fit); let x = -tw / 2;
-    parts.forEach((p, i) => { if (p.hi) { c.fillStyle = PAL.blue; c.beginPath(); c.roundRect(x, -size * .58, ws[i], size * 1.16, 22); c.fill(); c.fillStyle = PAL.cream } else c.fillStyle = d ? PAL.cream : PAL.ink; c.textAlign = 'left'; c.fillText(p.w.toUpperCase(), x + (p.hi ? pad : 0), 4); x += ws[i] });
+    parts.forEach((p, i) => { if (p.hi && CLEAN) c.fillStyle = d ? '#7C95FF' : PAL.blue; else if (p.hi) { c.fillStyle = PAL.blue; c.beginPath(); c.roundRect(x, -size * .58, ws[i], size * 1.16, 22); c.fill(); c.fillStyle = PAL.cream } else c.fillStyle = d ? PAL.cream : PAL.ink; c.textAlign = 'left'; c.fillText(p.w.toUpperCase(), x + (p.hi ? pad : 0), 4); x += ws[i] });
     c.restore()
   }); c.restore() }
 // ---------- cards & chips ----------
 export function card(x, y, w, h, mode, o = {}) { // rounded card, ink outline + hard offset shadow (the explainer "paper" look)
   const d = isDark(mode), u = o.u == null ? 1 : o.u; if (u <= 0) return; c.save(); c.translate(x + w / 2, y + h / 2); const z = lerp(.9, 1, outBack(u)); c.scale(z, z); c.globalAlpha = clamp(u * 2);
+  if (CLEAN) { c.fillStyle = o.fill || (d ? 'rgba(246,239,223,.07)' : 'rgba(27,30,46,.05)'); c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 30); c.fill(); c.restore(); return }
   c.fillStyle = d ? 'rgba(246,239,223,.16)' : 'rgba(27,30,46,.16)'; c.beginPath(); c.roundRect(-w / 2 + 10, -h / 2 + 12, w, h, 30); c.fill();
   c.fillStyle = o.fill || (d ? PAL.nightCard : '#FFFBF1'); c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 30); c.fill(); c.lineWidth = 6; c.strokeStyle = o.stroke || (d ? PAL.cream : PAL.ink); c.stroke(); c.restore() }
 export function label(text, x, y, mode, o = {}) { c.save(); c.font = `${o.weight || 800} ${o.size || 40}px ${o.font || FONT.body}`; c.fillStyle = o.color || (isDark(mode) ? PAL.cream : PAL.ink); c.textAlign = o.align || 'left'; c.textBaseline = 'middle'; c.globalAlpha = o.a == null ? 1 : o.a; c.fillText(text, x, y); c.restore() }
 export function chip(text, x, y, o = {}) { // small blue chip
+  if (CLEAN) { c.save(); c.font = `800 ${o.size || 34}px ${FONT.body}`; const w0 = c.measureText(text).width, x0 = x - (o.center ? w0 / 2 : 0); c.fillStyle = o.color || (o.mode === 'cream' ? PAL.blue : '#7C95FF'); c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText(text, x0, y); c.fillRect(x0, y + (o.size || 34) * .62, w0, 4); c.restore(); return w0 }
   c.save(); c.font = `800 ${o.size || 34}px ${FONT.body}`; const w = c.measureText(text).width + 44, h = (o.size || 34) * 1.6; c.fillStyle = o.fill || PAL.blue; c.beginPath(); c.roundRect(x - (o.center ? w / 2 : 0), y - h / 2, w, h, h / 2); c.fill(); c.fillStyle = o.color || PAL.cream; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText(text, x - (o.center ? w / 2 : 0) + 22, y + 2); c.restore(); return w }
 // big wow number, one per beat, amber with count-up. value, decimals, suffix.
 export function bigNumber(value, x, y, mode, o = {}) { const u = o.u == null ? 1 : o.u; if (u <= 0) return; const v = value * outCubic(u); c.save(); c.translate(x, y); const z = lerp(.88, 1, outBack(pr(u, 0, .35))); c.scale(z, z); c.font = `${o.size || 230}px ${FONT.head}`; c.textAlign = o.align || 'center'; c.textBaseline = 'middle'; const txt = (o.decimals ? v.toFixed(o.decimals) : Math.round(v).toLocaleString('en-US')) + (o.suffix || ''); c.lineWidth = 14; c.strokeStyle = isDark(mode) ? PAL.night : PAL.cream; c.lineJoin = 'round'; c.strokeText(txt, 0, 0); c.fillStyle = PAL.amber; c.fillText(txt, 0, 0); c.restore() }
@@ -64,6 +71,7 @@ export function caption(groups, t, keys, W, y, who) {
   let g = null; for (const k of groups) if (t >= k.s - .03 && t < k.e) g = k; if (!g) return;
   const u = clamp((t - g.s) / .14), z = lerp(.94, 1, outBack(u)); c.save(); c.translate(W / 2, y); c.scale(z, z); c.globalAlpha = clamp(u * 3);
   c.font = `800 74px ${FONT.body}`; const parts = g.txt.split(' '), sp = 22, ws = parts.map(p => c.measureText(p).width + (keys.test(p) ? 36 : 0)); const tw = ws.reduce((a, b) => a + b, 0) + sp * (parts.length - 1); const fit = tw > 900 ? 900 / tw : 1; c.scale(fit, fit);
+  if (CLEAN) { c.textBaseline = 'middle'; c.textAlign = 'left'; c.lineJoin = 'round'; const tw2 = parts.reduce((q, p) => q + c.measureText(p).width, 0) + sp * (parts.length - 1); let xx = -tw2 / 2; if (who === 'b' || who === 'k') { c.fillStyle = who === 'b' ? PAL.amber : PAL.blueSoft; c.beginPath(); c.arc(-tw2 / 2 - 34, 4, 13, 0, 7); c.fill() } parts.forEach((p, i) => { const hi = keys.test(p), cw = c.measureText(p).width; c.lineWidth = 16; c.strokeStyle = 'rgba(8,10,22,.88)'; c.strokeText(p, xx, 4); c.fillStyle = hi ? PAL.amber : PAL.cream; c.fillText(p, xx, 4); xx += cw + sp }); c.restore(); return }
   c.fillStyle = 'rgba(15,19,34,.82)'; c.beginPath(); c.roundRect(-tw / 2 - 44, -64, tw + 88, 128, 40); c.fill();
   if (who === 'b' || who === 'k') { c.fillStyle = who === 'b' ? PAL.amber : PAL.blueSoft; c.beginPath(); c.arc(-tw / 2 - 44, -64, 17, 0, 7); c.fill() }
   let x = -tw / 2; c.textBaseline = 'middle'; c.textAlign = 'left'; parts.forEach((p, i) => { const hi = keys.test(p); if (hi) { c.fillStyle = PAL.blue; c.beginPath(); c.roundRect(x, -50, ws[i], 100, 26); c.fill() } c.fillStyle = PAL.cream; c.fillText(p, x + (hi ? 18 : 0), 4); x += ws[i] + sp }); c.restore() }
