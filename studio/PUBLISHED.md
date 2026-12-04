@@ -273,3 +273,7 @@ Pace (2026-11-07 Mom 5 min): 21.5 s, 8 short lines, 16 shots (cut every 0.7-2.5 
 - voices: AI Awaaz V3, Kalu = Rudra (5322), Battery = Veer (5333), 1.1 to 1.18. 529 characters incl. 4 shorter retakes (128,159 left).
 - length 21.2 s, -17.5 LUFS, no baked music, light synthesized whoosh/pop/ding.
 - QA fixes: first takes too long (4 lines shortened and regenerated); window glare behind headlines dimmed; reveal card moved off the characters; sum count-up finished before the cut; empty-board moments tightened. STT (Whisper base.en) matched the script, no doubled words.
+
+## 2026-12-05 "You can get pregnant from 5 days ago" (2026-12-05-fertile-window.mp4)
+- family: B clean kinetic board | lane: B taboo-but-normal (sex education, educational 18+) | hook: "Nobody tells you this... Sex on Monday can make you pregnant on Saturday." score 4.75 | effects: kinetic headline, draw-on timeline, push-in, count-up, gold poster, meaning banners, whoosh SFX | voice: AI Awaaz V3 Ananya 5315 | no BGM
+- sources: ACOG (sperm up to 5 days, egg 12-24 h, window ~6 days), Mayo Clinic (3-5 days), Planned Parenthood, Wilcox et al. NEJM 1995
