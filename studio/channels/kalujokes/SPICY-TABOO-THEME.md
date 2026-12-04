@@ -17,3 +17,8 @@ Sex education the school never gave (condoms, first time nerves, "log kya sochen
 
 ## Process
 Owner supplies ideas when he has them; otherwise propose from this topic list using the idea bank. Same QA gate, same posting flow, same family rotation (Family A flat 2D is the favourite for dialogue gags).
+
+## Update 2026-12-05 (owner after the 'Kaun sa ghar' reel): "humour very basic and boring, voices lack emotion"
+- MASALA FIRST. Plain relatability is NOT enough and NOT compulsory. Every reel needs a spicy, dark, provocative, shocking twist (cheating, death, taboo, savage roast, awkward truth) paired with a strong hook. Relatable-only gags (late friend, bill split) are retired as a lane unless they carry a dark or spicy twist. Racism and group-demeaning jokes stay out (see hard limits).
+- Pass test before building: would the owner say 'wow, that is bold'? If it is merely cute or mildly funny, rewrite the last beat darker or pick another idea. Write 3 candidate punchlines, keep the boldest.
+- VOICE GATE IS NON-NEGOTIABLE: run `python3 studio/tools/emotion_check.py` on the raw clips and regenerate every FLAT line before building video. The 'Kaun sa ghar' reel shipped with 4 of 7 flat lines because this gate was skipped. Never skip it, never post with FLAT lines unless 3 retakes failed and the owner is told which lines.
