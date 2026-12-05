@@ -49,3 +49,6 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 
 ## Learned 2026-12-03
 - Full-screen explainer boards need their own slow push-in or pulsing element: once all cards are up they register as a freeze (check with `ffmpeg -vf freezedetect=n=-60dB:d=0.5`).
+
+## Learned 2026-12-05 (Ek percent)
+- Flat 2D reels: do not call toon.js finish() (grain + vignette); the grain pushed a 28 s file to 88 MB, without it 12 MB and a cleaner flat look.

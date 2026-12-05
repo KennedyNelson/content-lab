@@ -176,3 +176,18 @@ family: A (flat 2D cartoon, toon engine) | lane: spicy taboo / sex-education dar
 
 ## 2026-12-05 | kaalu.boi | "Shaadi ki raat ka ASLI gyaan" v2 (fixed audio) | https://www.instagram.com/reel/DgkLiIlPXA2/
 Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken (owner: no unnecessary chuckles). Line 2 (Battery panic) still measured FLAT by emotion_check after 5 retakes (natural pitch 156-207 Hz, wide loudness range); owner told. Old versions Dgiq5I7BIfn and DgincCORJCT must be deleted by the owner in the app (API cannot delete).
+
+## 2026-12-05 (evening scheduled run) | Instagram (account: kaalujokes, kaalu.boi) | Lane (c) invented-world story, ironic ending | "Ek percent"
+- link: https://www.instagram.com/reel/Dgke_FqO2Go/ (media id 17949952683367774), posted 2026-12-05 19:53 IST via Composio (account instagram_rugate-iceman, ig_user_id 28634952752843590), username verified kaalu.boi, share_to_feed true, caption "Charger dede bhai 💀" + #kaalujokes #desicomedy #darkhumor #searchhistory #relatable
+- file 2026-12-05-kalu-ek-percent.mp4 (repo root); source studio/episodes/2026-12-05-ekpercent (asm.py, lines.json with direction and TTS text, script.json, raw/), studio/src/stickman-gary/ep-ekpercent.js
+- idea: in this world a dead phone sends your search history to the family group. Battery at 1% begs Kalu for his charger; Kalu wants to know what he searched ("normal cheezein?"). Phone dies, history drops into "Sharma Parivaar" (item 3 a pixelated .com), then Papa peeks in: "Betaaa... woh teesre wala link khul nahi raha!" Battery hides under the blanket.
+- hook: "Kalu! Charger de... phone band hua na, toh Papa sab padh lenge!!" over a shaking 1% battery close-up (5 candidates in script.json)
+- style: flat 2D bright cartoon (toon + kp engines), moving camera (phone insert, whip cuts, push-ins, dutch angles, shake, impact lines), chat motion graphic, one top setup box, box-free roman Hinglish captions
+- looks: Kalu top bun with teal band (NEW hair 'kaluBun'), orange tee; Battery lavender tee; Papa (new) grey hair, moustache, brown specs, white shirt; world: blue night bedroom, fairy lights
+- voices: AI Awaaz V3 Expressive (newest). Battery = Aarav (AIA-VFDS-54YX-9EY2), Kalu = Naksh (AIA-AH7P-N4TX-FMD2), Papa = Om (AIA-Y9GP-4E6T-U6QZ). Gen speed / atempo: l1 1.25/1.10, l2 1.00/1.12, l3 1.20/1.08, l4 1.12/1.12, l5 1.05/1.06, l6 1.28/1.04, l7 1.00/1.00. 719 characters incl. takes.
+- emotion_check (all ok; pitch SD / loudness range): l1 8.0 st/33.8 dB, l2 7.7/36.7, l3 6.8/28.1, l4 8.9/33.9 (take c; take a was FLAT), l5 5.7/30.9 (take b; take a FLAT), l6 4.7/34.3, l7 4.6/38.4 (take b; take a FLAT). Variety 10.9 st, 7.3 dB. voice_lint clean; Whisper turbo: no unscripted repeats.
+- SFX (sfx_library/downloaded_by_user, no music): windows-xp-critical-error, huh (x2), undertakers-bell, punch-gaming, faaah, spongebob-fail, nuagghhhh-scream
+- 28.0 s, -15.9 LUFS, freezedetect clean.
+- research: SWIPE.md 2026-12-05 evening pass (haskit.insta DgSJrxdznln 26x "secret reaches the wrong person"; tillugentlemen 49.7x; kirahy_mation 96.8x)
+- QA fixes: removed film grain (file 88 MB -> 12 MB), widened top box, Papa out of Battery's close-up, Kalu inside the two-shot, hands off faces, third chat item held longer.
+- push note: pushed via the funwithken-videos rename route (TOOLS.md).
