@@ -91,3 +91,9 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 
 ## Everyday-mysteries style (owner 2026-12-05)
 See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningful), per-section tints, numbered part tags, number bubbles, gauges, personified objects, presenter-in-bottom-third option, melodic near-pause-free delivery with a beat after the hook.
+
+## Learned 2026-12-05 (wrinkly-fingers reel)
+- Character-free explainer with ONE personified object that has its own voice (finger vs narrator) gives easy emotional contrast; ep-wrinkle.js finger() is reusable (face, lashes, arms, moods, lip flap from env.json).
+- Hindi caption sync: hand-write caption groups against asm.py's phrase start times (data/timing.json "ph") and verify each window with tools/stt_hi_window.py.
+- V3 male narration passes the emotion gate most reliably with short call-and-answer sentences ("पानी? बाहर! पकड़? पक्की!").
+- Account username observed 2026-12-05: professor.kaalu (API), same ig_user_id 28743020845381144 and alias instagram_geira-imam.

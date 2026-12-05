@@ -191,3 +191,15 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - research: SWIPE.md 2026-12-05 evening pass (haskit.insta DgSJrxdznln 26x "secret reaches the wrong person"; tillugentlemen 49.7x; kirahy_mation 96.8x)
 - QA fixes: removed film grain (file 88 MB -> 12 MB), widened top box, Papa out of Battery's close-up, Kalu inside the two-shot, hands off faces, third chat item held longer.
 - push note: pushed via the funwithken-videos rename route (TOOLS.md).
+
+## 2026-12-05 | Instagram (account: Professor Kaalu, professor.kaalu, was professor_kaalu) | Topic type: EVERYDAY MYSTERY (clean family, body quirk; RAGE BAIT no) | "Why fingers wrinkle"
+- link: https://www.instagram.com/reel/Dgkfa9WhIeQ/ (media id 17917648884583106), posted 2026-12-05 19:57 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), share_to_feed true, caption "Why fingers wrinkle" + #science #facts #didyouknow #humanbody #hindi. Returned username is now professor.kaalu (same ID and alias; owner appears to have renamed the handle).
+- file 2026-12-05-wrinkly-fingers.mp4 (repo root); source studio/episodes/2026-12-05-wrinkle (asm.py, lines.json with direction, script.json with sources), studio/src/stickman-gary/ep-wrinkle.js
+- idea: water does not wrinkle your fingers on its own, your nerves narrow the blood vessels; padding shrinks, skin folds; since the 1930s: no wrinkling with a cut finger nerve; one 2013 test (20 people): wet marbles moved ~12% faster; tyre-tread idea, still debated (2014 study found no grip benefit). Payoff: "not old, grip gloves".
+- language: Hindi voice, English captions. Hook: HOOK-BANK #4 "Here's the hard truth" (firm secret then loud reveal), 0.61 s real silence after.
+- style/look: CHARACTER-FREE; personified fingertip with bow, arms, lashes (+ reading glasses/stick, blue grip gloves), rubber duck; tiled bathroom world + clean cream/navy boards, kit v1+v2 (tints, leaders, banners, poster, count-up, 2 stamps NOPE!/GENIUS!). No Kalu/Battery.
+- voices: AI Awaaz V3 Expressive (newest), narrator = Ishaan (platform:5323), finger = Simran (platform:5339). Speeds l1-l9: 1.0, 1.25, 1.14, 1.1, 0.98, 1.15, 1.12, 1.08, 1.18. Takes: two on l1, l2, l6, l9; l7 four; l5 and l8 two.
+- emotion_check (final, pitch SD st / loud range dB): l1 9.5/33.6, l2 5.0/33.6, l3 8.1/28.2, l4 4.2/27.5, l5 4.3/32.1, l6 4.2/38.9, l7 4.2/30.3, l8 10.2/28.3, l9 6.5/34.9; none FLAT; mean-pitch spread 15.1 st, loudness spread 8.1 dB. voice_lint clean. STT (Whisper turbo) no unintended repeats.
+- length 52.1 s, -16.4 LUFS, no baked music, light synthesised plink/whoosh/thud/ding. 1,553 characters (118,730 left). Suggested IG audio moods: light bubbly marimba, soft curious pizzicato, or none.
+- sources: Newcastle University 2013 press release; Science News 2013; Scientific American; Haseleu et al. PLOS ONE 2014 (see script.json).
+- QA fixes: headline/label overlaps in the nerve-cut and nerve-order boards, marble-race finger redrawn upright, characters lowered under headlines, caption highlight of filler words removed.
