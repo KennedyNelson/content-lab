@@ -32,3 +32,5 @@ Besides the common toolbox, use studio/skills/animate-skills (graph, map-route, 
 Read refs/dm-reels-2026-12-04/ANALYSIS.md and refs/FLAT2D-STYLE-SPEC.md (section 'Informational version') before building: flat vector scenes, one protagonist travelling through the process, new composition every ~2.4 s, running counter, stamped labels, FACT cards with a source line, 2-4 word captions with one yellow word, serial 'PART n', and a 'Send this to someone' ending. For rage-bait banter reels use the flat 2D bright cartoon look (FLAT2D-STYLE-SPEC.md). Style only: never copy their topics or scripts.
 
 **HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**
+
+**VOICE (owner 2026-12-05, all accounts): no [chuckle]/[laugh]/giggle tags ever; maximum emotion on every line; run tools/voice_lint.py and tools/emotion_check.py before building. See channels/VOICES.md top.**

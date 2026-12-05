@@ -11,3 +11,5 @@
 - Hooks: use ../HOOK-BANK.md (top 10 proven hooks + tonality) for YouTube videos and shorts; match scenario, deliver with the right tone.
 
 **HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**
+
+**VOICE (owner 2026-12-05, all accounts): no [chuckle]/[laugh]/giggle tags ever; maximum emotion on every line; run tools/voice_lint.py and tools/emotion_check.py before building. See channels/VOICES.md top.**

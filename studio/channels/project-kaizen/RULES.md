@@ -37,3 +37,5 @@
 For product videos use the /breakdown skill (studio/skills/animate-skills/breakdown): product pulled apart in 3D with every piece labelled, 1080x1920 MP4, from the owner's real product photo (never an invented garment). Read studio/skills/animate-skills/README.md first; install line there. Apply brand.css and the rules in this file, owner approves, owner posts manually.
 
 **HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**
+
+**VOICE (owner 2026-12-05, all accounts): no [chuckle]/[laugh]/giggle tags ever; maximum emotion on every line; run tools/voice_lint.py and tools/emotion_check.py before building. See channels/VOICES.md top.**

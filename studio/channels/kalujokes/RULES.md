@@ -22,3 +22,5 @@
 - SFX RULE (owner, 2026-11-29): EVERY Kalu (kalujokes / Kis Kadar Kaali) reel must use several well-timed sound effects from studio/sfx_library (reactions, punchlines, graphics, transitions): funnier and spicier. Never post a Kalu reel with no library SFX; log the SFX in PUBLISHED.md. Professor Kaalu is NOT bound by this: use SFX there only when required and appropriate.
 
 **HOOK (owner 2026-12-05, all accounts): the opening hook must be very engaging, powerful and attention-grabbing, strong enough to hold viewers to the end. See channels/HOOKS.md (universal rule). Log the hook in PUBLISHED.md.**
+
+**VOICE (owner 2026-12-05, all accounts): no [chuckle]/[laugh]/giggle tags ever; maximum emotion on every line; run tools/voice_lint.py and tools/emotion_check.py before building. See channels/VOICES.md top.**
