@@ -33,6 +33,7 @@ export function kpHead(o) {
   c.save(); if (o.tilt) c.rotate(o.tilt);
   // back hair mass (behind head)
   if (o.hair === 'battery') smoothPathFill(c, [[-r * 1.02, -r * .2], [-r * .9, -r * 1.0], [0, -r * 1.22], [r * .9, -r * 1.0], [r * 1.04, -r * .2], [r * .95, r * .1], [-r * .95, r * .1]], o.hairCol);
+  if (o.hair === 'kaluBun') { ell(c, 0, -r * 1.3, r * .36, r * .31, o.hairCol); ell(c, 0, -r * 1.08, r * .24, r * .08, o.band || '#E5484D', 4) }   // top bun (2026-12-05)
   if (o.hair === 'mane') smoothPathFill(c, [[-r * 1.08, -r * .3], [-r * 1.0, -r * 1.0], [0, -r * 1.25], [r * 1.0, -r * 1.0], [r * 1.1, -r * .3], [r * 1.1, r * .5], [r * .98, r * .85], [-r * .98, r * .85], [-r * 1.1, r * .5]], o.hairCol);
   // ear on the side away from the look
   const ex = -Math.sign(tn || .001) * r * .95; if (Math.abs(tn) > .1) { ell(c, ex, r * .05, r * .16, r * .22, sk); line(c, [[ex + Math.sign(tn) * r * .02, -r * .05], [ex - Math.sign(tn) * r * .05, r * .08, ex + Math.sign(tn) * r * .03, r * .14]], 3, sh) }
@@ -82,7 +83,7 @@ export function kpHead(o) {
   if (o.hair === 'kalu') {
     shape(c, [[-r * .98, -r * .1], [-r * 1.08, -r * .8, -r * .45, -r * 1.2, r * .1, -r * 1.14], [r * .7, -r * 1.12, r * 1.06, -r * .76, r * 1.0, -r * .12], [r * .86, -r * .46], [r * .62, -r * .34], [r * .52, -r * .62], [r * .22, -r * .42], [r * .06, -r * .72], [-r * .22, -r * .46], [-r * .4, -r * .74], [-r * .62, -r * .42], [-r * .8, -r * .58]], o.hairCol, LW,
       () => { c.fillStyle = light(o.hairCol, .14); c.beginPath(); c.ellipse(-r * .1, -r * .98, r * .45, r * .08, -.15, 0, 7); c.fill() });
-  } else if (o.hair === 'kaluSq') {   // full cap of short hair over the square skull (covers both top corners), fringe along the forehead
+  } else if (o.hair === 'kaluSq' || o.hair === 'kaluBun') {   // full cap of short hair over the square skull (covers both top corners), fringe along the forehead
     shape(c, [[-r * 1.05, -r * .42], [-r * 1.1, -r * .95, -r * .82, -r * 1.12, -r * .5, -r * 1.12], [r * .5, -r * 1.12], [r * .82, -r * 1.12, r * 1.1, -r * .95, r * 1.05, -r * .42], [r * .92, -r * .5], [r * .7, -r * .64], [r * .48, -r * .5], [r * .24, -r * .66], [0, -r * .52], [-r * .24, -r * .68], [-r * .48, -r * .52], [-r * .7, -r * .64], [-r * .92, -r * .5]], o.hairCol, LW,
       () => { c.fillStyle = light(o.hairCol, .14); c.beginPath(); c.ellipse(-r * .1, -r * .98, r * .5, r * .08, -.1, 0, 7); c.fill() });
   } else if (o.hair === 'battery') {

@@ -61,3 +61,13 @@ Outlier multiple = plays / account median of latest 12.
 - zackvdesi (2,103, median 19,481): 174x 3,390,527 "Friends in every group" 9.6 s (DgHTypyzkJr); 81.8x "Lg gayi Gov job" 18.0 s; 63.3x "Chacha" 10.0 s.
 - Formula taken (not scripts): a friend-type everyone knows, one location, the expected reaction flips, one cold last line, 10-19 s. Web search for December trends gave only generic pages. Confidence low (36 reels, 3 accounts).
 - Used for the 2026-12-04 Kalu reel "Paanch sau" (friend who will not return ₹500; playing dead).
+
+## 2026-12-05 browserless pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the 8 pm Kalu reel)
+Outlier multiple = plays / account median of latest 12.
+- tillugentlemen (16,946 followers, median 91,530): 49.7x 4,547,024 "Ye Pyar Nhi to Aur Kya Hai" 24.8 s (DgPUyRdppnK; transcript: a boy lays out rapid-fire "evidence" to a teacher); 18.6x 1,698,134 shooting-star wish 12.6 s (DgMC_rfOe0m); 5.8x, 5.3x "send this to that friend" captions.
+- kirahy_mation (15,047, median 52,612): 96.8x 5,093,556 "Rojgaar" 8.9 s (Dd9EF5rp39t); 91.3x 4,804,584 gf phone call 18.3 s (DePGuynJeaU).
+- local__guyy (191,721, median 48,112): 38.8x 1,868,209 couple shayari 14 s (DgUznoNBukg); 16x 771,981 sibling money 10.5 s (DgZ_CsmBntu).
+- haskit.insta (14,460, median 5,758): 37.9x "Dosti vs Ristedari" 14.7 s; 34.7x "Gandi baatein" 13.2 s; 26x "Wrong number" 14.4 s (DgSJrxdznln; transcript: a secret call lands on the very person it must not).
+- craftee_films (1 item returned, no multiple); rufailanimater and rcccreator.d: not found by the scraper.
+- Formula taken (not scripts): a secret reaches exactly the wrong family member; one rising panic; the elder's calm reply is the last line. Web search for December trends gave only generic pages. Confidence low (48 reels, 4 accounts).
+- Used for the 2026-12-05 evening Kalu reel "Ek percent" (invented world: phone dies = search history goes to the family group).

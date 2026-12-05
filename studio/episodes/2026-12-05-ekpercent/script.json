@@ -1,0 +1,24 @@
+{
+ "title": "Ek percent",
+ "lane": "(c) invented-world story, ironic ending",
+ "setup_line": "Is duniya mein phone band = search history FAMILY GROUP mein",
+ "hook": "Kalu! Charger de... phone band hua na, toh Papa sab padh lenge!! (1% battery close-up)",
+ "hook_candidates": [
+  "Charger de! Abhi! Meri zindagi ek percent pe hai!",
+  "Bhai main mar jaunga... ek percent bacha hai!",
+  "Phone band hua toh main khatam.",
+  "Kalu! Charger de... phone band hua na, toh Papa sab padh lenge!! (picked)",
+  "Ek percent... aur family group online hai."
+ ],
+ "punchline_candidates": [
+  "Betaaa... woh teesre wala link khul nahi raha (picked)",
+  "Mummy asks about the bike EMI",
+  "Dadi: mujhe bhi bhejna"
+ ],
+ "voices": {
+  "battery": "Aarav AIA-VFDS-54YX-9EY2",
+  "kalu": "Naksh AIA-AH7P-N4TX-FMD2",
+  "papa": "Om AIA-Y9GP-4E6T-U6QZ"
+ },
+ "research": "SWIPE.md 2026-12-05 evening pass: haskit.insta DgSJrxdznln 26x (secret reaches the wrong person), tillugentlemen 49.7x, kirahy_mation 96.8x"
+}
