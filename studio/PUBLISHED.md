@@ -173,3 +173,6 @@ family: A (flat 2D cartoon, toon engine) | lane: spicy taboo / sex-education dar
 - sound: voice + synthesised phone-motor buzz (frame 1 phantom, real call) + library SFX huh, faaah; NO music. Suggested YouTube Audio Library moods (quiet, under -20 dB, no vocals): light quirky pizzicato, soft lo-fi study beat, or none
 - length 35.7 s, -17.0 LUFS. credits: ~2,020 AI Awaaz characters incl. retakes (121,574 left)
 - QA fixes: phone covered Kalu's face (moved to chest height in his hand), wide shots too loose (tightened), board-2 leg redrawn as jeans with pocket, 'felt' removed from caption key words
+
+## 2026-12-05 | kaalu.boi | "Shaadi ki raat ka ASLI gyaan" v2 (fixed audio) | https://www.instagram.com/reel/DgkLiIlPXA2/
+Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken (owner: no unnecessary chuckles). Line 2 (Battery panic) still measured FLAT by emotion_check after 5 retakes (natural pitch 156-207 Hz, wide loudness range); owner told. Old versions Dgiq5I7BIfn and DgincCORJCT must be deleted by the owner in the app (API cannot delete).
