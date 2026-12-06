@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-06", "account": "FunWithKen YouTube", "type": "Type 4 emotional + awe (real current news)", "lane": "A mind-blowing wow fact",
+ "title": "Text Voyager 1 Today, It Answers in 2 Days",
+ "family": "C hand-drawn: styles-pack Glow Sketch (dotted light on near-black, one gold accent); character-free",
+ "effects": ["draw-on dotted line tracing", "slow camera push-ins and parallax star drift", "kinetic type reveal", "ring pulses", "count-up (16 billion, 0-24 h)", "dip-to-black scene cuts", "camera tilt-up end"],
+ "hook": {"chosen": "Send Voyager 1 a message today... and its answer? The day after... TOMORROW?!", "shape": "extreme true fact + curiosity gap, HOOK-BANK #1 tonality (hushed secret)", "score": 4.7, "silence_after_s": 0.56,
+  "candidates": [
+   ["Send Voyager 1 a message today... its answer arrives the day after tomorrow.", 4.7],
+   ["Nobody talks about this: a 1977 machine is now one light-day away.", 4.3],
+   ["Light itself now needs a full day to reach this machine.", 4.4],
+   ["The farthest thing humans ever built just went quiet.", 4.2],
+   ["You're not gonna like this... Voyager 1 is running out of power.", 3.9],
+   ["Have you ever noticed a star that's actually a spacecraft?", 3.4],
+   ["Here's the hard truth: Voyager 1 will never come home.", 4.0],
+   ["Sixteen billion miles. One machine. Still calling home.", 4.1]]},
+ "facts": [
+  ["Voyager 1 reached one light-day from Earth on Nov 18, 2026 (2:16 a.m. PST); ~16.1 billion miles", "NASA/JPL release 2026-11-20 via ScienceDaily https://www.sciencedaily.com/releases/2026/11/261120075554.htm"],
+  ["Command takes 24 h to reach it, reply another 24 h (two days round trip)", "same, Suzanne Dodd quote"],
+  ["Launched 1977; carries a gold-plated copper record of sounds and images of Earth", "same; NASA Golden Record pages"],
+  ["Record includes rain, heartbeat, laughter and greetings in 55 languages", "NASA JPL Voyager Golden Record (science.nasa.gov/mission/voyager/golden-record-contents)"],
+  ["Power falls ~4 W per year (RTG decay)", "ScienceDaily/NASA 2026-11-20"],
+  ["No science or engineering data since Nov 14, 2026; only the carrier signal; engineers investigating", "ScienceDaily/NASA 2026-11-20; NASA Voyager blog 2026-11-18 https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"],
+  ["Commands sent weekly; 'silent ambassador to the stars' (Dodd)", "ScienceDaily/NASA 2026-11-20"]
+ ],
+ "voice": {"engine": "AI Awaaz v3 Expressive (newest; list_models v1/v2/v3)", "narrator": "Chirag AIA-QZCE-V38V-6N5X (first FunWithKen use)", "speeds": [1.02,1.13,1.25,1.05,0.98,1.1,0.97,1.22,0.97,1.08]},
+ "sound": "voice + light synthesised sfx (message chirps, soft whoosh, plinks, faint carrier tone under line 7, end ding); no music. sfx_library holds only meme/comedy sounds, none fit an emotional space piece."
+}
