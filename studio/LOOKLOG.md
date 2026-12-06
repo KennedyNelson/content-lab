@@ -17,3 +17,4 @@
 2026-12-04 graveyard (YouTube): Kalu bun-marigold-kurta (new KALU_LOOKS[10], tall lean), Battery spiky-maroon-nehru (new BATTERY_LOOKS[10], short round); winter wedding terrace at night (shamiana fringe, marigold garlands, string lights, gulab jamun table, city skyline); dark-board Oxford chart + cream-board legacy-contact cards; payoff memorialised profile card
 - 2026-12-05 fertile-window: family B clean kinetic board (explain.js CLEAN, dark/cream alternation, code-drawn egg and tadpoles, no characters)
 - 2026-12-05 FunWithKen "phantom vibration": family A toon; Kalu square head/cap hair, maroon tee, navy trousers; Battery auburn hair, blue-frame clear specs, lavender shirt, olive chinos; night college library.
+- 2026-12-06 FunWithKen "voyager one light-day": family C Glow Sketch, character-free; dotted-light Voyager probe (gold dish), Earth, golden record, DSN dish, hill with a tiny stargazer; deep-space night world, gold accent only.
