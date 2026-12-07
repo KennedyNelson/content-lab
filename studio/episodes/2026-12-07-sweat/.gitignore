@@ -1,0 +1,7 @@
+# regenerable from raw/ + asm.py + ep-sweat.js
+data/*.wav
+data/*.mp4
+data/*.jpg
+data/fr/
+data/fr2/
+data/*.d/
