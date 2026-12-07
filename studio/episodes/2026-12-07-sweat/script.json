@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-07",
+ "lane": "everyday mystery (adult-leaning: body odour/hygiene)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #6 \"You might disagree\": calm hushed challenge, pause, loud reveal",
+ "hooks_considered": [
+  "#6 You might disagree: fresh sweat has no smell (chosen)",
+  "#10 Ever noticed your sweat stinks only in some places?",
+  "#9 You are not gonna like this: you share your armpit",
+  "#1 Nobody talks about this: your earwax predicts your armpit smell",
+  "#4 Hard truth: your sweat is innocent"
+ ],
+ "facts": [
+  {
+   "claim": "Freshly secreted apocrine sweat is odourless; skin bacteria turn it into odour",
+   "source": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7209930 (Natsch & Emter 2020)",
+    "https://pubmed.ncbi.nlm.nih.gov/23278215/ (James et al. 2013)"
+   ]
+  },
+  {
+   "claim": "Eccrine glands (water and salt, all over the body) cool you; their sweat is almost odourless (general physiology)",
+   "source": [
+    "https://pubmed.ncbi.nlm.nih.gov/23278215/"
+   ]
+  },
+  {
+   "claim": "Staphylococcus hominis among others breaks sweat molecules into sulfur compounds (thioalcohols) that smell like rotten eggs, onions or meat",
+   "source": [
+    "https://www.york.ac.uk/research/themes/body-odour-bacteria/",
+    "https://york.ac.uk/news-and-events/news/2020/research/enzyme-body-odour"
+   ]
+  },
+  {
+   "claim": "ABCC11 gene sets earwax type; the AA genotype gives dry earwax and no underarm odour (voiced as \"very likely\")",
+   "source": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3674910 (Rodriguez et al. 2013)",
+    "https://www.bristol.ac.uk/alspac/news/2013/164.html"
+   ]
+  },
+  {
+   "claim": "About 2% of the women (117 of 6,495) had that type; 78% of them still used deodorant on most days (\"about 2 in 100\" is rounded)",
+   "source": [
+    "https://www.bristol.ac.uk/alspac/news/2013/164.html"
+   ]
+  }
+ ]
+}

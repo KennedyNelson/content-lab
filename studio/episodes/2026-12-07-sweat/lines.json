@@ -1,0 +1,68 @@
+[
+ [
+  "k",
+  "<whisper>शायद तू सहमत न हो...</whisper> [pause] <loud>पर पसीना?</loud> <soft>ताज़ा पसीना...</soft> <loud><emphasis>बदबू करता ही नहीं!</emphasis></loud>",
+  "You might disagree... but fresh sweat has NO smell!",
+  "hook: hushed challenge then loud reveal, 4/5, leaning in; speed 1.05 (take b of 2)"
+ ],
+ [
+  "b",
+  "<loud>क्याऽऽ?!</loud> [pause] <soft>नहीं होती?</soft> [gasp] <loud>तो ये पूरा डिब्बा <emphasis>किससे</emphasis> महक रहा है, भाई?!</loud>",
+  "WHAT?! No smell? Then what is the whole coach reeking of?!",
+  "outraged disbelief 5/5, nose pinched; speed 1.3 (take b of 2)"
+ ],
+ [
+  "k",
+  "<loud>सच्ची!</loud> [pause] तेरे पास <emphasis>दो तरह</emphasis> की पसीना-ग्रंथियाँ हैं! <soft>पहली?</soft> पानी और नमक... <loud>पूरे शरीर का पंखा!</loud> <decrease-intensity>लगभग बेगंध।</decrease-intensity>",
+  "Really! Two kinds of sweat glands. Number one: water and salt, your body's fan. Almost no smell.",
+  "delighted teacher 4/5; speed 1.15"
+ ],
+ [
+  "k",
+  "[breath] और दूसरी?.. <whisper>बगल जैसी जगहों पर छुपी बैठी है...</whisper> [pause] थोड़ा <emphasis>गाढ़ा</emphasis> पसीना छोड़ती है... <loud>और वो भी — निकलते वक़्त — बेगंध!</loud>",
+  "Number two hides in spots like armpits: thicker sweat, and fresh out that has no smell either!",
+  "conspiratorial whisper to shout 3/5; speed 1.08"
+ ],
+ [
+  "k",
+  "<whisper>तो बदबू बनाता...</whisper> <loud>कौन?!</loud> [pause] <loud><emphasis>जीवाणु!</emphasis></loud> <soft>तेरी त्वचा के नन्हे रसोइए...</soft> पसीना तोड़ा — <build-intensity>गंधक वाली महक पकाई!</build-intensity> [gasp] <loud>बिल्कुल प्याज के जैसी!</loud>",
+  "So who makes the stink? BACTERIA! Tiny chefs on your skin break the sweat and cook sulfur smells, like onions!",
+  "detective reveal 5/5; speed 1.18 (take d of 4)"
+ ],
+ [
+  "b",
+  "<soft>रुक... रुक रुक।</soft> [pause] <loud>मेरी बगल में <emphasis>रसोई</emphasis> खुली है?!</loud> [sigh] <whisper>और मुझे पता ही नहीं...</whisper>",
+  "Wait, wait... a kitchen in my armpit?! And I had no idea...",
+  "panicked then deflated 4/5; speed 1.25 (take b of 2)"
+ ],
+ [
+  "k",
+  "[gasp] <loud>सुन, असली झटका!</loud> <whisper>एक ही जीन...</whisper> [pause] <loud>बगल की बू?</loud> <soft>वही तय करे।</soft> <loud>कान का मैल?!</loud> <emphasis><loud>वो भी वही!</loud></emphasis>",
+  "Now the real shock! ONE gene decides armpit smell... and your earwax! That too!",
+  "wow beat, shout/whisper alternation 5/5; speed 1.1 (take c of 3)"
+ ],
+ [
+  "k",
+  "<soft>मैल सूखा... पपड़ी जैसा है?</soft> [pause] <build-intensity>तो बहुत मुमकिन है —</build-intensity> <loud>तेरी बगल में बदबू <emphasis>बनती ही नहीं!</emphasis></loud>",
+  "Earwax dry and flaky? Then very likely your armpits make no smell!",
+  "intimate question, building to delight 4/5; speed 1.12"
+ ],
+ [
+  "k",
+  "<whisper>और मज़े की बात...</whisper> [pause] ब्रिटेन के अध्ययन में, ऐसी <loud><emphasis>अठहत्तर प्रतिशत</emphasis></loud> महिलाएँ... [gasp] <loud>फिर भी बदबू भगाने वाली चीज़ लगाती थीं!</loud>",
+  "The funny part: in a UK study, 78 percent of such women still used deodorant!",
+  "gossip whisper then amazed 4/5; speed 1.15"
+ ],
+ [
+  "b",
+  "[gasp] <loud>हैं?!</loud> [pause] <whisper>पर मेरा मैल तो गीला है...</whisper> <loud>चिपचिपा!</loud> [sigh] <soft>मतलब मेरी बगल में...</soft> <loud><emphasis>पूरी दावत?!</emphasis></loud>",
+  "Huh?! But my wax is wet and sticky! So my armpit has a full feast?!",
+  "horrified self-discovery 5/5; speed 1.22 (take b of 3)"
+ ],
+ [
+  "k",
+  "<loud>तो गाली पसीने को मत दे!</loud> [pause] <whisper>बदबू...</whisper> तेरी बगल के <loud><emphasis>किरायेदारों</emphasis></loud> <decrease-intensity>की है।</decrease-intensity>",
+  "So don't blame the sweat! The stink belongs to your armpit's tenants.",
+  "payoff: firm, then sly deadpan 4/5; speed 1.05 (take b of 2)"
+ ]
+]
