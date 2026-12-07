@@ -52,3 +52,6 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 
 ## Learned 2026-12-05 (Ek percent)
 - Flat 2D reels: do not call toon.js finish() (grain + vignette); the grain pushed a 28 s file to 88 MB, without it 12 MB and a cleaner flat look.
+
+## Learned 2026-12-07 (Medical store)
+- Whispered words can be cut off by silence trimming in asm.py. Compress each clip before trimming and run STT on the PROCESSED clips, not only the raw takes (ep 2026-12-07-medical/asm.py `tight()`).
