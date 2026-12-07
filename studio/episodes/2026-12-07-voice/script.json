@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-07", "account": "FunWithKen YouTube", "type": "Type 1 funny knowledge", "lane": "C everyday mystery",
+ "title": "The Voice You Hate Is How Everyone Hears You",
+ "family": "F comic & illustration: styles-pack Comic Art (cream paper, heavy ink, flat red/blue/yellow, Ben-Day halftone, misregistration); no sound words; comic-drawn hero (not the stickman engine)",
+ "effects": ["comic panel slide transitions with ink gutter", "slow camera push-ins / pull-back reveal", "draw-on arrows (air vs bone path)", "bar rise with overshoot (EQ bass boost, rating bars)", "pop-in tiles and lettering", "one reaction stamp (THIN.)", "calm rotating halftone burst"],
+ "hook": {"chosen": "Here's the hard truth... that voice you HATE on recordings? That's EXACTLY how everyone hears you!", "shape": "HOOK-BANK #4 'Here's the hard truth' + relatable sting", "score": 4.7, "silence_after_s": 0.52,
+  "candidates": [["Here's the hard truth... the voice you hate on recordings is how everyone hears you.", 4.7], ["You've never heard your real voice. Not once.", 4.5], ["Your own skull has been lying to you your whole life.", 4.4], ["Nobody talks about this: you sound different to everyone but you.", 4.2], ["You're not gonna like this... play a voice note of yourself.", 4.0], ["Have you ever noticed you cringe at your own voice note?", 3.8], ["Your head has a built-in bass booster.", 4.1], ["Scientists tricked people into rating their own voice.", 4.3]]},
+ "facts": [
+  ["Your voice reaches your inner ear two ways: through the air and by bone conduction through the head; bone conduction enhances lower frequencies; a recording removes the bone path", "Scientific American, 'Why does my voice sound so different when it is recorded and played back?' (Timothy E. Hullar) https://www.scientificamerican.com/article/why-does-my-voice-sound-different/"],
+  ["Internal bone conduction boosts lower frequencies so you perceive your voice as deeper and richer; the recorded voice sounds thinner/higher; others hear something closer to the recording", "Neel Bhatt, The Conversation 2021 via Popular Science https://www.popsci.com/science/why-your-voice-sounds-weird-on-recordings/"],
+  ["80 people rated voice recordings; researchers secretly included participants' own voices; most did not recognise them, yet rated their own voices as more attractive than other raters judged them", "Hughes & Harrison 2013, 'I Like My Voice Better', Perception; Albright College release via ScienceDaily https://www.sciencedaily.com/releases/2013/09/130912112733.htm"]
+ ],
+ "voice": {"engine": "AI Awaaz v3 Expressive (list_models: v1/v2/v3)", "narrator": "Kavya platform:5329 (first FunWithKen use; voice test on the hook vs Ishita 5320 and Sneha 5337, both FLAT)", "speeds": [1.0,1.25,1.15,1.22,1.0,1.05,1.25,0.98]},
+ "sound": "voice + light synthesised sfx (plink, whooshes, low thud on 'BOOSTS the bass', tile pops, dings) + library SFX windows-xp-critical-error on 'Just... THAT.'; no music"
+}
