@@ -1,0 +1,58 @@
+[
+[
+"s",
+"Condom chahiye?! Arre bhai... zor se bol na! Protection lena samajhdaari hai!!",
+"booming cheerful shopkeeper 5, shouting to the whole street",
+"<loud><emphasis>कंडोम चाहिए?!</emphasis></loud> [breath] <soft>अरे भाई...</soft> <build-intensity>ज़ोर से बोल ना! प्रोटेक्शन लेना समझदारी है!!</build-intensity>",
+1.22
+],
+[
+"k",
+"Bhaiya dheere...! Poori colony sun rahi hai! Please...",
+"mortified hiss 4, shrinking, then bursts",
+"[gasp] <whisper>भैया धीरे...!</whisper> [pause] <loud>पूरी कॉलोनी सुन रही है!</loud> <soft>प्लीज़...</soft>",
+1.14
+],
+[
+"s",
+"Chocolate? Strawberry? Ya phir woh... andhere mein chamakne waala?!",
+"delighted salesman 5, rapid then secretive then shout",
+"[breath] <loud>चॉकलेट? स्ट्रॉबेरी?</loud> [pause] <whisper>या फिर वो...</whisper> <build-intensity><emphasis>अंधेरे में चमकने वाला?!</emphasis></build-intensity>",
+1.28
+],
+[
+"p",
+"Suno... ek mujhe bhi dena. Wahi... chamakne waala!",
+"smooth confident stranger 2, deep, unhurried",
+"[breath] <soft>सुनो...</soft> एक <emphasis>मुझे भी</emphasis> देना। [pause] <loud>वही... चमकने वाला!</loud>",
+1.0
+],
+[
+"k",
+"Yeh awaaz toh... Papa?!",
+"dawning horror 4, tiny then crack",
+"[gasp] <soft>ये आवाज़ तो...</soft> [pause] <loud><emphasis>पापा?!</emphasis></loud>",
+0.97
+],
+[
+"p",
+"Beta?! Tu yahan?! Sunn... Mummy ko mat batana.",
+"caught-red-handed panic 5, then conspiratorial whisper",
+"[gasp] <loud>बेटा?! तू यहाँ?!</loud> [pause] <whisper>सुन... मम्मी को <emphasis>मत</emphasis> बताना।</whisper>",
+1.2
+],
+[
+"k",
+"Papa... Mummy toh do hafte se maayke gayi hui hai!",
+"slow realisation building to accusation 4, one take",
+"[breath] <soft>पापा...</soft> <build-intensity>मम्मी तो दो हफ़्ते से <emphasis>मायके</emphasis> गई हुई है!</build-intensity>",
+1.02
+],
+[
+"p",
+"Beta... tujhe naya iPhone chahiye tha na?",
+"desperate oily bribe 3, whisper rising to hopeful",
+"[breath] <whisper>बेटा...</whisper> [pause] <soft>तुझे</soft> <emphasis>नया आईफ़ोन</emphasis> <build-intensity>चाहिए था ना?</build-intensity>",
+0.98
+]
+]

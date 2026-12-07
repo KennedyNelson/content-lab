@@ -1,0 +1,10 @@
+{
+ "title": "Medical store",
+ "lane": "(a) embarrassing real-life scenario, spicy (adults only, nothing explicit)",
+ "setup_line": "25 ki umar ho gayi, phir bhi MEDICAL STORE pe jaan nikalti hai",
+ "hook": "Condom chahiye?! Arre bhai... zor se bol na! (shopkeeper shouting to the whole colony on frame 1)",
+ "punchline": "Papa... Mummy toh do hafte se maayke gayi hui hai!",
+ "last_beat": "Papa offers an iPhone; Kalu's thumb hovers over the call button for Mummy",
+ "voices": {"shopkeeper": "Rana AIA-FWXT-CMHZ-XT84", "kalu": "Aditya AIA-G79X-XHV4-G6HW", "papa": "Vikram AIA-TER5-B6MH-9EVC"},
+ "research": "SWIPE.md 2026-12-07 pass: _tushtoonz Dgg-FRHhJ8g 10.1x (roles flip), haskit.insta DgSJrxdznln 30.3x (secret hits the wrong person)"
+}

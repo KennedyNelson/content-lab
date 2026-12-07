@@ -96,6 +96,7 @@ export function kpHead(o) {
   }
   if (o.topi) { shape(c, [[-r * .94, -r * .46], [-r * .98, -r * 1.0, -r * .4, -r * 1.2, 0, -r * 1.2], [r * .4, -r * 1.2, r * .98, -r * 1.0, r * .94, -r * .46], [r * .5, -r * .6], [-r * .5, -r * .6]], '#F4F1E8', LW, () => { c.fillStyle = dark('#F4F1E8', .1); c.fillRect(-r, -r * .66, r * 2, r * .12) }); line(c, [[-r * .9, -r * .54], [0, -r * .66], [r * .9, -r * .54]], 3, dark('#F4F1E8', .3)) }   // white Gandhi-style cap
   if (o.tilak) { shape(c, [[fx - r * .04, -r * .58], [fx + r * .04, -r * .58], [fx + r * .03, -r * .34], [fx - r * .03, -r * .34]], '#D91E18', 2) }
+  if (o.cap) { shape(c, [[-r * 1.07, -r * .46], [-r * 1.12, -r * 1.1, -r * .55, -r * 1.34, 0, -r * 1.34], [r * .55, -r * 1.34, r * 1.12, -r * 1.1, r * 1.07, -r * .46], [0, -r * .68, -r * 1.07, -r * .46]], o.cap, LW); shape(c, [[-r * 1.09, -r * .7], [0, -r * .96, r * 1.09, -r * .7], [r * 1.07, -r * .46], [0, -r * .68, -r * 1.07, -r * .46]], dark(o.cap, .2), 4); ell(c, 0, -r * 1.4, r * .17, r * .15, light(o.cap, .45), 4) }   // woolly winter cap (2026-12-07)
   if (o.hat) drawHat(c, r, o);
   c.restore();
 }

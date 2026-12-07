@@ -71,3 +71,12 @@ Outlier multiple = plays / account median of latest 12.
 - craftee_films (1 item returned, no multiple); rufailanimater and rcccreator.d: not found by the scraper.
 - Formula taken (not scripts): a secret reaches exactly the wrong family member; one rising panic; the elder's calm reply is the last line. Web search for December trends gave only generic pages. Confidence low (48 reels, 4 accounts).
 - Used for the 2026-12-05 evening Kalu reel "Ek percent" (invented world: phone dies = search history goes to the family group).
+
+## 2026-12-07 browserless pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel)
+Outlier multiple = plays / account median of latest 12.
+- nikhiltoonz (3,511 followers, median 31,878): 153.3x 4,887,129 13.7 s (Dew2q8IBF1C); 42x 1,337,402 11 s (DfhoMnMhM6D); 12.1x 385,865 24.4 s (DghtGTbxD54).
+- _tushtoonz (7,558, median 173,820): 28.1x 4,885,385 8.8 s (Detzre0BZVa); 18.2x 3,163,696 (Dd6BmWIB7Iz); 10.1x 1,758,931 16.5 s (Dgg-FRHhJ8g; transcript: friend rings with small talk, other cuts to "kitne paise chahiye", then the roles flip).
+- zackvdesi (2,118, median 15,857): 216.4x 3,430,662 9.6 s (DgHTypyzkJr); 100.6x 18 s (De-19iyz2ff); 77.7x 10 s (Def7_FTzDPJ).
+- haskit.insta (14,486, median 5,024): 43.5x 218,494 (DfUhHt6NXU8); 30.3x 151,993 "Wrong number" (DgSJrxdznln).
+- Formula taken (not scripts): the unsaid embarrassing thing gets said out loud, then the roles flip (the shamed one catches someone with a bigger secret). Web search for December trends gave only generic pages. Confidence low (48 reels, 4 accounts).
+- Used for the 2026-12-07 Kalu reel "Medical store".
