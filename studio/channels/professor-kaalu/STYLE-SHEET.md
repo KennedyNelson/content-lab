@@ -97,3 +97,9 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 - Hindi caption sync: hand-write caption groups against asm.py's phrase start times (data/timing.json "ph") and verify each window with tools/stt_hi_window.py.
 - V3 male narration passes the emotion gate most reliably with short call-and-answer sentences ("पानी? बाहर! पकड़? पक्की!").
 - Account username observed 2026-12-05: professor.kaalu (API), same ig_user_id 28743020845381144 and alias instagram_geira-imam.
+
+## Learned 2026-12-07 (sweat reel)
+- Do not call engine finish() (film grain) on a 55 s reel: the same video was 64 MB with grain and 12 MB without.
+- Caption sync for Hindi: have asm.py write each phrase to its own wav and run tools/stt_hi.py on them, then type caption start times from what each phrase says.
+- Battery close-ups: hide Kalu and the extras (k.hide in ep-sweat.js duo()) so nobody is half cut at the frame edge.
+- Train compartment world (overhead rail, hand straps, drifting windows) is in ep-sweat.js trainBG().
