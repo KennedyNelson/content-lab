@@ -55,3 +55,7 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 
 ## Learned 2026-12-07 (Medical store)
 - Whispered words can be cut off by silence trimming in asm.py. Compress each clip before trimming and run STT on the PROCESSED clips, not only the raw takes (ep 2026-12-07-medical/asm.py `tight()`).
+
+## Learned 2026-12-08 (Dadi leave)
+- toon.js `line(pts)` takes plain [x,y] points (midpoint-quadratic), not [cx,cy,x,y] tuples: tuples draw faces as slashes.
+- 8 spoken lines with big emotion ran to 32.5 s. Plan 6 or 7 short lines to stay within 30 s.
