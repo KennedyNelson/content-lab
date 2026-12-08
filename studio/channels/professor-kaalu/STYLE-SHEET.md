@@ -103,3 +103,9 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 - Caption sync for Hindi: have asm.py write each phrase to its own wav and run tools/stt_hi.py on them, then type caption start times from what each phrase says.
 - Battery close-ups: hide Kalu and the extras (k.hide in ep-sweat.js duo()) so nobody is half cut at the frame edge.
 - Train compartment world (overhead rail, hand straps, drifting windows) is in ep-sweat.js trainBG().
+
+## Learned 2026-12-08 (fall-through-Earth reel)
+- The asm.py silence trimmer (threshold 4.5 % of peak) CUTS WHISPERED WORDS. Use gentle compression before it and a 1.8 % threshold (episodes/2026-12-08-tunnel/asm.py), then run stt.py on the PROCESSED lines and on the final mp4, not only on the raw takes.
+- Never put a key fact or hedge in <whisper>: it ends up 15-20 dB under the voice.
+- Dark boards with a presenter: a soft cream spotlight behind him keeps the ink limbs visible (presenter() in ep-tunnel.js).
+- English V3 is slow: a 20-30 s English reel holds about 80 words only with atempo 1.12-1.2 after generation.

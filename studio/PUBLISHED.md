@@ -295,3 +295,15 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - length 32.5 s (slightly over the 30 s guide), -16.0 LUFS. 1,408 AI Awaaz characters (106,482 left)
 - research: SWIPE.md 2026-12-08 (agentpoly DegzinhSGtF 865.9x; kp_animatess DgaBwPFI1yj 22.3x; ashutoshwithclaude AI-friend format); 36 reels, 3 accounts, low confidence
 - push note: git proxy refused content-lab; pushed via the funwithken-videos rename route (TOOLS.md)
+
+## 2026-12-08 | Instagram (account: Professor Kaalu, professor.kaalu, ID 28743020845381144) | Topic type: WHAT IF / physics (not everyday mystery, RAGE BAIT no) | "Fall through the Earth"
+- link: https://www.instagram.com/reel/DgsNrlhBgaO/ (media id 18150183274599787, published 7:55 pm IST; caption "Fall through the Earth" + 5 hashtags; API reports username professor.kaalu)
+- file 2026-12-08-fall-through-earth.mp4 (repo root); source studio/episodes/2026-12-08-tunnel (asm.py, render.sh, lines.json with direction, script.json with sources and hook candidates, takes/), studio/src/stickman-gary/ep-tunnel.js
+- idea: a straight, airless, frictionless tunnel through a perfectly even Earth takes about 42 minutes; over 28,000 km/h at the centre; you stop at the far exit; Delhi to Mumbai takes the same 42 minutes, as does every straight tunnel (three chords raced on screen).
+- language: English voice, English captions. Hook: HOOK-BANK #8 "I went from X to X in X time" (first use here; screen "WHAT IF / FALL THROUGH EARTH?"), 0.63 s silence after.
+- style/look: rigged engine + explainer kit on a starry dark board (Earth cross-section), new world: dusk drill site with a glowing hole; Kalu presenter on a cream spotlight; one stamp (NOPE!). Looks: Kalu buzz-sky-jumpsuit [16], Battery bun-crimson-jacket [16].
+- voices: AI Awaaz V3 Expressive (list_models v1/v2/v3), Kalu = Rudra (5322), Battery = Veer (5333). Gen speed l1-l8: 1.03, 1.2, 1.14, 1.15, 1.28, 1.12, 1.15, 1.12; then atempo 1.18, 1.14, 1.2, 1.15, 1.14, 1.2, 1.2, 1.18.
+- emotion_check (pitch SD st / loudness range dB): l1 10.0/35.5, l2 8.2/34.9, l3 5.8/31.8, l4 4.6/32.8, l5 4.5/24.2, l6 4.1/37.0, l7 6.9/30.8, l8 4.3/27.8; none FLAT; mean-pitch spread 10.6 st, loudness spread 7.8 dB. voice_lint clean. STT (whisper base.en) on the final mix: every word present; the only repeats are scripted.
+- length 29.2 s, -16.4 LUFS, no baked music, light synthesised whoosh/plink/thud/slide/ding. About 2,200 AI Awaaz characters incl. retakes.
+- sources: Wikipedia "Gravity train"; Klotz, Am. J. Phys. 2015 (arXiv:1308.1342). "Real Earth about 38 to 42 min" is derived/approximate.
+- QA fixes: whispered words clipped by the trimmer (see STYLE-SHEET), payoff line re-recorded without whisper, headline/Earth overlaps, presenter limbs invisible on dark board, half-cut Kalu in the Delhi beat, count-up passing through "38" on the payoff.
