@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-08", "account": "FunWithKen YouTube", "type": "Type 3 mild dark comedy (gross-funny, real facts)", "lane": "A wow fact / D everyday what-you-never-see",
+ "title": "Your Toilet Sprays 5 Feet Every Flush",
+ "family": "D toy & retro: styles-pack PIXEL ART (180x320 low-res x6, smoothing off, integer pixels, 1-px ink, Bayer dither); not in FunWithKen's last 3 (A, C, F)",
+ "look": "Kalu (pixel, dark brown skin): high-top fade, mustard hoodie with teal drawstrings, navy jeans, toothbrush; world: pale-teal tiled bathroom (lid-less commercial toilet with flushometer, pink toothbrush cup at the sink) + dark laser lab",
+ "effects": ["Bayer-dither pixel dissolves between scenes", "whole-pixel camera push-ins", "draw-on ruler + count-ups (0-5 FT, 0-8 SEC)", "small shake (<=4 px) on ROCKET", "one stamp (NOPE)", "dithered highlight sweeps on floor/lid/walls"],
+ "hook": {"chosen": "You're not gonna like this... every time you flush, your toilet fires an invisible spray FIVE feet into the air!", "shape": "HOOK-BANK #9 'You're not gonna like this' + most extreme true number", "score": 4.7, "silence_after_s": 0.52,
+  "candidates": [["You're not gonna like this... every flush fires an invisible spray five feet into the air.", 4.7], ["Your toothbrush has been sitting in a spray zone your whole life.", 4.5], ["Scientists filmed a toilet flush with lasers. It came out like a rocket.", 4.4], ["Closing the toilet lid doesn't do what you think.", 4.4], ["Nobody talks about what happens AFTER you press flush.", 4.1], ["Here's the hard truth about your bathroom.", 3.6], ["Have you ever noticed your toothbrush lives next to the toilet?", 4.0], ["Every flush is a tiny invisible rocket launch.", 4.2]]},
+ "facts": [
+  ["A flush of a lid-less commercial toilet launched droplets at ~2 m/s (6.6 ft/s), reaching ~1.5 m (about 5 ft) above the bowl within 8 seconds; filmed with green lasers; 'came out like a rocket'", "CU Boulder Today 2022-12-08 https://www.colorado.edu/today/2022/12/08/cu-scientists-shine-light-what-comes-when-you-flush ; Crimaldi et al., Scientific Reports 2022 https://www.nature.com/articles/s41598-022-24686-5 ; The Conversation via CBS https://www.cbsnews.com/news/toilets-spew-invisible-aerosol-plumes-with-every-flush-scientists-high-powered-lasers/"],
+  ["Closing the lid did not stop viral particles reaching the floor, toilet lid and adjacent walls; air is forced out sideways between seat and cover", "University of Arizona CALES 2024-03-18 (Gerba) https://cales.arizona.edu/news/preventing-viral-spread-restroom-and-why-closing-lid-not-enough"],
+  ["Cleaning the toilet with disinfectant and a brush reduced contamination in the toilet water by 99.99%", "same University of Arizona article"]
+ ],
+ "notes": "The 5 ft figure is for a lid-less commercial toilet (hook scene shows exactly that). 'Move your toothbrush' is a light joke, not a study result. No medical advice.",
+ "voices": {"model": "AI Awaaz v3 Expressive (list_models: v1, v2, v3)", "narrator": "Diya platform:5336 (first FunWithKen use; Meera 5319 tested FLAT 3.9 st)", "Kalu": "Rudra platform:5322"},
+ "music": "none baked in; suggested YouTube Audio Library moods (quiet, under -20 dB, no vocals): chiptune/8-bit light loop, quirky pizzicato, or none"
+}
