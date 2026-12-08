@@ -1,0 +1,58 @@
+[
+[
+"k",
+"Boss ko likh... DADI MAR GAYI! Goa jaana hai...",
+"loud sneaky order, death announcement shout, then a greedy whisper (5)",
+"[gasp] <loud>बॉस को लिख...</loud> <build-intensity><loud><emphasis>दादी मर गई!!</emphasis></loud></build-intensity> [pause] <whisper>गोवा जाना है...</whisper>",
+1.22
+],
+[
+"a",
+"Zaroor! Phir se?! Yeh CHAUTHI maut hai!",
+"chirpy cheer, gasp, scandalised (4) (trimmed from take b)",
+"<build-intensity><loud>ज़रूर?!</loud></build-intensity> [gasp] <whisper>फिर से?</whisper> [pause] ये <emphasis>चौथी</emphasis> मौत है! <loud>कौन सी वाली दादी?!</loud>",
+1.2
+],
+[
+"k",
+"Arre likh na yaar! Boss ko kya hi pata?",
+"snapping, then smug low aside (4)",
+"[gasp] <build-intensity><loud>अरे लिख ना यार?!</loud></build-intensity> [long-pause] <soft>बॉस को...</soft> <whisper>क्या ही पता?</whisper>",
+1.22
+],
+[
+"a",
+"PATA HAI! Dadi Insta pe LIVE naach rahi hain... aur boss DEKH raha hai.",
+"loud correction, building delight, ominous whisper (4)",
+"<loud>पता है?!</loud> [breath] <soft>दादी इंस्टा पे</soft> <build-intensity><loud>लाइव नाच रही हैं...</loud></build-intensity> [pause] <whisper>और बॉस <emphasis>देख रहा है।</emphasis></whisper>",
+1.1
+],
+[
+"k",
+"KYA?! Main gaya... Kuch kar! KUCH BHI KAR!",
+"gasp, hollow despair, then total panic (5)",
+"[gasp] <loud>क्या?!</loud> [pause] <soft>मैं गया...</soft> [breath] <build-intensity><loud><emphasis>कुछ कर! कुछ भी कर!</emphasis></loud></build-intensity>",
+1.25
+],
+[
+"a",
+"Ho gaya! Ab maut SACCHI hogi... Dadi ko bata diya, unki fixed deposit aapne todi hai.",
+"proud shout, creepy whisper, innocent report, flat drop (3)",
+"<build-intensity><loud>हो गया!!</loud></build-intensity> [breath] <whisper>अब मौत सच्ची होगी...</whisper> [long-pause] <loud>दादी को बता दिया?</loud> <soft>कि उनकी <emphasis>फ़िक्स डिपॉज़िट...</emphasis></soft> <decrease-intensity>आपने तोड़ी है।</decrease-intensity>",
+1.15
+],
+[
+"d",
+"KAALUUU?! Mere PAANCH LAKH?! Ruk tu kamine!",
+"grandmother's war cry from the next room (5)",
+"<build-intensity><loud>कालूऊऊऊ?!</loud></build-intensity> [breath] <soft>मेरे...</soft> <loud><emphasis>पाँच लाख?!</emphasis></loud> [pause] <loud>रुक तू कमीने!</loud>",
+1.25
+],
+[
+"a",
+"Chhutti approve ho gayi! Reason mein likha hai... Kalu ka antim sanskar.",
+"sweet good news, long beat, flat gentle drop (2)",
+"[breath] <loud>छुट्टी अप्रूव हो गई!</loud> [pause] <soft>रीज़न में लिखा है...</soft> [long-pause] <decrease-intensity><emphasis>कालू का अंतिम संस्कार।</emphasis></decrease-intensity>",
+1.0
+]
+]

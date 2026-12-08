@@ -33,6 +33,7 @@ export function kpHead(o) {
   c.save(); if (o.tilt) c.rotate(o.tilt);
   // back hair mass (behind head)
   if (o.hair === 'battery') smoothPathFill(c, [[-r * 1.02, -r * .2], [-r * .9, -r * 1.0], [0, -r * 1.22], [r * .9, -r * 1.0], [r * 1.04, -r * .2], [r * .95, r * .1], [-r * .95, r * .1]], o.hairCol);
+  if (o.hair === 'dadi') { ell(c, 0, -r * 1.22, r * .42, r * .34, o.hairCol); line(c, [[-r * .22, -r * 1.3], [0, -r * 1.08, r * .22, -r * 1.3]], 3, '#8E8A86') }   // grandmother's bun (2026-12-08)
   if (o.hair === 'kaluBun') { ell(c, 0, -r * 1.3, r * .36, r * .31, o.hairCol); ell(c, 0, -r * 1.08, r * .24, r * .08, o.band || '#E5484D', 4) }   // top bun (2026-12-05)
   if (o.hair === 'mane') smoothPathFill(c, [[-r * 1.08, -r * .3], [-r * 1.0, -r * 1.0], [0, -r * 1.25], [r * 1.0, -r * 1.0], [r * 1.1, -r * .3], [r * 1.1, r * .5], [r * .98, r * .85], [-r * .98, r * .85], [-r * 1.1, r * .5]], o.hairCol);
   // ear on the side away from the look
@@ -89,6 +90,15 @@ export function kpHead(o) {
   } else if (o.hair === 'battery') {
     shape(c, [[-r * 1.0, -r * .12], [-r * 1.06, -r * .9, -r * .2, -r * 1.24, r * .5, -r * 1.06], [r * 1.0, -r * .9, r * 1.08, -r * .4, r * 1.0, -r * .1], [r * .9, -r * .5, r * .5, -r * .66, r * .1, -r * .6], [-r * .3, -r * .74, -r * .7, -r * .6, -r * .86, -r * .36]], o.hairCol, LW,
       () => { c.fillStyle = light(o.hairCol, .14); c.beginPath(); c.ellipse(r * .2, -r * .98, r * .5, r * .08, .1, 0, 7); c.fill(); line(c, [[-r * .35, -r * 1.05], [-r * .1, -r * .78, r * .1, -r * .66]], 3, light(o.hairCol, .2)) });
+  }
+  else if (o.hair === 'curly') {   // curly top, short sides (2026-12-08)
+    const P = [[-.86, -.62, .26], [-.7, -.92, .31], [-.36, -1.1, .34], [.04, -1.17, .35], [.44, -1.09, .34], [.76, -.9, .3], [.9, -.62, .25], [-.5, -.8, .28], [-.12, -.86, .3], [.28, -.84, .3], [.6, -.72, .24]];
+    for (const [x, y, k] of P) ell(c, x * r, y * r, k * r, k * r, o.hairCol);
+    for (const [x, y, k] of P) { c.fillStyle = o.hairCol; c.beginPath(); c.arc(x * r, y * r, k * r - 4, 0, 7); c.fill() }
+    for (const [x, y] of P) line(c, [[x * r - r * .1, y * r], [x * r, y * r - r * .13, x * r + r * .1, y * r - r * .01]], 3, light(o.hairCol, .22));
+  }
+  else if (o.hair === 'dadi') {   // grey hair, centre parting
+    shape(c, [[-r * 1.02, r * .05], [-r * 1.1, -r * .95, -r * .45, -r * 1.14, 0, -r * 1.1], [r * .45, -r * 1.14, r * 1.1, -r * .95, r * 1.02, r * .05], [r * .88, -r * .35], [r * .55, -r * .7], [0, -r * .86], [-r * .55, -r * .7], [-r * .88, -r * .35]], o.hairCol, LW, () => { for (const sx of [-1, 1]) for (const k of [0, 1]) line(c, [[sx * r * .08, -r * (.98 - k * .1)], [sx * r * .6, -r * (.88 - k * .12), sx * r * (.92 - k * .06), -r * (.3 - k * .05)]], 3, '#8E8A86') });
   }
   else if (o.hair === 'mane') {   // shoulder-length, centre parted, sideburns, silver streaks
     shape(c, [[-r * 1.0, r * .36], [-r * 1.08, -r * .2], [-r * 1.08, -r * .95, -r * .4, -r * 1.25, 0, -r * 1.2], [r * .4, -r * 1.25, r * 1.08, -r * .95, r * 1.08, -r * .2], [r * 1.0, r * .36], [r * .92, r * .3], [r * .88, -r * .3], [r * .62, -r * .64], [r * .1, -r * .72], [0, -r * .92], [-r * .1, -r * .72], [-r * .62, -r * .64], [-r * .88, -r * .3], [-r * .92, r * .3]], o.hairCol, LW,
@@ -156,7 +166,8 @@ export function kpSeated(o) {
   const T = [[-112, -6], [-122, -110, -112, -220, -98, -290], [-80, -326, -20, -334, 40, -330], [96, -326, 112, -300, 106, -250], [112, -170, 100, -80, 104, -10], [40, 14, -60, 14, -112, -6]];
   shape(c, T, tc, LW, () => { c.fillStyle = td; c.beginPath(); c.ellipse(96, -150, 40, 220, 0, 0, 7); c.fill(); c.fillStyle = dark(tc, .08); c.fillRect(-130, -70, 260, 90);
     if (o.top === 'shirt' && !o.suit) { line(c, [[0, -318], [8, -10]], 4, dark(tc, .3)); for (let i = 0; i < 5; i++) { c.fillStyle = light(tc, .5); c.beginPath(); c.arc(4 + i * 1.6, -282 + i * 62, 5, 0, 7); c.fill() } }
-    else line(c, [[-40, -200], [-20, -130, -36, -60]], 3, dark(tc, .2)) });
+    else line(c, [[-40, -200], [-20, -130, -36, -60]], 3, dark(tc, .2));
+    if (o.print) for (const [px, py] of [[-76, -250], [52, -262], [-48, -160], [70, -150], [-84, -66], [30, -60], [-30, -272], [44, -212]]) { c.fillStyle = o.print; for (let k = 0; k < 5; k++) { c.beginPath(); c.arc(px + Math.cos(k * 1.256) * 11, py + Math.sin(k * 1.256) * 11, 8, 0, 7); c.fill() } c.fillStyle = '#F2B01E'; c.beginPath(); c.arc(px, py, 6, 0, 7); c.fill() } });
   if (o.suit) {   // jacket lapels, white shirt V and a tie
     shape(c, [[-46, -330], [48, -334], [20, -200], [8, -150], [-8, -200]], '#F4F4F2', 4);
     shape(c, [[-62, -330], [-30, -330], [4, -170], [-30, -140], [-52, -200]], dark(tc, .1), 4); shape(c, [[52, -334], [90, -324], [72, -200], [22, -150], [10, -190]], dark(tc, .06), 4);

@@ -80,3 +80,11 @@ Outlier multiple = plays / account median of latest 12.
 - haskit.insta (14,486, median 5,024): 43.5x 218,494 (DfUhHt6NXU8); 30.3x 151,993 "Wrong number" (DgSJrxdznln).
 - Formula taken (not scripts): the unsaid embarrassing thing gets said out loud, then the roles flip (the shamed one catches someone with a bigger secret). Web search for December trends gave only generic pages. Confidence low (48 reels, 4 accounts).
 - Used for the 2026-12-07 Kalu reel "Medical store".
+
+## 2026-12-08 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane d)
+Outlier multiple = plays / account median of latest 12.
+- agentpoly (33,457 followers, median 6,052): 865.9x 5,240,596 captcha reel 83 s (DegzinhSGtF; transcript read: a man fails "are you human" tests, the AI passes in two seconds and asks if HE is the robot); 240.9x 1,457,642 (DebmIDlSiR3); 12.7x (DfBR9gby8n_).
+- ashutoshwithclaude (55,176, median 13,234): 137.8x 1,823,183 (Dfmp-V4hDF1); 70.6x (DeYL3wXs5gd); 57.1x (DeeqLz1RJfd). These top ones are AI how-to with a comment ask, not comedy.
+- kp_animatess (49,234, median 128,574): 120.1x 15,444,518 (Df2DATLII6-); 39.9x (DgAXPbDIxu0); 22.3x 2,871,291 "Bhol bhala Boyfriend" 16 s (DgaBwPFI1yj; transcript read: a literal-minded reply flips a charged moment).
+- Formula taken (not scripts): a person asks the AI for a small favour, the AI takes it literally and flips who is in trouble. Web search for December trends gave only generic pages. Confidence low (36 reels, 3 accounts).
+- Used for the 2026-12-08 Kalu reel "Dadi leave".
