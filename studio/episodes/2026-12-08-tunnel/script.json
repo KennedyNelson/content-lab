@@ -1,0 +1,13 @@
+{
+ "title": "Fall through Earth", "lane": "what-if (physics)", "language": "English", "rage_bait": false,
+ "hook": "HOOK-BANK #8 'I went from X to X in X amount of time', used as a what-if (screen: WHAT IF / FALL THROUGH EARTH?). Tone: hushed boast, then loud payoff word; 0.63 s silence after.",
+ "hook_candidates": ["I went to the other side of Earth in 42 minutes, just by falling (kept)", "What if you fell through the Earth?", "I just realized something: you could fall to any city", "Nobody talks about this: gravity can replace planes", "You're not gonna like this: your flight is too slow"],
+ "facts": [
+  {"claim": "Frictionless, airless tunnel through a uniform-density Earth: one trip takes about 42 minutes (2530 s)", "source": "https://en.wikipedia.org/wiki/Gravity_train"},
+  {"claim": "In that model every straight chord takes the same time, and you arrive with zero speed", "source": "https://en.wikipedia.org/wiki/Gravity_train"},
+  {"claim": "Speed at the centre is near 8 km/s (over 28,000 km/h)", "source": "Klotz, The gravity tunnel in a non-uniform Earth, https://arxiv.org/abs/1308.1342"},
+  {"claim": "With the real (PREM) density the through-centre trip is about 38 min, and times are no longer exactly equal", "source": "https://arxiv.org/abs/1308.1342"},
+  {"claim": "On-screen 'real Earth: about 38 to 42 min' is DERIVED/approximate: 38 min through the centre, about 42 for short shallow tunnels (gravity nearly constant near the surface)", "source": "derived"}
+ ],
+ "caveats": "Idealised thought experiment (stated in voice: no air, no friction, perfectly even Earth). Delhi-Mumbai sketch is not to scale."
+}
