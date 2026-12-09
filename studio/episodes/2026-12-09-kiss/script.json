@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-09", "channel": "FunWithKen YouTube", "type": "Type 1 funny knowledge", "lane": "B taboo-but-normal (mild relationship science)",
+ "title": "One Kiss Moves 80 Million Bacteria",
+ "family": "B clean kinetic board (not in last 3: D, F, C) + personified blob partners (faceOn), no stickman engine",
+ "hook_candidates": [
+  ["Nobody talks about this... one ten-second kiss moves EIGHTY MILLION bacteria!", 4.8],
+  ["You're not gonna like this... every kiss is a bacteria transfer.", 4.0],
+  ["Have you ever noticed couples start to look alike? Their spit does too.", 4.2],
+  ["Here's the hard truth: a kiss is 80 million strangers moving house.", 4.3],
+  ["Your partner's mouth is now 80 million bacteria inside yours.", 4.1],
+  ["Kiss nine times a day and your saliva starts to match.", 4.3],
+  ["Men and women were asked how often they kiss. The answers did not match.", 4.0],
+  ["What nobody tells you about kissing: it's a microbe swap.", 3.9]
+ ],
+ "hook_used": "HOOK-BANK #1 'Nobody talks about this' + extreme true number, score 4.8/5; 0.52 s real silence after",
+ "facts": [
+  "Kort et al., 'Shaping the oral microbiota through intimate kissing', Microbiome 2014, 2:41 (TNO + Micropia, Netherlands): 21 couples studied",
+  "a 10-second intimate kiss transfers about 80 million bacteria (calculated estimate from average transfer values)",
+  "tracer: one partner drank a probiotic drink (Lactobacillus, Bifidobacteria); probiotic bacteria in the receiver's saliva rose threefold after the kiss",
+  "at least nine intimate kisses per day -> significantly shared salivary microbiota",
+  "more than 700 varieties of bacteria live in the human mouth",
+  "questionnaire: men reported ~10 intimate kisses a day on average, women ~5; 74% of men reported higher frequency than the woman of the same couple"
+ ],
+ "sources": [
+  "https://www.sciencedaily.com/releases/2014/11/141116211033.htm (BioMed Central press release, 2014-11-17)",
+  "https://www.npr.org/sections/health-shots/2014/11/17/364054843/whats-in-his-kiss-80-million-bacteria",
+  "https://pubmed.ncbi.nlm.nih.gov/25408893/ (doi 10.1186/2049-2618-2-41)"
+ ]
+}
