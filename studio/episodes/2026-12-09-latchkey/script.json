@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-09",
+ "lane": "everyday mystery (bathroom/body, mild adult-leaning, clinical wording)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #9 \"You're not gonna like this\": serious slow low, then the fact lands hard",
+ "hooks_considered": [
+  "#9 You're not gonna like this: the door rush is a brain trick (chosen)",
+  "#10 Have you ever noticed you need to go the second you reach home",
+  "#1 Nobody talks about this: your key can make you need the bathroom",
+  "#4 Hard truth: your bladder isn't full"
+ ],
+ "facts": [
+  {
+   "claim": "The nervous system normally inhibits voiding until an appropriate time; stretch receptors signal fullness above a person-specific threshold",
+   "source": [
+    "https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/overview-of-voiding"
+   ]
+  },
+  {
+   "claim": "The urge at the front door is a learned brain-bladder association (key in the door = time to go), 'whether the bladder is full or not'",
+   "source": [
+    "https://health.clevelandclinic.org/latchkey-incontinence (Dr Emily Slopnick, Jan 2025)",
+    "https://content.health.harvard.edu/blog/why-do-i-need-to-urinate-right-when-i-get-home (summary)"
+   ]
+  },
+  {
+   "claim": "Fix: stop and relax at the door about 10 seconds, deep breathing, then still go in; see a provider if home steps fail or it comes with frequent urination or accidents",
+   "source": [
+    "https://health.clevelandclinic.org/latchkey-incontinence"
+   ]
+  },
+  {
+   "claim": "Pavlov's dog = analogy only (sources say association/habit); '~30% full' on screen = labelled illustration",
+   "source": [
+    "illustrative"
+   ]
+  }
+ ]
+}

@@ -18,6 +18,7 @@ export const KALU_LOOKS = [
   { name: 'part-sage-hoodie', hair: 'part', hairFill: '#15110f', body: '#7C9A6B', tw: 68, torso: 224, legH: 286, r: 121, shoe: '#E8553D' }, // [14] 2026-12-05 IG sleep
   { name: 'curly-tangerine-polo', hair: 'curly', hairFill: '#15110f', body: '#E9762B', tw: 58, torso: 240, legH: 298, r: 117, shoe: '#2B3F7A' }, // [15] 2026-12-07 IG sweat (train)
   { name: 'buzz-sky-jumpsuit', hair: 'buzz', hairFill: '#15110f', body: '#37A3D9', tw: 62, torso: 232, legH: 296, r: 120, shoe: '#E39B1B' }, // [16] 2026-12-08 IG earth tunnel
+  { name: 'spiky-plum-cardigan', hair: 'spiky', hairFill: '#15110f', body: '#7B3F8C', tw: 64, torso: 234, legH: 294, r: 118, shoe: '#F4EFE3' }, // [17] 2026-12-09 IG door-key pee rush (corridor)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },

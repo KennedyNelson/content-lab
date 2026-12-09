@@ -1,0 +1,68 @@
+[
+ [
+  "k",
+  "<decrease-intensity>तुझे ये पसंद नहीं आएगा...</decrease-intensity> ... <build-intensity>वो मूत्राशय की नहीं...</build-intensity> <loud><emphasis>दिमाग़</emphasis> की चाल है!</loud>",
+  "You're not gonna like this... when you open your door, that sudden rush to go isn't your bladder's, it's your BRAIN's trick!",
+  "hook #9: serious, slow, lowered pitch, then the fact lands hard; speed 1.05 (take b of 2)"
+ ],
+ [
+  "b",
+  "[sigh] मैं तो भरा भी नहीं था... <loud>सिर्फ़ दरवाज़ा देखा... और मुझे निचोड़ दिया!</loud> [gasp] <whisper>कितना ग़लत है ये!</whisper>",
+  "I wasn't even full... I just saw the door and you SQUEEZED me! So unfair!",
+  "bladder: wounded outrage 4/5; Chirag; speed 1.25 (take a of 2)"
+ ],
+ [
+  "k",
+  "[gasp] <loud>पहला किरदार?!</loud> [pause] <whisper>दिमाग़ का पहरेदार...</whisper>",
+  "Character one?! The brain's bouncer...",
+  "gasp then conspiratorial whisper 4/5; speed 1.28 (take w; 5 earlier takes of the long version were FLAT)"
+ ],
+ [
+  "k",
+  "वो मूत्राशय को रोके रखता है... <soft>रुक... रुक...</soft> <loud>जब तक जगह सही न हो!</loud>",
+  "He keeps it waiting: hold on... hold on... until the place is RIGHT!",
+  "patient then firm shout 3/5; speed 1.15"
+ ],
+ [
+  "r",
+  "<decrease-intensity>अभी नहीं... अभी नहीं... अभी नहीं...</decrease-intensity> [pause] <loud>ठीक है! जाओ!</loud>",
+  "NOT YET... NOT YET... NOT YET... OKAY! GO!",
+  "bouncer brain: gruff, slow refusals then a release shout 5/5; Om; speed 1.0"
+ ],
+ [
+  "k",
+  "<loud>दूसरा!</loud> आदत! [pause] रोज़ चाबी घुमाई... सीधा शौचालय... तो दिमाग़ ने <emphasis>सीख</emphasis> लिया — <build-intensity>चाबी की खनक यानी शौचालय!</build-intensity> <soft>बिल्कुल पावलोव के कुत्ते जैसा...</soft>",
+  "Number two! HABIT! Turn the key, go straight to the loo, so your brain LEARNED: key jingle = loo time! Just like Pavlov's dog...",
+  "delighted teacher building to a reveal 4/5; speed 1.15"
+ ],
+ [
+  "k",
+  "<loud>अरे यार!</loud> [gasp] रुक रुक... <emphasis>मैंने</emphasis> सिखाया?! <loud>मैंने ही?!</loud> [sigh] <decrease-intensity>अपने ही दिमाग़ को...</decrease-intensity>",
+  "Oh man! Wait, wait... I TAUGHT it?! ME?! My own brain...",
+  "panicked realisation to sigh 5/5; speed 1.22 (take b of 3)"
+ ],
+ [
+  "k",
+  "<whisper>और सबसे मज़ेदार बात...</whisper> [pause] मूत्राशय भरा हो... या <emphasis>आधा ख़ाली</emphasis>... दिमाग़ को <loud>फ़र्क़ ही नहीं पड़ता!</loud> सिग्नल तो बज ही जाता है!",
+  "And the funniest part... bladder full or half EMPTY, your brain doesn't CARE! The alarm rings anyway!",
+  "secret whisper to loud punch 4/5; speed 1.1"
+ ],
+ [
+  "k",
+  "<soft>तो अगली बार?</soft> दरवाज़े पर <emphasis>दस सेकंड</emphasis> रुक... [breath] गहरी साँस... <loud>फिर आराम से अंदर जा!</loud>",
+  "So, next time? Pause at the door 10 SECONDS, deep breath, then walk in calm!",
+  "calm coach 3/5; speed 1.12"
+ ],
+ [
+  "k",
+  "<decrease-intensity>पर अगर ये बार-बार हो... या बूँदें छलक जाएँ...</decrease-intensity> [pause] तो डॉक्टर को <emphasis>ज़रूर</emphasis> बता।",
+  "But if it happens ALL the time or drops leak out... tell a doctor.",
+  "serious, gentle, deadpan 3/5; speed 1.0"
+ ],
+ [
+  "b",
+  "<whisper>मैंने तो कहा था...</whisper> [pause] <loud>मैं बेक़सूर हूँ!</loud> [gasp] <build-intensity>कसूरवार है...</build-intensity> <loud><emphasis>चाबी!</emphasis></loud>",
+  "I told you... I'M INNOCENT! The guilty one is... the KEY!",
+  "payoff: whisper, defiant shout, accusing reveal 5/5; Chirag; speed 1.12 (take b of 2)"
+ ]
+]
