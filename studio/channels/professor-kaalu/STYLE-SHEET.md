@@ -109,3 +109,8 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 - Never put a key fact or hedge in <whisper>: it ends up 15-20 dB under the voice.
 - Dark boards with a presenter: a soft cream spotlight behind him keeps the ink limbs visible (presenter() in ep-tunnel.js).
 - English V3 is slow: a 20-30 s English reel holds about 80 words only with atempo 1.12-1.2 after generation.
+
+## Learned 2026-12-10 (office AC war reel)
+- tools/words_sherpa.py word times ran about 0.4 s LATE on AI Awaaz English audio. Time captions from asm.py's phrase times (meta.json "ph"); use the words only to learn what each phrase says.
+- A "sketch" chart must still keep the study's proportions: a +25 to 30 % effect drawn as bars that triple is misleading.
+- A percentage "overestimate" line can be misheard as "the AC is set too high": say what is overestimated ("more heat than she really does").
