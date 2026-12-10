@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-10", "channel": "FunWithKen YouTube", "type": "Type 4 emotional (real data)", "lane": "A wow fact (emotional)",
+ "title": "You've Already Spent Most of Your Time With Parents",
+ "family": "E data & charts (not in last 3: B, D, F); character-free; dots-as-days grid, age ruler, draw-on line chart, 10x10 waffle",
+ "hook_candidates": [
+  ["You're not gonna like this... you've probably already spent most of the time you'll ever get with your parents.", 4.8],
+  ["By the time you finished school, 93% of your time with your parents was already gone.", 4.6],
+  ["Nobody talks about this: your time with Mom and Dad has a countdown.", 4.3],
+  ["Here's the hard truth: you might see your parents only a few hundred more days.", 4.4],
+  ["Have you ever noticed how fast 'see you at Diwali' turned into ten days a year?", 4.0],
+  ["I wish somebody had told me this at eighteen.", 3.9],
+  ["One writer did the math on his parents. He wasn't ready for the answer.", 4.2],
+  ["Your parents' time with you is mostly in the past. Here's the math.", 4.1]
+ ],
+ "hook_used": "HOOK-BANK #9 'You're not gonna like this' (serious, slow, sinking), score 4.8/5; 0.54 s real silence after (silencedetect -45 dB); frame 1: TIME WITH MOM & DAD / HOW MUCH IS LEFT? + bar",
+ "facts": [
+  "Tim Urban, 'The Tail End', Wait But Why (Dec 2015): writing in his 30s and assuming he sees his parents about 10 days a year, he calculated that by the time he finished high school he had already used up about 93% of his in-person time with his parents (his own case, presented on screen as his math)",
+  "6,570 = 18 x 365 days (arithmetic; 'almost every day' until 18 is the essay's premise)",
+  "the line chart is an illustration of the essay's premise (daily as a kid, then college/job/new city, ~10 days a year), not survey data"
+ ],
+ "sources": [
+  "https://waitbutwhy.com/2015/12/the-tail-end.html",
+  "https://medium.com/twosapp/the-tail-end-by-tim-urban-fcb2ed15fd67 (repost)"
+ ],
+ "research_note": "Page fetches were blocked in this unattended run (WebFetch permission timeout, sandbox proxy, Composio scrape denied); the essay's figures are well known and were cross-checked against search results naming the essay and its 93% claim. Our World in Data's ATUS chart was not used because it could not be read."
+}
