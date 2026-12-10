@@ -88,3 +88,11 @@ Outlier multiple = plays / account median of latest 12.
 - kp_animatess (49,234, median 128,574): 120.1x 15,444,518 (Df2DATLII6-); 39.9x (DgAXPbDIxu0); 22.3x 2,871,291 "Bhol bhala Boyfriend" 16 s (DgaBwPFI1yj; transcript read: a literal-minded reply flips a charged moment).
 - Formula taken (not scripts): a person asks the AI for a small favour, the AI takes it literally and flips who is in trouble. Web search for December trends gave only generic pages. Confidence low (36 reels, 3 accounts).
 - Used for the 2026-12-08 Kalu reel "Dadi leave".
+
+## 2026-12-10 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane b)
+Outlier multiple = plays / account median of latest 12.
+- tillugentlemen (17,522 followers, median 509,689): 34.5x 17,565,360 "Har group mein ek Dogla" 8 s (DfsAJ9bGt5Y; transcript was only song audio); 9.1x (DgPUyRdppnK); 3.5x (DgMC_rfOe0m).
+- kirahy_mation (15,140, median 54,091): 94.2x "Rojgaar" 8.9 s (Dd9EF5rp39t); 88.9x gf call 18.3 s (DePGuynJeaU); 5.2x (DgAYDuRxEml).
+- local__guyy (192,363, median 55,538): 15.8x 875,927 sibling money 10.5 s (DgZ_CsmBntu); 5.5x (DgfGyfBB2Pr); 3.3x 23.5 s (Dgr-00QBqtN; transcript read: sister makes sweet small talk, brother keeps saying "kaam bol", it was about money).
+- Formula taken (not scripts): someone close is suspiciously sweet and caring, the hidden motive comes out, then the target turns it around. Web search for December trends gave only generic pages. Confidence low (36 reels, 3 accounts).
+- Used for the 2026-12-10 Kalu reel "Nominee".

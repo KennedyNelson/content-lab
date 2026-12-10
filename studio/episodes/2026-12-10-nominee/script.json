@@ -1,0 +1,68 @@
+{
+ "title": "Nominee",
+ "account": "kaalu.boi",
+ "lane": "b: dark/absurd premise",
+ "setup_line": "Jab best friend achanak ZYADA KHUSH hone lage",
+ "hook": "Bina helmet aaya?! Haaye... SHABAASH mere sher!!",
+ "hook_candidates": [
+  "Bina helmet aaya?! SHABAASH mere sher!! (CHOSEN: reaction is the wrong way round)",
+  "Tu cigarette chhod raha hai?! Pagal hai kya?!",
+  "Aur pakode le, tera cholesterol abhi kam hai!",
+  "Tu gym join kar raha hai? Meri kasam mat kar!",
+  "Sach bata, chhat ki railing se kitna jhukta hai tu?"
+ ],
+ "punchline_candidates": [
+  "Bas raaste mein BRAKE mat dhoondhna. (CHOSEN)",
+  "Chal, aaj meri scooty le ja. Brake ki zaroorat tujhe hai nahi.",
+  "Main bhi tera khayal rakhta hoon... scooty check kar di hai."
+ ],
+ "lines": [
+  {
+   "speaker": "Battery (Veer AIA-YG3W-9YPD-PN2U)",
+   "caption": "Bina helmet aaya?! Haaye... SHABAASH mere sher!!",
+   "direction": "thrilled friend, greedy joy he cannot hide (5), bouncing",
+   "tagged_text": "[gasp] <loud>बिना हेलमेट आया?!</loud> [pause] <soft>हाय...</soft> <build-intensity><loud><emphasis>शाबाऽऽश</emphasis> मेरे शेर!!</loud></build-intensity>",
+   "speed": 1.22
+  },
+  {
+   "speaker": "Kalu (Shaurya AIA-7ZDW-YR8X-TPPA)",
+   "caption": "Abe ruk... tu itna KHUSH... kyun ho raha hai?!",
+   "direction": "slow suspicion that turns into a snap (3 to 5), frozen mid-step",
+   "tagged_text": "[breath] <soft>अबे रुक...</soft> [pause] तू इतना <emphasis>ख़ुश...</emphasis> [pause] <build-intensity><loud>क्यों हो रहा है?!</loud></build-intensity>",
+   "speed": 1.08
+  },
+  {
+   "speaker": "Battery (Veer AIA-YG3W-9YPD-PN2U)",
+   "caption": "Arre khayal rakhta hoon! Le... pakode kha, DOUBLE tel wale.",
+   "direction": "hurt-loud protest, motherly coo, evil secret whisper (4)",
+   "tagged_text": "<build-intensity><loud>अरे ख़याल रखता हूँ!</loud></build-intensity> [breath] <soft>ले... पकोड़े खा,</soft> [pause] <whisper><emphasis>डबल तेल</emphasis> वाले।</whisper>",
+   "speed": 1.05
+  },
+  {
+   "speaker": "Kalu (Shaurya AIA-7ZDW-YR8X-TPPA)",
+   "caption": "Yeh kya hai?! Life insurance? Nominee mein... TU?!",
+   "direction": "shout, disbelieving whisper, total outrage (5)",
+   "tagged_text": "<loud>ये क्या है?!</loud> [breath] <whisper>लाइफ़ इंश्योरेंस?</whisper> [pause] <build-intensity><loud>नॉमिनी में... <emphasis>तू?!</emphasis></loud></build-intensity>",
+   "speed": 1.25
+  },
+  {
+   "speaker": "Battery (Veer AIA-YG3W-9YPD-PN2U)",
+   "caption": "Toh kya karoon?! iPhone ki... CHAUBIS kisht baaki hain meri!!",
+   "direction": "full breakdown, crying justification (5)",
+   "tagged_text": "[gasp] <build-intensity><loud>तो क्या करूँ?!</loud></build-intensity> [pause] <soft>आईफ़ोन की...</soft> <loud><emphasis>चौबीस</emphasis> किश्त बाकी हैं मेरी!!</loud>",
+   "speed": 1.25
+  },
+  {
+   "speaker": "Kalu (Shaurya AIA-7ZDW-YR8X-TPPA)",
+   "caption": "Arre meri jaan! Koi baat nahi... ghar ja. Bas raaste mein BRAKE mat dhoondhna.",
+   "direction": "big fake love, gentle, then dead-calm menace (4 to 1)",
+   "tagged_text": "[gasp] <build-intensity><loud>अरे मेरी जान!</loud></build-intensity> [pause] <soft>कोई बात नहीं... घर जा।</soft> <decrease-intensity>बस रास्ते में <emphasis>ब्रेक</emphasis> मत ढूँढना।</decrease-intensity>",
+   "speed": 1.0
+  }
+ ],
+ "last_beat": "Battery's scooty crashes; garlanded photo of Battery; Kalu holds Battery's policy: NOMINEE KALU",
+ "research": [
+  "local__guyy Dgr-00QBqtN 3.3x (suspiciously sweet relative has a motive)",
+  "tillugentlemen DfsAJ9bGt5Y 34.5x (caption: dogla friend in every group)"
+ ]
+}

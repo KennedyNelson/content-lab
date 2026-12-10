@@ -91,6 +91,16 @@ export function kpHead(o) {
     shape(c, [[-r * 1.0, -r * .12], [-r * 1.06, -r * .9, -r * .2, -r * 1.24, r * .5, -r * 1.06], [r * 1.0, -r * .9, r * 1.08, -r * .4, r * 1.0, -r * .1], [r * .9, -r * .5, r * .5, -r * .66, r * .1, -r * .6], [-r * .3, -r * .74, -r * .7, -r * .6, -r * .86, -r * .36]], o.hairCol, LW,
       () => { c.fillStyle = light(o.hairCol, .14); c.beginPath(); c.ellipse(r * .2, -r * .98, r * .5, r * .08, .1, 0, 7); c.fill(); line(c, [[-r * .35, -r * 1.05], [-r * .1, -r * .78, r * .1, -r * .66]], 3, light(o.hairCol, .2)) });
   }
+  else if (o.hair === 'windswept') {   // spikes blown back by a helmet-less bike ride (2026-12-10); + turn faces screen-right so spikes trail left
+    shape(c, [[-r * .98, -r * .2], [-r * 1.5, -r * .62], [-r * 1.06, -r * .66], [-r * 1.56, -r * 1.06], [-r * .86, -r * .98], [-r * 1.16, -r * 1.42], [-r * .38, -r * 1.14], [-r * .42, -r * 1.54], [r * .12, -r * 1.18], [r * .44, -r * 1.42], [r * .56, -r * 1.08], [r * .98, -r * .84, r * 1.0, -r * .22], [r * .8, -r * .6], [r * .4, -r * .66], [r * .12, -r * .54], [-r * .14, -r * .68], [-r * .44, -r * .52], [-r * .66, -r * .64]], o.hairCol, LW,
+      () => { for (const k of [0, 1, 2]) line(c, [[r * (.5 - k * .3), -r * (.96 - k * .02)], [-r * (.1 + k * .34), -r * (1.06 + k * .02), -r * (.8 + k * .22), -r * (.98 - k * .12)]], 4, light(o.hairCol, .2)) });
+  }
+  else if (o.hair === 'topknot') {   // Battery: top knot with a skin fade (2026-12-10)
+    c.save(); c.globalAlpha = .35; c.fillStyle = o.hairCol; for (const sx of [-1, 1]) { c.beginPath(); c.ellipse(sx * r * .82, -r * .4, r * .14, r * .34, sx * -.35, 0, 7); c.fill() } c.restore();
+    ell(c, 0, -r * 1.34, r * .34, r * .3, o.hairCol); line(c, [[-r * .16, -r * 1.42], [0, -r * 1.2, r * .18, -r * 1.4]], 3, light(o.hairCol, .22));
+    shape(c, [[-r * .8, -r * .66], [-r * .66, -r * 1.14, -r * .2, -r * 1.12, 0, -r * 1.12], [r * .2, -r * 1.12, r * .66, -r * 1.14, r * .8, -r * .66], [r * .4, -r * .72, 0, -r * .58], [-r * .4, -r * .72, -r * .8, -r * .66]], o.hairCol, LW);
+    ell(c, 0, -r * 1.1, r * .22, r * .07, o.band || '#E5484D', 4);
+  }
   else if (o.hair === 'curly') {   // curly top, short sides (2026-12-08)
     const P = [[-.86, -.62, .26], [-.7, -.92, .31], [-.36, -1.1, .34], [.04, -1.17, .35], [.44, -1.09, .34], [.76, -.9, .3], [.9, -.62, .25], [-.5, -.8, .28], [-.12, -.86, .3], [.28, -.84, .3], [.6, -.72, .24]];
     for (const [x, y, k] of P) ell(c, x * r, y * r, k * r, k * r, o.hairCol);
@@ -159,7 +169,9 @@ export function kpSeated(o) {
     else tube(c, [[S[0], S[1] + 6], e, [lerp(e[0], h[0], .78), lerp(e[1], h[1], .78)]], [36, 30, 24], scol, { openStart: true, shade: () => {} });
   };
   // far leg, far arm (behind torso)
-  leg(c, [36, -6], L2([212, -24], [62, 215]), L2([226, 232], [70, 437]), pd, dark(o.shoe, .12), 1, o.shorts ? dark(sk, .12) : null);
+  const str = o.straight;   // straight: both legs drop under the hips (front-on standing), drawn behind the torso
+  leg(c, [36, -6], str ? [46, 216] : L2([212, -24], [62, 215]), str ? [50, 437] : L2([226, 232], [70, 437]), pd, dark(o.shoe, .12), 1, o.shorts ? dark(sk, .12) : null);
+  if (str) leg(c, [-48, -6], [-58, 220], [-62, 450], pc, o.shoe, -1, o.shorts ? sk : null);
   c.save(); c.rotate(lean); armDraw('far', o.arms.far, sk, td); c.restore();
   // torso (one shape incl. hips and shoulders)
   c.save(); c.rotate(lean);
@@ -182,7 +194,7 @@ export function kpSeated(o) {
   c.save(); c.translate(6, -470); c.translate(0, (o.nod || 0) * 18); c.rotate(o.headTilt || 0); kpHead({ r: 128, ...o, turn: o.turn == null ? .55 : o.turn }); c.restore();
   c.restore();
   // near leg (front)
-  leg(c, [-40, 2], L2([196, -6], [44, 218]), L2([204, 246], [54, 450]), pc, o.shoe, -1, o.shorts ? sk : null);
+  if (!str) leg(c, [-40, 2], L2([196, -6], [44, 218]), L2([204, 246], [54, 450]), pc, o.shoe, -1, o.shorts ? sk : null);
   // near arm (front)
   c.save(); c.rotate(lean); armDraw('near', o.arms.near, sk, tc); c.restore();
   c.restore();
