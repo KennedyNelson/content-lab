@@ -360,3 +360,17 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - length 30.0 s, -16.5 LUFS, no baked music, light synthesised beeps/whoosh/thud/plink/ding. 1,351 characters incl. retakes (96,478 left).
 - sources: Kingma & van Marken Lichtenbelt, Nature Climate Change 2015 (abstract via phys.org); Science News 2015 (40 y 70 kg detail and the critique); Chang & Kajackaite, PLOS ONE 2019.
 - QA fixes: captions were ~0.4 s late (re-timed to asm.py phrase times), women's score sketch exaggerated the effect (flattened), ice props looked like tears, headline/number overlaps, uncle portrait cropped, half-visible characters.
+
+## 2026-12-10 | Instagram (account: Kalu jokes, kaalu.boi, ID 28634952752843590) | Lane (b) dark/absurd premise | "Nominee"
+- link: https://www.instagram.com/reel/DgxXoqdAGRM/ (media id 18663126949054475), posted 2026-12-10 19:59 IST via Composio (account instagram_rugate-iceman), returned username kaalu.boi, share_to_feed true, caption "Nominee wala dost 💀" + #kaalujokes #desicomedy #darkhumor #relatable #dosti
+- file 2026-12-10-nominee-reel.mp4 (repo root); source studio/episodes/2026-12-10-nominee (asm.py, lines.json with direction, script.json; takes/ local only), studio/src/stickman-gary/ep-nominee.js
+- idea: Battery is thrilled Kalu rides without a helmet because he is nominee on Kalu's life insurance (24 iPhone EMIs left); Kalu sweetly sends him home on a scooty whose brake levers he is holding; last beat: Battery's garlanded photo, Kalu holds Battery's policy "NOMINEE: KALU". Setup line "Jab best friend achanak ZYADA KHUSH hone lage".
+- hook: "Bina helmet aaya?! Haaye... SHABAASH mere sher!!" (5 candidates in script.json)
+- style: flat 2D bright cartoon (toon + kp), evening chawl street, moving camera (push-ins, whip pans, shakes), comic-burst inserts (insurance paper, EMI counter, brake levers), crash burst, photo-frame ending; captions box-free. Kalu: new 'windswept' hair, mustard tee; Battery: top knot, emerald shirt.
+- voices: AI Awaaz v3 Expressive (list_models v1/v2/v3). Battery = Veer (AIA-YG3W-9YPD-PN2U), Kalu = Shaurya (AIA-7ZDW-YR8X-TPPA, first Kalu use). Gen speeds l1-l6: 1.22, 1.08, 1.05, 1.25, 1.25, 1.0 (asm.py atempo then 1.13, 1.14, 1.18, 1.12, 1.1, 1.12). 935 characters used incl. retakes (97,829 left after generation).
+- emotion_check (pitch SD st / loudness range dB): l1 4.9/34.4, l2 6.0/34.3, l3 6.5/34.4, l4 6.8/37.1, l5 7.9/39.1, l6 4.3/32.4; none FLAT; mean-pitch spread 10.0 st, mean-loudness spread 6.9 dB. No laugh tags; Hindi STT: no doubled words.
+- SFX (sfx_library/downloaded_by_user): punch-gaming (start, crash), huh, windows-xp-critical-error, cid, meme-violin-sad-violin, nuagghhhh-scream, undertakers-bell (end)
+- length 28.4 s, -16.1 LUFS, no freeze over 0.5 s
+- research: SWIPE.md 2026-12-10 (local__guyy Dgr-00QBqtN suspiciously-sweet formula; tillugentlemen DfsAJ9bGt5Y dogla friend); low confidence
+- QA fixes: awkward standing-leg pose (new kp.js `straight` option); loudness spread was 2.8 dB (needs 4), swapped in the quieter second take of l5
+- push note: run had no access to content-lab by name; pushed via the funwithken-videos rename route (TOOLS.md)
