@@ -1,0 +1,15 @@
+{
+ "title": "Remote. Now. (office AC war)",
+ "lane": "playful rage-bait banter + real science (not an everyday-mystery explainer); 20-30 s",
+ "language": "English voice, English captions",
+ "hook": "HOOK-BANK #6 You might disagree (calm challenge, half-smile, then the jab); 0.7 s silence after",
+ "hook_candidates": ["Hmm, you might disagree? But feeling cold at work? Oh, so dramatic! (kept)", "You're not gonna like this: your office AC was tuned for a man", "Nobody talks about whose body your thermostat was built for", "Have you ever noticed one person in every office is freezing?", "Here's the hard truth: the AC war has a scientific winner"],
+ "facts": [
+  {"claim": "The standard office comfort (PMV) model dates from the 1960s", "source": "Kingma & van Marken Lichtenbelt, Nature Climate Change 2015 (abstract via https://phys.org/news/2015-08-office-thermostat-biased-women.html)"},
+  {"claim": "Its standard metabolic rate value is based on an average male (a 40-year-old, 70 kg man)", "source": "average male: same abstract; the 40-year-old 70 kg detail: Science News 2015 https://www.sciencenews.org/blog/scicurious/building-standards-arent-blame-chilly-offices"},
+  {"claim": "It may overestimate female metabolic rate by up to 35%", "source": "same abstract", "note": "hedged 'may ... up to' in voice and on screen; the study measured 16 young women"},
+  {"claim": "Engineers dispute how much this input matters (thermostat habits matter too)", "source": "Gail Brager, quoted by Science News 2015", "note": "shown on screen"},
+  {"claim": "Berlin lab test of about 540 students: women solved more maths and word tasks as the room warmed; men's change was small and not statistically significant", "source": "Chang & Kajackaite, PLOS ONE 2019 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0216362"}
+ ],
+ "note": "'This AC is set for some uncle?!' is a character's joke reaction, not a claim: the formula is one input to how buildings are set."
+}

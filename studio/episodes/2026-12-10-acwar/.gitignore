@@ -1,0 +1,4 @@
+takes/
+data/*
+!data/env.json
+!data/meta.json
