@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-11",
+ "account": "Professor Kaalu",
+ "title": "Why your stomach growls",
+ "lane": "everyday mystery (clean family, body quirk)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #10 'Have you ever noticed that...' (curious, hushed, rising pitch at the end)",
+ "hook_candidates": [
+  "#10 क्या तूने कभी ध्यान दिया... पूरा कमरा चुप... और तभी तेरा पेट बोल पड़ता है? (chosen)",
+  "#4 कड़वा सच: तेरा पेट खाना नहीं माँग रहा",
+  "#1 इस बारे में कोई बात ही नहीं करता: पेट की सफ़ाई",
+  "#2 काश किसी ने बताया होता कि गुड़गुड़ क्यों होती है",
+  "#7 मुझे अभी समझ आया: पेट झाड़ू लगाता है"
+ ],
+ "facts": [
+  {
+   "claim": "Between meals a recurring 'housekeeping' wave (migrating motor complex) sweeps leftover material and bacteria onward",
+   "source": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html ; https://en.wikipedia.org/wiki/Migrating_motor_complex"
+  },
+  {
+   "claim": "It recurs about every 1.5 to 2 hours (approximate; Wikipedia gives 90-230 minutes, varies by person)",
+   "source": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html"
+  },
+  {
+   "claim": "Growling is louder when empty because nothing muffles it; it can happen on a full stomach too",
+   "source": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/"
+  },
+  {
+   "claim": "Eating interrupts the cleaning pattern",
+   "source": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html ; https://www.scientificamerican.com/article/why-does-your-stomach-gro/"
+  },
+  {
+   "claim": "Motilin-driven phase III contractions can signal hunger",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/26660537/"
+  },
+  {
+   "claim": "See a doctor if it comes with pain, vomiting and other symptoms",
+   "source": "https://health.clevelandclinic.org/hunger-pangs"
+  }
+ ]
+}

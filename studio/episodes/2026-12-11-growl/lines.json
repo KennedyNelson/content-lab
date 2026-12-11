@@ -1,0 +1,68 @@
+[
+ [
+  "k",
+  "[breath] <soft>क्या तूने कभी ध्यान दिया...</soft> <whisper>पूरा कमरा चुप...</whisper> [pause] <build-intensity>और तभी तेरा <emphasis>पेट</emphasis></build-intensity> <loud>बोल पड़ता है?!</loud>",
+  "Ever noticed... the whole room is silent... and right then your STOMACH starts talking?!",
+  "hook #10: curious, hushed, rising into a loud question 4/5; Rudra; speed 1.05 (take a of 2; opening breath noises cut in asm.py)"
+ ],
+ [
+  "b",
+  "[gasp] <loud>ओहो!</loud> <soft>किसी को...</soft> [pause] <loud><emphasis>भूख</emphasis> लगी है?!</loud>",
+  "Ohooo! Somebody is... HUNGRY?!",
+  "gleeful teasing 4/5; Veer; speed 1.28 (take a of 2)"
+ ],
+ [
+  "s",
+  "[sigh] <soft>सिर्फ़ भूख?</soft> <loud>अरे नहीं!</loud> [pause] <build-intensity>मैं तो <emphasis>झाड़ू</emphasis> लगा रहा हूँ!</build-intensity>",
+  "Just hunger? Oh NO! I'm SWEEPING!",
+  "offended worker stomach 4/5; Rana; speed 1.2 (take a of 2)"
+ ],
+ [
+  "k",
+  "<loud>पहली बात!</loud> [pause] <soft>खाना आगे निकल गया...</soft> [breath] पर पीछे क्या बचा? <whisper>जूठे टुकड़े...</whisper> <loud>और <emphasis>कीटाणु</emphasis>!</loud>",
+  "Thing one! The food moved ahead... but what stayed behind? Leftover bits... and GERMS!",
+  "teacher with a gross-out reveal 3/5; speed 1.12"
+ ],
+ [
+  "k",
+  "[gasp] <loud>दूसरी!</loud> <soft>लगभग हर डेढ़-दो घंटे में...</soft> [pause] <build-intensity>एक <emphasis>ज़ोरदार लहर</emphasis> उठती है...</build-intensity> <loud>सब आगे धकेल दो!</loud>",
+  "Thing two! About every 1.5 to 2 hours a STRONG WAVE rises: push it all ahead!",
+  "building excitement 4/5; speed 1.15"
+ ],
+ [
+  "k",
+  "<loud>पर इतना शोर क्यों?!</loud> [pause] <whisper>क्योंकि अंदर...</whisper> <soft>बस हवा और पानी...</soft> [breath] <loud>आवाज़ दबाने को <emphasis>खाना</emphasis> ही नहीं!</loud>",
+  "But why so LOUD?! Because inside, only air and water, no food to muffle the sound!",
+  "shout, whisper, shout 4/5; speed 1.1"
+ ],
+ [
+  "s",
+  "<whisper>और राज़ सुनो...</whisper> [pause] <loud>तुमने <emphasis>कुछ भी</emphasis> खाया?!</loud> [sigh] <decrease-intensity>सफ़ाई... बंद।</decrease-intensity>",
+  "And hear a secret... you ate ANYTHING?! Cleaning... OFF.",
+  "conspiratorial, outburst, deadpan drop 4/5; Rana; speed 1.1 (take c)"
+ ],
+ [
+  "k",
+  "[gasp] <loud>कमाल है ना?!</loud> [pause] <whisper>दुकान बंद हो...</whisper> <loud>तभी <emphasis>सफ़ाई</emphasis>!</loud>",
+  "Amazing, right?! Shop is shut, that's cleaning time!",
+  "delighted 5/5; speed 1.25 (take a of 2)"
+ ],
+ [
+  "k",
+  "[gasp] <loud>और सुनो!</loud> [pause] <whisper>यही लहर...</whisper> <build-intensity>तुझे <emphasis>भूख</emphasis> का एहसास भी...</build-intensity> <loud>करा सकती है!</loud>",
+  "And listen! This same wave can even make you feel HUNGRY!",
+  "bonus secret 3/5; speed 1.02 (take b; take a FLAT 3.9 st)"
+ ],
+ [
+  "k",
+  "[gasp] <loud>पर रुको!</loud> [pause] <whisper>गुड़गुड़ के साथ...</whisper> <loud>दर्द?! उल्टी?!</loud> [breath] <soft>तो मज़ाक नहीं...</soft> <loud><emphasis>डॉक्टर!</emphasis></loud>",
+  "But wait! Growling with PAIN?! VOMITING?! Then it's no joke: DOCTOR!",
+  "urgent warning 4/5; speed 1.12 (take c; a, b, d FLAT)"
+ ],
+ [
+  "s",
+  "<loud>ख़बरदार!</loud> [pause] <whisper>मुझे भुक्कड़ मत बोलना...</whisper> [breath] <loud>मैं तेरा <emphasis>सफ़ाई वाला</emphasis> हूँ!</loud>",
+  "Warning! Don't call me greedy... I'm your CLEANER!",
+  "payoff: indignant then proud 5/5; Rana; speed 1.02 (take b of 2)"
+ ]
+]
