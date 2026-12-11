@@ -401,3 +401,17 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - length 45.5 s, -16.6 LUFS, no baked music, light synthesised gurgle/whoosh/thud/plink/ding. 1,316 characters incl. retakes (93,303 left).
 - sources: Colorado State VIVO "Migrating Motor Complex"; Wikipedia (90-230 min range); Scientific American "Why does your stomach growl"; Deloose & Tack, Am J Physiol GI 2016 (PMID 26660537); Cleveland Clinic "hunger pangs".
 - QA fixes: ~1.3 s of breath noise before the first word cut; "one bite stops the cleaning" re-recorded as "anything you eat"; half-cut library characters in close shots; hook headline reworded; captions moved off the presenter's head.
+
+## 2026-12-11 | Instagram (account: Kalu jokes, kaalu.boi, ID 28634952752843590) | Lane (a) embarrassing real-life scenario | "Wave"
+- link: https://www.instagram.com/reel/Dgz7-fJBCEE/ (media id 18118578521165292), posted 2026-12-11 19:55 IST via Composio (account instagram_rugate-iceman), returned username kaalu.boi, share_to_feed true, caption "Ye wala hi hoon main 👋😭" + #kaalujokes #desicomedy #relatable #awkward #shaadi
+- file 2026-12-11-wave-reel.mp4 (repo root); source studio/episodes/2026-12-11-wave (asm.py, lines.json with direction, script.json; takes/ local only), studio/src/stickman-gary/ep-wave.js
+- idea: Kalu answers a girl's wave that was meant for her Papa behind him; Papa takes him for the Canada groom he only knows from a 2 KB photo; too awkward to correct, Kalu is at the pheras 3 days later; the real groom walks in with a CANADA suitcase and waves, and Kalu waves back. Setup line "Jab galti se KISI AUR ke WAVE ka jawab de do".
+- hook: "Bhai... bhai! Usne MUJHE haath hilaya! HI JIII!!" (5 candidates in script.json)
+- style: flat 2D bright cartoon (toon + kp): colony park then wedding mandap, push-ins/whip pans/shakes; graphics: wave-path arc with red X, pixelated "ladka.jpg (2 KB)" card, AWKWARD METER, "3 DIN BAAD" calendar flip; box-free captions. Kalu: new 'pompadour' hair, violet shirt, then sehra and red pagdi (kp.js gained pompadour, bindi, pagdi, sehra); Battery: top knot, orange tee then green.
+- voices: AI Awaaz v3 Expressive (list_models v1/v2/v3). Kalu = Aditya (AIA-G79X-XHV4-G6HW), Battery = Yash (AIA-3JXG-DW7V-8PJV), Papaji = Rana (AIA-FWXT-CMHZ-XT84), all first use in these roles. Gen speeds l1-l7: 1.2, 1.0, 1.2, 1.0, 1.25, 1.25, 1.0 (asm.py atempo 1.18, 1.19, 1.15, 1.2, 1.12, 1.12, 1.13). 573 characters incl. second takes (93,303 left on the account).
+- emotion_check (pitch SD st / loudness range dB): l1 7.1/34.2, l2 4.0/34.2, l3 7.1/35.3, l4 5.9/33.6, l5 4.5/38.2, l6 5.4/38.2, l7 9.6/29.0; none FLAT; mean-pitch spread 18.9 st, mean-loudness spread 4.0 dB. No laugh tags. Hindi STT: only the scripted repeats (भाई भाई, जी जी, अभी अभी).
+- SFX (sfx_library): anime-ahh (open), windows-xp-critical-error, huh, a-few-moments-later, punch-gaming (x2), A02 "abe tu he kaun tu", spongebob-fail (end)
+- length 29.8 s, -16.1 LUFS, no freeze over 0.5 s
+- research: SWIPE.md 2026-12-11 (wag_guy DgmItFVCzN9 19.9x; kp_animatess DgaBwPFI1yj 23.3x); low confidence
+- QA fixes: two flat takes rejected (l3a, l6a); pause squeeze clipped "हिलाया" in the opening line (gentler threshold); opening frame reframed with an inset of the girl; photo card moved off Kalu's face; ending re-timed and reframed
+- push note: content-lab by name is refused by this task's git proxy; pushed via the funwithken-videos rename route (TOOLS.md)

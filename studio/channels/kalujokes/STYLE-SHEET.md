@@ -60,3 +60,4 @@ Open channels/STYLE-SYSTEM.md section 7 before building: STYLE-LIBRARY.md, style
 - toon.js `line(pts)` takes plain [x,y] points (midpoint-quadratic), not [cx,cy,x,y] tuples: tuples draw faces as slashes.
 - 8 spoken lines with big emotion ran to 32.5 s. Plan 6 or 7 short lines to stay within 30 s.
 - 2026-12-10: for standing characters in kp.js pass `straight: true` (front-on legs); plain `stand: 1` looks like a mid-kick. Run emotion_check on the chosen set and read the variety line too: all lines can pass FLAT yet be too even in loudness (keep one quiet take).
+- 2026-12-11: asm.py `tight()` can clip the start of a word inside a shouted line ("हिलाया" heard as "लाया"). STT the processed clips and, if a word changes, use a lower quiet threshold (.01 instead of .022) for that line only.
