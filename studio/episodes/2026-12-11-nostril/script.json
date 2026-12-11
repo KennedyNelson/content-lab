@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-11", "account": "FunWithKen YouTube", "type": "Type 1 funny knowledge (everyday mystery, relatable)", "lane": "C everyday mystery",
+ "title": "You're Breathing Through One Nostril Right Now",
+ "family": "H rigged stickman engine (none in FunWithKen's last 5: C, F, D, B, E) + explain.js CLEAN boards",
+ "hook_used": "HOOK-BANK #10 'Have you ever noticed...' -> 'Have you ever noticed... you're breathing through only ONE nostril... right now?' (score 4.8/5)",
+ "hook_candidates": [
+  ["Have you ever noticed... you're breathing through only ONE nostril right now? (#10)", 4.8],
+  ["Nobody talks about this: your nose works in shifts. (#1)", 4.4],
+  ["Cover one nostril. Now the other. One's lazier, right?", 4.5],
+  ["Your nostrils take turns... every couple of hours, your whole life.", 4.2],
+  ["Each of your nostrils smells a different world. (Nature 1999)", 4.3],
+  ["You're not gonna like this... one of your nostrils is slacking off right now. (#9)", 4.3],
+  ["I just realized something... I've never breathed through both nostrils equally. (#7)", 3.9],
+  ["Here's the hard truth: that 'blocked side' isn't a cold. (#4)", 4.0]
+ ],
+ "facts": [
+  {"claim": "One nostril congests while the other decongests (nasal cycle); about 75% of breathing through one side at a time", "source": "Live Science, 'Why do we breathe out of only one nostril at a time?' https://www.livescience.com/breathing-nose-sides"},
+  {"claim": "72% of 50 subjects showed a clearly defined nasal cycle; total nasal resistance stays fairly constant", "source": "Hasegawa & Kern, 'The human nasal cycle', Mayo Clin Proc 1977, https://pubmed.ncbi.nlm.nih.gov/609283/"},
+  {"claim": "The congestion pattern switches about every 2 hours ('every couple of hours')", "source": "Live Science (citing a small 2016 PLOS One study); Sobel 1999 abstract: 'every few hours'"},
+  {"claim": "Lying on a side makes the lower nostril more congested", "source": "Live Science (same article)"},
+  {"claim": "Each nostril is optimally sensitised to different odorants: 'the world smells different to each nostril'", "source": "Sobel, Khan, Saltman, Sullivan, Gabrieli, Nature 402:35 (1999), https://ideas.repec.org/a/nat/nature/v402y1999i6757d10.1038_46944.html; Irish Times 1999-11-08 'Sense of smell works in stereo'"},
+  {"note": "Rose vs coffee icons are an illustration of 'different smells', not the study's odorants; the 75% bar is labelled roughly."}
+ ],
+ "research_note": "Topic chosen after checking PUBLISHED.md/archive (doorway effect was already done 2026-11-05, so it was dropped). Web search + page reads via fetch agent; Wikipedia page unread (blocked)."
+}

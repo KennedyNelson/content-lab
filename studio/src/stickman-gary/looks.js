@@ -20,6 +20,7 @@ export const KALU_LOOKS = [
   { name: 'buzz-sky-jumpsuit', hair: 'buzz', hairFill: '#15110f', body: '#37A3D9', tw: 62, torso: 232, legH: 296, r: 120, shoe: '#E39B1B' }, // [16] 2026-12-08 IG earth tunnel
   { name: 'spiky-plum-cardigan', hair: 'spiky', hairFill: '#15110f', body: '#7B3F8C', tw: 64, torso: 234, legH: 294, r: 118, shoe: '#F4EFE3' }, // [17] 2026-12-09 IG door-key pee rush (corridor)
   { name: 'afro-navy-vest', hair: 'afro', hairFill: '#15110f', body: '#2E3A66', tw: 62, torso: 230, legH: 296, r: 118, shoe: '#E9762B' }, // [18] 2026-12-10 IG office AC war
+  { name: 'quiff-lime-tracksuit', hair: 'quiff', hairFill: '#15110f', body: '#9BC53D', tw: 70, torso: 218, legH: 282, r: 124, shoe: '#F4EFE3' }, // [19] 2026-12-11 YT nostril (rooftop at sunrise, stocky)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },

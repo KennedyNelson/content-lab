@@ -64,7 +64,7 @@ export function face(o){
   if(o.eyes==='dots'){dot(-r*.3,ey,r*.075);dot(r*.3,ey,r*.075)}
   else if(o.eyes==='closed'){for(const q of[-1,1]){const X=q*r*.33;line([[X-r*.16,ey-r*.02],[X,ey+r*.06],[X+r*.16,ey-r*.02]],lw*.9,INK,.6)}}
   else if(o.eyes==='x'){for(const q of[-1,1]){const X=q*r*.32;line([[X-r*.12,ey-r*.12],[X+r*.12,ey+r*.12]],lw,INK,.6);line([[X+r*.12,ey-r*.12],[X-r*.12,ey+r*.12]],lw,INK,.6)}}
-  else{for(const q of[-1,1]){const X=q*ex2,R=b;oval(X,ey,R,R*1.12,'#FFFFFF',lw,INK,1.4);if(o.veins)veins(X,ey,R);const pr=R*(o.pupil||.34);dot(X+lk[0]*R*.45,ey+lk[1]*R*.45,pr)}}
+  else{for(const q of[-1,1]){const X=q*ex2,R=b;oval(X,ey,R,R*1.12,'#FFFFFF',lw,INK,1.4);if(o.veins)veins(X,ey,R);const pr=R*(o.pupil||.34);dot(X+(o.cross?-q*1.35:lk[0])*R*.45,ey+(o.cross?.25:lk[1])*R*.45,pr)}}
   if(o.specs){const R=b*1.38,fr='#141414';for(const q of[-1,1]){const X=q*ex2;c.save();c.beginPath();c.ellipse(X,ey,R,R*.92,0,0,7);c.fillStyle='rgba(190,225,255,.22)';c.fill();c.lineWidth=lw*.8;c.strokeStyle=fr;c.stroke();c.restore()}line([[-ex2+R,ey-R*.15],[ex2-R,ey-R*.15]],lw*.7,fr,0);line([[-ex2-R,ey-R*.1],[-r*.88,ey]],lw*.7,fr,0);line([[ex2+R,ey-R*.1],[r*.88,ey]],lw*.7,fr,0)}
   // nose bump
   if(o.nose!==false)oval(r*.03,r*.16+ (s-1)*r*.2,r*.13,r*.1,sk,lw*.85,INK,1.1);
