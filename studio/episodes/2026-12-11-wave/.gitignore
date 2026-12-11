@@ -1,0 +1,4 @@
+# local only: voice takes and regenerable intermediates (asm.py rebuilds them)
+takes/
+data/*.wav
+!data/mix.wav

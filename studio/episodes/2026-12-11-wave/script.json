@@ -1,0 +1,75 @@
+{
+ "title": "Wave",
+ "account": "kaalu.boi",
+ "lane": "a: embarrassing real-life scenario",
+ "setup_line": "Jab galti se KISI AUR ke WAVE ka jawab de do",
+ "hook": "Bhai... bhai! Usne MUJHE haath hilaya! HI JIII!!",
+ "hook_candidates": [
+  "Bhai... bhai! Usne MUJHE haath hilaya! HI JIII!! (CHOSEN)",
+  "Bhai woh mujhe dekh ke muskura rahi hai!!",
+  "Ruk ruk... usne FLYING KISS diya kya?!",
+  "Abe woh mera naam le ke bula rahi hai!",
+  "Aaj pehli baar kisi ladki ne khud wave kiya!"
+ ],
+ "punchline_candidates": [
+  "Ab beech pheron mein bolunga toh AWKWARD lagega na yaar. (CHOSEN)",
+  "Chhod na... ab toh card bhi chhap gaye.",
+  "Teen din se Pappu hoon, aadat ho gayi."
+ ],
+ "lines": [
+  {
+   "speaker": "Kalu (Aditya AIA-G79X-XHV4-G6HW)",
+   "caption": "Bhai... bhai! Usne MUJHE haath hilaya! HI JIII!!",
+   "direction": "can't-believe-it joy, whisper to full shout (5), bouncing, arm flailing",
+   "tagged_text": "[gasp] <soft>भाई... भाई!</soft> [pause] <build-intensity><loud>उसने <emphasis>मुझे</emphasis> हाथ हिलाया! हाय जीईई!!</loud></build-intensity>",
+   "speed": 1.2
+  },
+  {
+   "speaker": "Battery (Yash AIA-3JXG-DW7V-8PJV)",
+   "caption": "Tujhe nahi, hero... peeche dekh... uske PAPA khade hain.",
+   "direction": "tired, slow, crushing deadpan (2), arms folded",
+   "tagged_text": "[sigh] <soft>तुझे नहीं, हीरो...</soft> [pause] <emphasis>पीछे</emphasis> देख... <decrease-intensity>उसके <emphasis>पापा</emphasis> खड़े हैं।</decrease-intensity>",
+   "speed": 1.0
+  },
+  {
+   "speaker": "Papaji (Rana AIA-FWXT-CMHZ-XT84)",
+   "caption": "Arre WAAH! Damaad ji! Canada se... aa gaye AAP?!",
+   "direction": "booming, overjoyed father, one tender drop then a shout (5)",
+   "tagged_text": "[gasp] <build-intensity><loud>अरे <emphasis>वाह!!</emphasis> दामाद जी!</loud></build-intensity> [breath] <soft>कनाडा से...</soft> <loud>आ गए <emphasis>आप?!</emphasis></loud>",
+   "speed": 1.2
+  },
+  {
+   "speaker": "Kalu (Aditya AIA-G79X-XHV4-G6HW)",
+   "caption": "J... ji?! Ji PAPAJI! Abhi... abhi land hua...",
+   "direction": "trapped, stammering, fake-brave shout then voice dies (4), sweating",
+   "tagged_text": "[gasp] <soft>ज... जी?</soft> [pause] <loud>जी <emphasis>पापाजी!</emphasis></loud> [breath] <whisper><decrease-intensity>अभी... अभी लैंड हुआ...</decrease-intensity></whisper>",
+   "speed": 1.0
+  },
+  {
+   "speaker": "Papaji (Rana AIA-FWXT-CMHZ-XT84)",
+   "caption": "Toh der kis baat ki... Pandit ji!! PHERE shuru karo!!",
+   "direction": "cheerful then commanding roar (5)",
+   "tagged_text": "<soft>तो देर किस बात की...</soft> [breath] <build-intensity><loud>पंडित जी!! <emphasis>फेरे</emphasis> शुरू करो!!</loud></build-intensity>",
+   "speed": 1.25
+  },
+  {
+   "speaker": "Battery (Yash AIA-3JXG-DW7V-8PJV)",
+   "caption": "Abe PAGAL! Bol na... tu woh ladka NAHI hai!!",
+   "direction": "panic scream, hiss, scream (5)",
+   "tagged_text": "<loud>अबे <emphasis>पागल!</emphasis></loud> [gasp] <whisper>बोल ना...</whisper> <build-intensity><loud>तू वो लड़का <emphasis>नहीं</emphasis> है!!</loud></build-intensity>",
+   "speed": 1.25
+  },
+  {
+   "speaker": "Kalu (Aditya AIA-G79X-XHV4-G6HW)",
+   "caption": "Ab beech pheron mein bolunga toh... AWKWARD lagega na yaar.",
+   "direction": "soft resigned calm, polite to the end (2), one continuous take",
+   "tagged_text": "[sigh] <soft>अब बीच फेरों में बोलूँगा तो...</soft> <decrease-intensity><emphasis>ऑकवर्ड</emphasis> लगेगा ना यार।</decrease-intensity>",
+   "speed": 1.0
+  }
+ ],
+ "last_beat": "the real groom walks in with a CANADA suitcase and waves; Papaji: 'abe tu hai kaun'; Kalu, in the sehra, happily waves back",
+ "research": [
+  "wag_guy DgmItFVCzN9 19.9x (a signal between two people lands loudly in the wrong place)",
+  "kp_animatess DgaBwPFI1yj 23.3x (literal, too-polite boyfriend)"
+ ]
+}

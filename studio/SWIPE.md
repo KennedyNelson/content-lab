@@ -96,3 +96,12 @@ Outlier multiple = plays / account median of latest 12.
 - local__guyy (192,363, median 55,538): 15.8x 875,927 sibling money 10.5 s (DgZ_CsmBntu); 5.5x (DgfGyfBB2Pr); 3.3x 23.5 s (Dgr-00QBqtN; transcript read: sister makes sweet small talk, brother keeps saying "kaam bol", it was about money).
 - Formula taken (not scripts): someone close is suspiciously sweet and caring, the hidden motive comes out, then the target turns it around. Web search for December trends gave only generic pages. Confidence low (36 reels, 3 accounts).
 - Used for the 2026-12-10 Kalu reel "Nominee".
+
+## 2026-12-11 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane a)
+Outlier multiple = plays / account median of latest 12.
+- kp_animatess (49,328 followers, median 130,332): 119.3x 15,547,654 19.1 s (Df2DATLII6-); 40x 13.2 s (DgAXPbDIxu0); 23.3x 3,036,875 "Bhol bhala Boyfriend" 16.1 s (DgaBwPFI1yj).
+- wag_guy (511,923, median 422,705): 19.9x 8,410,713 "Kisi ko bhi shaq nahi hua" 14.7 s (DgmItFVCzN9; transcript read: "come out so nobody suspects", the boy arrives announcing himself as the scrap collector); 13.1x (Dgg6J2rCEv2); 7.5x 25 s (DgsAoRvCsUR).
+- dream_illustrationn (227,602, median 785,257): 78.7x 61,797,492 "Real struggle" 17.2 s (DgPoJBhSG3O; song/dialogue audio over an everyday struggle).
+- mujtabakhantv (13,664, median 206,722): 20.2x 4,168,345 16.6 s (DeDBwx9p4ll), live-action skit.
+- Formula taken (not scripts): a tiny social signal between two people goes to the wrong person and the cover-up grows far bigger than the mistake; 15 to 30 s; visual last beat. Web search for December trends gave only year-end meme listicles. Confidence low (48 reels, 4 accounts).
+- Used for the 2026-12-11 Kalu reel "Wave".

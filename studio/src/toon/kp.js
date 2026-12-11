@@ -107,6 +107,10 @@ export function kpHead(o) {
     for (const [x, y, k] of P) { c.fillStyle = o.hairCol; c.beginPath(); c.arc(x * r, y * r, k * r - 4, 0, 7); c.fill() }
     for (const [x, y] of P) line(c, [[x * r - r * .1, y * r], [x * r, y * r - r * .13, x * r + r * .1, y * r - r * .01]], 3, light(o.hairCol, .22));
   }
+  else if (o.hair === 'pompadour') {   // tall front quiff, short sides (2026-12-11)
+    shape(c, [[-r * 1.0, -r * .16], [-r * 1.08, -r * .86, -r * .7, -r * 1.04, -r * .5, -r * 1.06], [-r * .52, -r * 1.56, r * .12, -r * 1.7, r * .5, -r * 1.5], [r * .98, -r * 1.5, r * 1.12, -r * 1.12, r * .86, -r * .98], [r * 1.06, -r * .8, r * 1.0, -r * .18], [r * .86, -r * .58], [r * .4, -r * .7, 0, -r * .64], [-r * .5, -r * .6, -r * .84, -r * .54]], o.hairCol, LW,
+      () => { for (const k of [0, 1, 2]) line(c, [[-r * (.34 - k * .2), -r * (.82 + k * .06)], [-r * (.2 - k * .24), -r * (1.44 + k * .02), r * (.5 + k * .16), -r * (1.34 - k * .1)]], 4, light(o.hairCol, .22)) });
+  }
   else if (o.hair === 'dadi') {   // grey hair, centre parting
     shape(c, [[-r * 1.02, r * .05], [-r * 1.1, -r * .95, -r * .45, -r * 1.14, 0, -r * 1.1], [r * .45, -r * 1.14, r * 1.1, -r * .95, r * 1.02, r * .05], [r * .88, -r * .35], [r * .55, -r * .7], [0, -r * .86], [-r * .55, -r * .7], [-r * .88, -r * .35]], o.hairCol, LW, () => { for (const sx of [-1, 1]) for (const k of [0, 1]) line(c, [[sx * r * .08, -r * (.98 - k * .1)], [sx * r * .6, -r * (.88 - k * .12), sx * r * (.92 - k * .06), -r * (.3 - k * .05)]], 3, '#8E8A86') });
   }
@@ -117,6 +121,9 @@ export function kpHead(o) {
   if (o.topi) { shape(c, [[-r * .94, -r * .46], [-r * .98, -r * 1.0, -r * .4, -r * 1.2, 0, -r * 1.2], [r * .4, -r * 1.2, r * .98, -r * 1.0, r * .94, -r * .46], [r * .5, -r * .6], [-r * .5, -r * .6]], '#F4F1E8', LW, () => { c.fillStyle = dark('#F4F1E8', .1); c.fillRect(-r, -r * .66, r * 2, r * .12) }); line(c, [[-r * .9, -r * .54], [0, -r * .66], [r * .9, -r * .54]], 3, dark('#F4F1E8', .3)) }   // white Gandhi-style cap
   if (o.tilak) { shape(c, [[fx - r * .04, -r * .58], [fx + r * .04, -r * .58], [fx + r * .03, -r * .34], [fx - r * .03, -r * .34]], '#D91E18', 2) }
   if (o.cap) { shape(c, [[-r * 1.07, -r * .46], [-r * 1.12, -r * 1.1, -r * .55, -r * 1.34, 0, -r * 1.34], [r * .55, -r * 1.34, r * 1.12, -r * 1.1, r * 1.07, -r * .46], [0, -r * .68, -r * 1.07, -r * .46]], o.cap, LW); shape(c, [[-r * 1.09, -r * .7], [0, -r * .96, r * 1.09, -r * .7], [r * 1.07, -r * .46], [0, -r * .68, -r * 1.07, -r * .46]], dark(o.cap, .2), 4); ell(c, 0, -r * 1.4, r * .17, r * .15, light(o.cap, .45), 4) }   // woolly winter cap (2026-12-07)
+  if (o.bindi) ell(c, fx, -r * .6, r * .055, r * .055, '#D91E18', 2);
+  if (o.pagdi) { const pg = o.pagdi; shape(c, [[-r * 1.08, -r * .52], [-r * 1.2, -r * 1.2, -r * .5, -r * 1.52, 0, -r * 1.52], [r * .5, -r * 1.52, r * 1.2, -r * 1.2, r * 1.08, -r * .52], [r * .5, -r * .76, 0, -r * .7], [-r * .5, -r * .76, -r * 1.08, -r * .52]], pg, LW, () => { for (const k of [0, 1, 2]) line(c, [[-r * 1.12, -r * (.74 + k * .24)], [0, -r * (1.1 + k * .2), r * 1.12, -r * (.62 + k * .24)]], 4, dark(pg, .22)) }); ell(c, 0, -r * .98, r * .14, r * .17, '#F6C21C', 4); shape(c, [[-r * .04, -r * 1.12], [-r * .18, -r * 1.7, r * .1, -r * 1.82], [r * .16, -r * 1.5, r * .06, -r * 1.12]], '#FFF8E4', 4) }   // wedding turban (2026-12-11)
+  if (o.sehra) for (const sx of [-1, 1]) for (let k = 0; k < 2; k++) for (let i = 0; i < 9 - k * 2; i++) { const x = sx * r * (1.02 + k * .17) + Math.sin(i * .8 + (o.sway || 0) + k) * r * .04, y = -r * .56 + i * r * .17; ell(c, x, y, r * .075, r * .075, i % 3 === 2 ? '#E5484D' : '#FFFDF2', 3) }   // flower strings at the sides, face stays clear
   if (o.hat) drawHat(c, r, o);
   c.restore();
 }
