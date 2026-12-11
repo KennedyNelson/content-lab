@@ -114,3 +114,8 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 - tools/words_sherpa.py word times ran about 0.4 s LATE on AI Awaaz English audio. Time captions from asm.py's phrase times (meta.json "ph"); use the words only to learn what each phrase says.
 - A "sketch" chart must still keep the study's proportions: a +25 to 30 % effect drawn as bars that triple is misleading.
 - A percentage "overestimate" line can be misheard as "the AC is set too high": say what is overestimated ("more heat than she really does").
+
+## Learned 2026-12-11 (stomach-growl reel)
+- V3 opening [breath] tags can put more than 1 s of noise before the first word; the trimmer keeps it. Check line 1's phrase times and cut it so the hook starts in frame 1 (episodes/2026-12-11-growl/asm.py).
+- A synthesised tummy gurgle (growl() in the same asm.py) is reusable; keep it out of the hook pause.
+- ep-growl.js has reusable stomach() (cap, broom, lip sync), germ(), crumb() and tube() with a travelling squeeze.
