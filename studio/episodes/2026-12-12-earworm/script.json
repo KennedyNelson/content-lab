@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-12", "account": "FunWithKen YouTube", "type": "Type 2 relatable comedy with real facts (lane C everyday mystery)",
+ "title": "Song Stuck in Your Head? Science Found the Off Switch",
+ "family": "A flat cinematic 2D (toon engine kp goggle-eye); not in FunWithKen's last 3 (H, E, B)",
+ "hook": {"used": "HOOK-BANK #3 'Let me save you some time': 'Psst... let me save you some time. That song stuck in your head?! Science... found... an OFF switch!' (whisper, then loud reveal); 0.65 s real silence after", "score": 4.7,
+  "candidates": [
+   ["Let me save you some time... that song stuck in your head? Science found an OFF switch!", 4.7],
+   ["Have you ever noticed a song plays in your head on repeat... and it's always just ONE line?", 4.3],
+   ["Nobody talks about this: 9 in 10 people have a song stuck in their head every week.", 4.2],
+   ["You're not gonna like this... that song is going to be stuck in your head all day.", 4.0],
+   ["Here's the hard truth: your brain is a broken record player.", 3.9],
+   ["There's a two-rupee cure for songs stuck in your head.", 4.1],
+   ["I just realized why the same 5 seconds of a song never leave my head.", 4.0],
+   ["Your brain hits replay on a song because you never let it finish.", 4.2]]},
+ "facts": [
+  {"claim": "Over 90% of people get an earworm at least once a week", "source": "Williamson et al., 'Sticky Tunes', PLOS ONE 9(1):e86170, 2014 (citing Liikkanen's Finnish survey, N = 12,519): 'over 90% of people report experiencing at least once a week'", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3908735"},
+  {"claim": "Earworms are usually short snippets, not the whole song", "source": "Williamson et al. 2014: 'the majority of INMI features short segments or snippets of larger tunes'", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3908735"},
+  {"claim": "Only a part of a song left unfinished keeps it looping", "source": "BPS Research Digest on Hyman et al. 2012, 'Going Gaga', Applied Cognitive Psychology: 'only a part of a song in your head leaves it incomplete'", "url": "https://bps.org.uk/research-digest/how-kill-earworm"},
+  {"claim": "Chewing gum cut how often people heard the tune; chewing works like sub-vocalising", "source": "Beaman, Powell & Rapley, Quarterly Journal of Experimental Psychology 2015 (3 experiments), via ScienceDaily 2015-04-28: 'gum-chewing reduced the number of times the tune was consciously experienced'; 'the act of gum-chewing is very similar to irrelevant sub-vocalisation'", "url": "https://www.sciencedaily.com/releases/2015/04/150428082010.htm"},
+  {"claim": "Anagrams helped most; the task must be the right level of challenge (not too easy, not too hard)", "source": "The Week 2013 on Hyman et al.: 'anagrams were the most successful'; 'the right level of challenge'; BPS: 'avoid mental tasks that are either too easy or too difficult'", "url": "https://theweek.com/articles/466277/how-that-annoyingly-catchy-song-head"}],
+ "notes": "'Fresh-o, fresh-o, bubble POP' is an invented jingle (no real song). Board-3 bars are qualitative and labelled 'bars: illustration'."
+}
