@@ -36,6 +36,10 @@ Reference reels for this account: owner will send them. Add what they teach to t
 ## Script format
 - Hook, then the explanation in short steps (or banter beats for rage bait), then a clear payoff line. Fact-check and note the source in the script file for every fact. Length decided by the topic, usually 20 to 45 s.
 
+## Learned 2026-12-12 (Benford reel)
+- Character-free detective look with personified digits (ep-benford.js one() and nine(), lip-synced from env.json) is reusable for number topics.
+- English V3 takes carry long pauses: plan about 75 words for 30 s (pause cap ~0.1 s, atempo ~1.3).
+
 ## Open items
 - Daily post time, voice choices per language, reference reels, whether to switch the paused daily task back on.
 
