@@ -1,0 +1,56 @@
+[
+ [
+  "n",
+  "[breath] <whisper>Nobody talks about this...</whisper> [pause] <build-intensity>the number ONE</build-intensity> <loud>can expose <emphasis>FAKE</emphasis> numbers!</loud>",
+  "Nobody talks about this... the number ONE can expose FAKE numbers!",
+  "hook #1: hushed secret into loud reveal 4/5; Vikram; take a (b FLAT)"
+ ],
+ [
+  "n",
+  "[gasp] <loud>Quick! Guess!</loud> [pause] <whisper>Rivers... cities... prices...</whisper> [breath] <loud>what's the <emphasis>FIRST</emphasis> digit?!</loud>",
+  "Quick, guess! Rivers, cities, prices... what's the FIRST digit?",
+  "quiz-master challenge 4/5; take c (a, b FLAT)"
+ ],
+ [
+  "o",
+  "[gasp] <loud>ME!</loud> [pause] <soft>Obviously...</soft> <loud>About <emphasis>THIRTY</emphasis> percent of the time!</loud>",
+  "ME! About THIRTY percent of the time!",
+  "digit 1, cocky 5/5; Simran; take a, 'Obviously' trimmed"
+ ],
+ [
+  "z",
+  "[sigh] <soft>And me?</soft> <loud>NINE?!</loud> [pause] <decrease-intensity>Not even <emphasis>five</emphasis>...</decrease-intensity>",
+  "And me? NINE?! Not even FIVE...",
+  "digit 9, hurt 4/5; Siddharth; take a of 2"
+ ],
+ [
+  "n",
+  "[gasp] <loud>WHY though?!</loud> [pause] <whisper>Watch money grow...</whisper> <soft>to stop starting with one?</soft> <loud>It must <emphasis>DOUBLE!</emphasis></loud>",
+  "WHY though? Watch money grow... to stop starting with one? It must DOUBLE!",
+  "curious into wow 4/5; take b"
+ ],
+ [
+  "n",
+  "[gasp] <soft>And nine?</soft> [pause] <loud>Just <emphasis>ELEVEN</emphasis> percent! Zoom, gone!</loud>",
+  "And NINE? Just ELEVEN percent!",
+  "mock surprise 4/5; 'Zoom, gone' trimmed for length"
+ ],
+ [
+  "n",
+  "[breath] <whisper>But fakers... don't know this.</whisper> [pause] <soft>They spread their digits</soft> <loud>WAY too <emphasis>evenly!</emphasis></loud>",
+  "But fakers don't know this. They spread digits way too EVENLY!",
+  "conspiratorial into accusation 4/5; take b"
+ ],
+ [
+  "n",
+  "[sigh] <whisper>Not proof, no...</whisper> [long-pause] <loud>But GUESS who comes knocking?!</loud> <soft>The <emphasis>auditor</emphasis>...</soft>",
+  "Not proof, no... but guess who comes KNOCKING? The AUDITOR...",
+  "hedge then suspense 4/5; take c (a, b, d FLAT)"
+ ],
+ [
+  "o",
+  "[gasp] <loud>FAKE numbers?!</loud> [pause] <whisper>Sweetie...</whisper> [sigh] <soft>I WILL</soft> <loud><emphasis>SNIIITCH!</emphasis></loud>",
+  "Fake numbers?! Sweetie... I will SNITCH!",
+  "payoff: sweet menace 5/5; Simran; take d (a, b, c FLAT)"
+ ]
+]

@@ -1,0 +1,25 @@
+{
+ "topic": "Benford's law: the first digit that can expose made-up numbers",
+ "lane": "crazy maths fact (not everyday mystery, no rage bait)",
+ "language": "English",
+ "hook": "HOOK-BANK #1 'Nobody talks about this' (hushed, then loud)",
+ "hook_candidates": [
+  "Nobody talks about this... the number ONE can expose fake numbers!",
+  "Here's the hard truth... your made-up numbers are giving you away.",
+  "Have you ever noticed that most real numbers start with ONE?",
+  "You might disagree... but digits are NOT equal.",
+  "You're not gonna like this... fake bills have a tell."
+ ],
+ "facts": [
+  "Leading digit 1 about 30.1%, 9 about 4.6% in many data sets spanning several orders of magnitude (not heights, phone numbers etc.)",
+  "Benford 1938: 20,229 observations, 20 domains",
+  "Varian 1972: people who fabricate figures tend to spread digits fairly uniformly",
+  "Used to screen for fraud; a deviation is not proof",
+  "Derived: 100 to 200 = +100%, 900 to 1000 = +11.1% (for things that grow by percentage)",
+  "The flat 'FAKE' bars are labelled illustration"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Benford%27s_law",
+  "https://vatsalbakshi.com/blog/benfords-law/"
+ ]
+}
