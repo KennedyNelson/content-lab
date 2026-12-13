@@ -1,4 +1,5 @@
 # Professor Kaalu (handle professor_kaalu, formerly professor.jhaatuke, ID 28743020845381144): educational Instagram style sheet (owner brief 2026-11-21, updated 2026-11-28). See HANDOFF.md first.
+> 2026-12-13: owner added three minimal references (blueprint HUD, object-hero cartoon, stage + stick figures + meter): see REFERENCES-3.md and refs/dm-reels-2026-12-13/ANALYSIS.md. Character-free formats are encouraged (about every other explainer reel).
 Reference reels for this account: owner will send them. Add what they teach to this file.
 
 ## Concept
