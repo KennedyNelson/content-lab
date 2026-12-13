@@ -1,0 +1,62 @@
+[
+ [
+  "n",
+  "<whisper>काश किसी ने पहले बताया होता...</whisper> [breath] <loud>माहवारी आते ही,</loud> <build-intensity>बार-बार <emphasis>बाथरूम</emphasis> क्यों भागना पड़ता है?!</build-intensity>",
+  "I wish someone had told me... why your period sends you running to the bathroom?!",
+  "hook #2: regretful confession rising to a loud question 4/5; speed 1.03"
+ ],
+ [
+  "n",
+  "[gasp] <loud>अरे! सिर्फ़ तुम नहीं!!</loud> [breath] <whisper>एक अध्ययन में पूछा गया...</whisper> [pause] <loud>दस में से लगभग <emphasis>सात?!</emphasis></loud> <build-intensity>सबका पेट परेशान!</build-intensity>",
+  "Hey, it's not just you! About 7 in 10 had tummy trouble!",
+  "astonished 4/5; speed 1.15"
+ ],
+ [
+  "i",
+  "[gasp] <loud>और इल्ज़ाम किस पर?!</loud> <soft>मुझ पर!</soft> [pause] <whisper>ज़रूर गोलगप्पे खाए होंगे...</whisper> <loud>अरे, मैंने <emphasis>कुछ नहीं</emphasis> किया!</loud>",
+  "And who gets blamed?! ME! \"Must be the golgappas...\" I did NOTHING!",
+  "offended intestine, wounded pride 5/5; speed 1.22"
+ ],
+ [
+  "n",
+  "<loud>पहला खेल!</loud> [pause] <soft>माहवारी से पहले एक रसायन चढ़ता है...</soft> [breath] <build-intensity>और आँतों पर <emphasis>ब्रेक</emphasis></build-intensity> <decrease-intensity>लगा देता है... कब्ज़।</decrease-intensity>",
+  "Part one! Before your period a chemical rises... and puts the BRAKES on your gut. Constipation.",
+  "curious teacher, deadpan end 3/5; speed 1.12"
+ ],
+ [
+  "n",
+  "<whisper>और फिर... अचानक...</whisper> [pause] <loud>धड़ाम! वो नीचे गिरा!</loud> [gasp] <build-intensity>और ब्रेक?</build-intensity> <loud><emphasis>गायब!!</emphasis></loud>",
+  "Then suddenly... THUD, it crashes! And the brakes? GONE!",
+  "panic 5/5; speed 1.25"
+ ],
+ [
+  "u",
+  "[gasp] <loud>हटो, अब मेरी बारी!</loud> <whisper>पुरानी परत बाहर निकालनी है...</whisper> [pause] <soft>तो संदेश भेजो:</soft> <loud><emphasis>सिकुड़ो!!</emphasis> ज़ोर से!</loud>",
+  "Move, my turn! The old lining has to go... send the message: SQUEEZE!",
+  "bossy uterus, drill sergeant 5/5; speed 1.18"
+ ],
+ [
+  "n",
+  "[breath] <soft>पर असली खेल तो ये है...</soft> [pause] <whisper>वैज्ञानिक मानते हैं,</whisper> <soft>कुछ संदेश...</soft> <build-intensity>सीधे <emphasis>पड़ोस</emphasis></build-intensity> <loud>में पहुँच जाते हैं!</loud>",
+  "But here's the twist... scientists think some of these messages reach NEXT DOOR!",
+  "conspiratorial secret into shout 4/5; speed 1.0"
+ ],
+ [
+  "i",
+  "[gasp] <loud>किसने कहा सिकुड़ो?!</loud> [sigh] <decrease-intensity>ठीक है... सिकुड़ रहा हूँ...</decrease-intensity> [pause] <loud>और पानी भी <emphasis>छोड़</emphasis> रहा हूँ!!</loud>",
+  "Who said SQUEEZE?! Fine... squeezing... and letting water in too!!",
+  "startled, resigned, then panic 5/5; speed 1.28"
+ ],
+ [
+  "n",
+  "<loud>पर सुनो!</loud> [breath] <whisper>दर्द बहुत तेज़ हो...</whisper> [pause] <soft>या कुछ अलग सा लगे...</soft> <build-intensity>तो शरमाना मत —</build-intensity> <loud><emphasis>डॉक्टर</emphasis> से मिलो!</loud>",
+  "But listen! Very bad pain, or something feels off? See a doctor!",
+  "warm, serious, caring 3/5; speed 1.08"
+ ],
+ [
+  "n",
+  "<loud>तो गोलगप्पों को माफ़ करो!</loud> [breath] <whisper>ये तो बस एक चिट्ठी थी...</whisper> [pause] <loud><emphasis>गलत पते</emphasis> वाली!!</loud>",
+  "So forgive the golgappas! It was just a letter... to the WRONG ADDRESS!",
+  "tender then grinning reveal 4/5; speed 1.0"
+ ]
+]

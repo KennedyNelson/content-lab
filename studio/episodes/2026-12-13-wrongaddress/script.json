@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-13",
+ "account": "Professor Kaalu",
+ "title": "Wrong address: why periods change bathroom trips",
+ "lane": "everyday mystery (adult-leaning, menstruation, clinical and non-explicit; RAGE BAIT no)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #2 'I wish somebody would have told me this' (regretful confession rising to a loud question)",
+ "hook_candidates": [
+  "#2 काश किसी ने पहले बताया होता... माहवारी आते ही बार-बार बाथरूम क्यों भागना पड़ता है?! (chosen)",
+  "#10 क्या तुमने कभी ध्यान दिया, माहवारी आते ही पेट भी बदल जाता है?",
+  "#9 ये सुनकर तुम्हें गोलगप्पों से माफ़ी माँगनी पड़ेगी",
+  "#4 कड़वा सच: तुम्हारी बच्चेदानी आँतों को भी आदेश देती है",
+  "#7 मुझे अभी समझ आया: संदेश गलत पते पर पहुँचता है"
+ ],
+ "facts": [
+  {"claim": "73% of 156 women had at least one primary GI symptom either before or during periods (survey; 'about 7 in 10')", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3901893/"},
+  {"claim": "Prostaglandins make uterine muscle contract to shed the lining; they can also make bowel muscle contract and increase fluid secretion (diarrhoea)", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3901893/ ; https://www.mcgill.ca/oss/article/did-you-know/why-do-we-poop-more-our-periods ; https://health.clevelandclinic.org/why-do-you-poop-more-on-your-period"},
+  {"claim": "That uterine prostaglandins reach the gut is NOT proven, so script says 'scientists think' and screen says LEADING THEORY", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3901893/"},
+  {"claim": "Progesterone (up after ovulation) slows the gut, so some get constipation before the period; it falls before bleeding starts. Screen says 'can happen, not for everyone'", "source": "https://www.mcgill.ca/oss/article/did-you-know/why-do-we-poop-more-our-periods"},
+  {"claim": "See a doctor for severe symptoms", "source": "https://health.clevelandclinic.org/why-do-you-poop-more-on-your-period"}
+ ],
+ "voices": {"narrator": "Nisha (AIA-5RGU-W796-6JA3)", "gut": "Kunal (AIA-ZM8X-Z736-GDJH)", "uterus": "Ishita (AIA-X8RJ-ARWA-XJF2)"},
+ "gen_speeds_final": {"l1": 1.1, "l2": 1.2, "l3": 1.22, "l4": 1.12, "l5": 1.2, "l6": 1.12, "l7": 1.0, "l8": 1.28, "l9": 1.08, "l10": 1.06},
+ "takes_used": ["l1b", "l2b", "l3a", "l4a", "l5b", "l6b", "l7b", "l8a", "l9b", "l10b"]
+}
