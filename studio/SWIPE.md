@@ -105,3 +105,11 @@ Outlier multiple = plays / account median of latest 12.
 - mujtabakhantv (13,664, median 206,722): 20.2x 4,168,345 16.6 s (DeDBwx9p4ll), live-action skit.
 - Formula taken (not scripts): a tiny social signal between two people goes to the wrong person and the cover-up grows far bigger than the mistake; 15 to 30 s; visual last beat. Web search for December trends gave only year-end meme listicles. Confidence low (48 reels, 4 accounts).
 - Used for the 2026-12-11 Kalu reel "Wave".
+
+## 2026-12-13 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane b spicy)
+Outlier multiple = plays / account median of latest 12.
+- zackvdesi (median 6,209): 570.7x 3,542,995 "Friends in every group 💔" 9.6 s (DgHTypyzkJr); 257x "Lg gayi Gov job" 18 s (De-19iyz2ff); 199x "Chacha" 10 s (Def7_FTzDPJ).
+- kp_animatess (median 131,487): 119x 15,643,759 "Ek baar fail karwa do" 19 s (Df2DATLII6-); 40x "Men will be men" 13 s (DgAXPbDIxu0); 23.5x (DgaBwPFI1yj).
+- kirahy_mation (median 58,396): 87x "Rojgaar" 8.9 s (Dd9EF5rp39t); 82x gf "i love you bolo" 18 s (DePGuynJeaU).
+- Formula taken (not scripts): a friend-betrayal that comes out in front of everyone. Web search for December trends gave only year-end meme lists, not used. Confidence low (36 reels, 3 accounts; captions and counts only, no transcripts).
+- Used for the 2026-12-13 Kalu reel "Band" (built, not posted by the scheduled run).

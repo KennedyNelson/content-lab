@@ -1,0 +1,66 @@
+{
+ "title": "Band",
+ "account": "kaalu.boi",
+ "lane": "b: dark/absurd premise (spicy)",
+ "status": "BUILT, NOT POSTED (run had no push access to content-lab)",
+ "setup_line": "Jab SMARTWATCH family ko raat ka SACH bata de",
+ "hook": "Raat ke DO BAJE workout?! Heart rate... EK SAU SATTAR?!",
+ "punchline": "Bhai, bura mat maan... uski heart rate PEHLI BAAR ek sau sattar pahunchi hai!",
+ "last_beat": "Kalu chases Battery with a chappal; band: OUTDOOR RUN started",
+ "planned_caption": "Watch ne izzat loot li 💀 #kaalujokes #desicomedy #darkhumor #smartwatch #relatable",
+ "lines": [
+  {
+   "speaker": "Papa (Vikram AIA-TER5-B6MH-9EVC)",
+   "caption": "Raat ke DO BAJE workout?! Heart rate... EK SAU SATTAR?!",
+   "direction": "shocked, outraged father reading the family group (5)",
+   "tagged_text": "[gasp] <build-intensity><loud>रात के <emphasis>दो बजे</emphasis> वर्कआउट?!</loud></build-intensity> [pause] <soft>हार्ट रेट...</soft> <loud><emphasis>एक सौ सत्तर?!</emphasis></loud>",
+   "gen_speed": 1.2
+  },
+  {
+   "speaker": "Kalu (Chirag AIA-QZCE-V38V-6N5X)",
+   "caption": "Woh... PUSH-UPS the Papa! Kasam se, sirf KASRAT!!",
+   "direction": "caught, squeaky panic (5), sweating",
+   "tagged_text": "[gasp] <soft>वो...</soft> <loud><emphasis>पुश-अप्स</emphasis> थे पापा!</loud> [breath] <build-intensity><loud>कसम से, सिर्फ़ <emphasis>कसरत!!</emphasis></loud></build-intensity>",
+   "gen_speed": 1.3
+  },
+  {
+   "speaker": "Papa (Vikram AIA-TER5-B6MH-9EVC)",
+   "caption": "Achha...? Ghadi keh rahi hai... sirf DAAHINA haath hila hai.",
+   "direction": "slow, crushing deadpan (3), no mercy",
+   "tagged_text": "[sigh] <soft>अच्छा...?</soft> [pause] <decrease-intensity>घड़ी कह रही है... सिर्फ़ <emphasis>दाहिना</emphasis> हाथ हिला है।</decrease-intensity>",
+   "gen_speed": 0.95
+  },
+  {
+   "speaker": "Battery (Nikhil AIA-QA53-3Z7M-QNPN)",
+   "caption": "OHO!! Achha beta... akele GYM?! Humein bhi bula liya kar!",
+   "direction": "gleeful roast (5), loving every second",
+   "tagged_text": "<loud><emphasis>ओहो!!</emphasis></loud> [breath] <soft>अच्छा बेटा...</soft> [pause] <build-intensity><loud>अकेले <emphasis>जिम?!</emphasis> हमें भी बुला लिया कर!</loud></build-intensity>",
+   "gen_speed": 1.2
+  },
+  {
+   "speaker": "Papa (Vikram AIA-TER5-B6MH-9EVC)",
+   "caption": "Ek aur notification... Priya, do baje, workout... BATTERY ke saath?!",
+   "direction": "reading slowly, then horror (4)",
+   "tagged_text": "<soft>एक और नोटिफ़िकेशन...</soft> [pause] प्रिया, दो बजे, वर्कआउट... [gasp] <loud><emphasis>बैटरी</emphasis> के साथ?!</loud>",
+   "gen_speed": 1.1
+  },
+  {
+   "speaker": "Kalu (Chirag AIA-QZCE-V38V-6N5X)",
+   "caption": "BATTERY?! Tu... meri PRIYA ke saath...",
+   "direction": "heart breaking: one shout then voice dies (5)",
+   "tagged_text": "[gasp] <loud><emphasis>बैटरी?!</emphasis></loud> [breath] <whisper>तू...</whisper> [pause] <soft>मेरी <emphasis>प्रिया</emphasis> के साथ...</soft>",
+   "gen_speed": 1.0
+  },
+  {
+   "speaker": "Battery (Nikhil AIA-QA53-3Z7M-QNPN)",
+   "caption": "Bhai, bura mat maan... uski heart rate PEHLI BAAR ek sau sattar pahunchi hai!",
+   "direction": "fake-gentle, then savage proud shout (5)",
+   "tagged_text": "<soft>भाई, बुरा मत मान...</soft> [gasp] <loud>उसकी हार्ट रेट <emphasis>पहली बार</emphasis> एक सौ सत्तर पहुँची है!</loud>",
+   "gen_speed": 1.1
+  }
+ ],
+ "research": [
+  "zackvdesi DgHTypyzkJr 570.7x",
+  "kp_animatess Df2DATLII6- 119x"
+ ]
+}
