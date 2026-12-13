@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-13", "channel": "FunWithKen YouTube", "type": "Type 1 funny knowledge (myth-bust)", "lane": "B taboo-but-normal (mild periods education, non-sexual)",
+ "title": "Your Period Isn't Syncing With Your Bestie's",
+ "family": "C hand-drawn: styles-pack Chalkboard (not in FunWithKen's last 3: A, H, E)",
+ "hook": {"used": "HOOK-BANK #4 'Here's the hard truth': Here's the hard truth... your period is NOT syncing with your bestie's. It NEVER was!", "tonality": "firm, grounded, soft low start, hard landing on NEVER", "pause_after_s": 0.68,
+  "candidates": [
+   ["Here's the hard truth... your period is NOT syncing with your bestie's. It NEVER was!", 4.7],
+   ["Have you ever noticed your period lines up with your roommate's? It's not your bond.", 4.3],
+   ["You're not gonna like this... 'period sync' was never real.", 4.4],
+   ["Nobody talks about this: period syncing comes from ONE study in 1971.", 4.2],
+   ["Your period and your bestie's are like two car blinkers.", 3.9],
+   ["273 out of 360 best-friend pairs drifted APART.", 4.0],
+   ["You might disagree... but your periods never synced.", 4.3],
+   ["Let me save you some time: periods don't sync. Here's the math.", 4.1]]},
+ "facts_and_sources": [
+  {"claim": "The idea started with one 1971 study of 135 college women living in dorms", "source": "Scientific American, 'Do women who live together menstruate together?' (McClintock 1971, Nature)", "url": "https://www.scientificamerican.com/article/do-women-who-live-together-menstruate-together/"},
+  {"claim": "Re-checking the math removed the effect", "source": "Scientific American: H. Clyde Wilson (1992) re-analysis found inflated start-date differences; correcting errors 'stripped away significance from McClintock's original results'", "url": "https://www.scientificamerican.com/article/do-women-who-live-together-menstruate-together/"},
+  {"claim": "Cycles of different lengths phase in and out of synchrony (blinker analogy)", "source": "Scientific American quoting Jeffrey Schank (UC Davis)", "url": "https://www.scientificamerican.com/article/do-women-who-live-together-menstruate-together/"},
+  {"claim": "28-day cycles: max 14 days apart, average ~7, half the time closer; periods last ~5 days so overlap is expected by chance", "source": "Live Science citing Beverly Strassmann, Human Reproduction 1999", "url": "https://www.livescience.com/58687-menstrual-cycle-sync-myth.html"},
+  {"claim": "Clue app + University of Oxford: 360 pairs, 273 diverged, 79 converged", "source": "Live Science", "url": "https://www.livescience.com/58687-menstrual-cycle-sync-myth.html"},
+  {"claim": "Supporting: 186 Chinese women in dorms followed a year, no synchrony, only chance overlaps", "source": "Yang & Schank, Human Nature 2006 (doi 10.1007/s12110-006-1005-z)", "url": "https://www.doi.org/10.1007/s12110-006-1005-z"}],
+ "notes": "On-screen 'cycle A / cycle B' blinkers and the wheel are illustrations of the chance argument; the dot grid shows 360 pairs with 273 pink pairs separating (positions illustrative)."
+}
