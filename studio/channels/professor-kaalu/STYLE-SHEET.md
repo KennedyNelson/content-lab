@@ -124,3 +124,8 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 - V3 opening [breath] tags can put more than 1 s of noise before the first word; the trimmer keeps it. Check line 1's phrase times and cut it so the hook starts in frame 1 (episodes/2026-12-11-growl/asm.py).
 - A synthesised tummy gurgle (growl() in the same asm.py) is reusable; keep it out of the hook pause.
 - ep-growl.js has reusable stomach() (cap, broom, lip sync), germ(), crumb() and tube() with a travelling squeeze.
+
+## Learned 2026-12-14 (0.1 + 0.2 reel)
+- Very short V3 reaction lines (3 to 5 words) usually fail the emotion gate; give each two clauses (quiet aside, then loud) with 2+ tags.
+- A two-voice English reel fits 30 s with about 75 spoken words: trimmed speech about 35 s, then atempo 1.2 to 1.28.
+- Dark code boards: keep the presenter inside a cream spotlight (spot() in ep-fourth.js). Full-body presenters: feet y about 1895, scale 0.76, captions about y 1190.

@@ -1,0 +1,50 @@
+[
+ [
+  "b",
+  "[breath] <whisper>Here's the hard truth.</whisper> [pause] <build-intensity>Your computer...</build-intensity> <loud><emphasis>CAN'T</emphasis> add point one and point two!!</loud>",
+  "Here's the hard truth. Your computer can't add 0.1 and 0.2!",
+  "hook (bank #4): hushed then shout, 5/5; speed 1.0; take b of 2"
+ ],
+ [
+  "k",
+  "[sigh] <whisper>Oh, please...</whisper> <loud>that's <emphasis>point THREE,</emphasis></loud> <build-intensity>you GENIUS!</build-intensity>",
+  "Oh please, that's 0.3, you genius!",
+  "smug eye-roll 4/5; speed 1.2"
+ ],
+ [
+  "b",
+  "[sigh] <whisper>Oh really? Run it.</whisper> [pause] <soft>Point three...</soft> <build-intensity>then FIFTEEN zeros?!...</build-intensity> [gasp] <loud>and then a <emphasis>FOUR!!</emphasis></loud>",
+  "Oh really? Run it. 0.3, then fifteen zeros, and then a four!",
+  "quiet challenge building to a shock 2->5; speed 1.1"
+ ],
+ [
+  "k",
+  "[breath] <soft>A... a four?!</soft> [gasp] <loud>Who INVITED that <emphasis>FOUR?!</emphasis></loud>",
+  "A four?! Who invited that four?!",
+  "stunned then outraged 5/5; speed 1.18"
+ ],
+ [
+  "b",
+  "<loud>See,</loud> computers build with <emphasis>halves,</emphasis> quarters, <build-intensity>eighths, and so on...</build-intensity> [pause] <whisper>and one tenth?</whisper> <loud>NEVER <emphasis>fits!!</emphasis></loud>",
+  "Computers build with halves, quarters, eighths... one tenth never fits!",
+  "excited explainer, whisper then shout 4/5; speed 1.18"
+ ],
+ [
+  "b",
+  "[sigh] <soft>So it gets rounded... a hair too big.</soft> [pause] <build-intensity>Add two of those...</build-intensity> <loud><emphasis>hello, FOUR!</emphasis></loud>",
+  "So it gets rounded, a hair too big. Add two of those... hello, four!",
+  "confiding then delighted 2->5; speed 1.12"
+ ],
+ [
+  "k",
+  "[breath] <whisper>Oh no...</whisper> [pause] <soft>my money?!</soft> <loud>Is THAT <emphasis>wrong</emphasis> too?!</loud>",
+  "Oh no... my money?! Is that wrong too?!",
+  "dread rising to panic 4/5; speed 1.05"
+ ],
+ [
+  "b",
+  "[breath] <soft>Good apps?</soft> <build-intensity>They count money in...</build-intensity> <loud><emphasis>WHOLE numbers!</emphasis></loud> <whisper>No fours.</whisper>",
+  "Good apps? They count money in whole numbers. No fours.",
+  "calm reassurance to triumphant, deadpan end 4/5; speed 1.08"
+ ]
+]

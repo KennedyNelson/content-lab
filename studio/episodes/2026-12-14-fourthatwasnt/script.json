@@ -1,0 +1,35 @@
+{
+ "title": "Who invited the four?",
+ "date": "2026-12-14",
+ "account": "Professor Kaalu",
+ "lane": "coding / interview-style computer fact",
+ "language": "English",
+ "rage_bait": false,
+ "hook": {
+  "used": "HOOK-BANK #4 Here's the hard truth",
+  "tonality": "hushed start, then loud on CAN'T",
+  "candidates": [
+   "Here's the hard truth: your computer can't add 0.1 and 0.2 (used)",
+   "Nobody talks about this: your computer gets 0.1 + 0.2 wrong",
+   "Have you ever noticed 0.1 + 0.2 is not 0.3?",
+   "You're not gonna like this: your calculator code is lying",
+   "Let me save you some time: never compare decimals with =="
+  ]
+ },
+ "facts": [
+  "In standard binary floating point (IEEE 754 double), 0.1 + 0.2 prints 0.30000000000000004 (15 zeros then 4); reproduced in Python 3 and Node on 2026-12-14.",
+  "1/10 repeats forever in base 2 (0.000110011001100...), so it is rounded.",
+  "Stored 0.1 = 0.1000000000000000055511151231257827..., stored 0.2 = 0.2000000000000000111022302462515654... (both slightly above; computed with Python Decimal).",
+  "Keeping money in whole smallest units (integers) avoids this. The wallet on screen is a labelled made-up bad app; the paise coins are an illustration."
+ ],
+ "sources": [
+  "Own run: python3 Decimal/Fraction and node, 2026-12-14",
+  "https://docs.python.org/3/tutorial/floatingpoint.html (listed by web search; page fetch was not permitted in the unattended run, so it was not re-read)",
+  "https://blog.acthompson.net/2021/11/money-is-hard-in-programming.html (listed by web search; not opened)"
+ ],
+ "captions_note": "English, box-free, 1-2 amber key words",
+ "voices": {
+  "k": "Rudra platform:5322",
+  "b": "Veer platform:5333"
+ }
+}
