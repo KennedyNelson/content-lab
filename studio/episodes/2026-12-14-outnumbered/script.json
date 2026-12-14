@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-14",
+ "channel": "FunWithKen YouTube",
+ "type": "Type 3 mild dark comedy with real facts (+ warm payoff)",
+ "lane": "A wow fact (awe, mild dark)",
+ "title": "For Every Person Alive, About 14 Are Dead",
+ "family": "D toy & retro: styles-pack TOY BRICK look in 2D canvas (not in FunWithKen's last 3: C, A, H); own blocky toy figures, not the stickman engine or looks.js",
+ "hook": {
+  "used": "HOOK-BANK #9 'You're not gonna like this': You're not gonna like this... for every person alive right now... about FOURTEEN are already dead.",
+  "tonality": "serious soft low start, slow, loud punch on FOURTEEN, sinking drop on dead",
+  "pause_after_s": 0.62,
+  "candidates": [
+   [
+    "You're not gonna like this... for every person alive right now, about 14 are already dead.",
+    4.6
+   ],
+   [
+    "Nobody talks about this: 117 billion people have lived. You're in the 7% still here.",
+    4.4
+   ],
+   [
+    "Have you ever noticed... the dead outnumber us 14 to 1?",
+    4.2
+   ],
+   [
+    "Here's the hard truth: for most of history, life expectancy was about 10 years.",
+    4.0
+   ],
+   [
+    "I just realized something... the living are a tiny minority.",
+    3.9
+   ],
+   [
+    "What nobody tells you: you're outnumbered 14 to 1.",
+    4.3
+   ],
+   [
+    "117 billion people have been born... and only 8 billion still answer texts.",
+    4.4
+   ],
+   [
+    "You might disagree... but being alive is the rarest club on Earth.",
+    4.0
+   ]
+  ]
+ },
+ "facts_and_sources": [
+  {
+   "claim": "About 117 billion people have ever been born (2022 estimate), modern humans from ~190,000 BCE",
+   "source": "PRB, Kaneda & Haub, 'How Many People Have Ever Lived on Earth?' (Nov 2022)",
+   "url": "https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/"
+  },
+  {
+   "claim": "Those alive in 2022 are nearly 7% (6.8%) of everyone ever born; 2022 population ~7.96 billion",
+   "source": "PRB (same article, Table 2)",
+   "url": "https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/"
+  },
+  {
+   "claim": "Life expectancy at birth probably averaged only about 10 years for most of human history",
+   "source": "PRB (same article)",
+   "url": "https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/"
+  },
+  {
+   "claim": "Same estimate restated, 2026",
+   "source": "IFLScience, May 2026",
+   "url": "https://www.iflscience.com/how-many-people-have-lived-and-died-on-earth-so-far-probably-far-more-than-you-think-83463"
+  }
+ ],
+ "derived": "~14 dead per living person = (117 - 8) / 8 = 13.6, shown as '~14'. 'Almost 200,000 years' = 190,000 BCE to today. The 10x10 stud grid, brick tower, and stud field are illustrations, not to scale.",
+ "music_suggestions": [
+  "soft whimsical music box",
+  "quiet playful pizzicato",
+  "none"
+ ]
+}
