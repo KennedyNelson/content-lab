@@ -105,3 +105,11 @@ Outlier multiple = plays / account median of latest 12.
 - mujtabakhantv (13,664, median 206,722): 20.2x 4,168,345 16.6 s (DeDBwx9p4ll), live-action skit.
 - Formula taken (not scripts): a tiny social signal between two people goes to the wrong person and the cover-up grows far bigger than the mistake; 15 to 30 s; visual last beat. Web search for December trends gave only year-end meme listicles. Confidence low (48 reels, 4 accounts).
 - Used for the 2026-12-11 Kalu reel "Wave".
+
+## 2026-12-14 browserless quick pass (Composio scrapecreators; 3 FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane d)
+Outlier multiple = plays / account median of latest 12.
+- haskit.insta (15,644 followers, median 7,374): 229x 1,689,621 "Madical store" 13 s (Dgzs3A0TiIs); 21x 154,882 "Wrong number" 14.4 s (DgSJrxdznln); 5.2x "21 saal ki tapasya" 19.7 s (Df1D0Q9tmmd).
+- tillugentlemen (19,009, median 300,087): 15.6x 4,681,096 24.8 s (DgPUyRdppnK); 6.3x 1,897,209 12.6 s (DgMC_rfOe0m); 3.7x 1,105,424 12 s "Sudama" tag-a-friend (Dgkdlnyt8bG).
+- zackvdesi (2,159, median 6,252): 572x 3,574,093 "Friends in every group" 9.6 s (DgHTypyzkJr); 256x 1,598,299 18 s (De-19iyz2ff); 197x 1,232,797 10 s (Def7_FTzDPJ).
+- Formula taken (not scripts): a friend brags about something that looks like a win, one cold turn shows who is really on the other end. Web search for December trends gave only year-in-review pages. Confidence low (36 reels, 3 accounts).
+- Used for the 2026-12-14 Kalu reel "Ek rupaya".

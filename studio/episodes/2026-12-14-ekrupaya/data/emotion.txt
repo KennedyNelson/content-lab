@@ -1,0 +1,10 @@
+clip         sec  pitchSD  pitchRange  loudRange  onsets/s  verdict
+l1.mp3         6.5    4.2st     12.3st     35.1dB     3.2   ok
+l2.mp3         5.1    8.0st     20.9st     36.0dB     2.6   ok
+l3.mp3         8.0    5.8st     16.7st     36.2dB     2.5   ok
+l4.mp3         5.7    4.1st     13.9st     40.1dB     2.6   ok
+l5.mp3         6.3    5.9st     17.8st     32.9dB     1.6   ok
+l6.mp3         5.9    9.9st     26.2st     32.6dB     2.4   ok
+l7.mp3         8.7    9.3st     27.0st     34.6dB     2.3   ok
+l8.mp3         4.5    5.0st     17.2st     36.1dB     2.0   ok
+variety: mean-pitch spread 13.4 st (want >=2), mean-loudness spread 4.5 dB (want >=4)
