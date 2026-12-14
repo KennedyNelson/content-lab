@@ -495,3 +495,14 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - length 29.6 s, -16.3 LUFS, no freeze over 0.5 s
 - research: SWIPE.md 2026-12-14 (haskit.insta 229x, zackvdesi 572x, tillugentlemen 15.6x); low confidence
 - QA fixes: flat takes rejected (l2a, l3a, l4b, l5a, l5c, l8b); phone floating below the hand; block tiles over Kalu's head; confetti over the amount; notes over the husband's face; Battery half cut off in three shots
+
+## 2026-12-14 | Instagram (account: Professor Kaalu, professor.kaalu, ID 28743020845381144) | Topic type: CODING / computer fact (floating point; not everyday mystery, RAGE BAIT no) | "Who invited the four?"
+- link: https://www.instagram.com/reel/Dg7qP-UBk7N/ (media id 18099533987267317), posted 2026-12-14 19:54 IST via Composio (account instagram_geira-imam, ig_user_id 28743020845381144), returned username professor.kaalu (same ID and alias), share_to_feed true, caption "Who invited the four?" + #coding #programming #computerscience #maths #didyouknow (plain #)
+- file 2026-12-14-who-invited-the-four.mp4 (repo root); source studio/episodes/2026-12-14-fourthatwasnt (asm.py, render.sh, lines.json with tagged text and direction, script.json with facts, sources, hook candidates; takes/ local only), studio/src/stickman-gary/ep-fourth.js
+- idea: 0.1 + 0.2 prints 0.30000000000000004 because computers build numbers from halves, quarters, eighths; 0.1 and 0.2 are stored a hair too big; good money apps count whole numbers. Payoff: "No fours."
+- language: English voice, English captions. Hook: HOOK-BANK #4 "Here's the hard truth" (hushed then loud), 0.67 s silence after (-40 dB).
+- style/look: rigged engine + explainer kit (cream/dark code boards, banner, 2 stamps UNINVITED! / NO FOURS!); personified digit 4; NEW world: hostel room at 2 AM with a bug poster. Looks: Kalu part-mustard-flannel [21], Battery spiky-indigo-sweatshirt [19].
+- voices: AI Awaaz V3 Expressive (list_models v1/v2/v3), Battery = Veer (5333), Kalu = Rudra (5322). Gen speeds l1-l8: 1.0, 1.2, 1.1, 1.18, 1.18, 1.12, 1.05, 1.08; asm atempo 1.22, 1.22, 1.27, 1.22, 1.28, 1.28, 1.18, 1.2.
+- emotion_check (final raw takes, pitch SD st / loudness range dB): l1 10.1/34.0, l2 5.2/36.4, l3 5.9/37.0, l4 10.4/36.8, l5 6.3/31.5, l6 5.1/29.6, l7 5.3/35.4, l8 5.3/34.9; none FLAT; mean-pitch spread 13.1 st, loudness spread 6.7 dB. voice_lint clean. STT (whisper base.en) on the mix: no unintended repeats.
+- length 29.7 s, -16.5 LUFS, no baked music, light synthesised whoosh/click/thud/plink/ding. 81,983 AI Awaaz characters left.
+- sources: reproduced in Python 3 and Node on 2026-12-14 (Decimal values of 0.1 and 0.2); https://docs.python.org/3/tutorial/floatingpoint.html and https://blog.acthompson.net/2021/11/money-is-hard-in-programming.html found by web search but NOT opened (page fetch permission went unanswered in the unattended run).
