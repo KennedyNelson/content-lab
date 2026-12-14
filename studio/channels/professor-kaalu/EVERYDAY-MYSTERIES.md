@@ -1,4 +1,5 @@
 # EVERYDAY MYSTERIES: topic and script template (owner 2026-12-05, from REFERENCES-2.md)
+> IDEA BANK: channels/professor-kaalu/IDEA-BANK.md holds owner-given and seed everyday-mystery questions; pick from it periodically (about every other everyday-mystery reel) and keep adding new ones in the same spirit.
 The owner loves reels that are informative AND funny about things people never think about but that exist in their lives every day. This is now a core topic lane for Professor Kaalu (and usable by FunWithKen knowledge Shorts): use it for at least 1 reel in 2, rotating with space, what-if, history, coding and rage-bait lanes.
 
 ## Topic rules
