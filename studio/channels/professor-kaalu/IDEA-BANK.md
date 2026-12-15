@@ -18,3 +18,4 @@ Owner brief: keep sending/using ideas like these PERIODICALLY so the channel sta
 - Why do you wake up just before the alarm?
 ## Used
 (none yet; add "date - title - link" here after posting)
+- 2026-12-15 - Why you can't tickle yourself (agent idea, not from the list) - https://www.instagram.com/reel/Dg-OlIHhzjq/
