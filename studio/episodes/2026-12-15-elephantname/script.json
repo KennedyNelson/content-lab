@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-15",
+ "channel": "FunWithKen YouTube",
+ "type": "Type 4 emotional (real science)",
+ "lane": "A wow fact, emotional",
+ "title": "Elephants Call Each Other by Name",
+ "family": "F comic & illustration, painterly storybook look in 2D canvas (not in FunWithKen's last 3: D, C, A); own elephant rig, no stickman engine, no looks.js",
+ "hook": {
+  "used": "HOOK-BANK #1 'Nobody talks about this': Nobody talks about this. But elephants? They call each other... by NAME!",
+  "tonality": "hushed secret, questioning lift, loud wonder on NAME",
+  "candidates": [
+   [
+    "Nobody talks about this. But elephants? They call each other... by NAME!",
+    4.7
+   ],
+   [
+    "Right now, an elephant is being called by a name we can't hear.",
+    4.5
+   ],
+   [
+    "Have you ever noticed... elephants don't answer to just anyone?",
+    3.9
+   ],
+   [
+    "Elephants have names. And humans didn't give them.",
+    4.6
+   ],
+   [
+    "I just realized something... animals might have names for each other.",
+    4.0
+   ],
+   [
+    "An elephant heard her name from a speaker... and went looking.",
+    4.4
+   ],
+   [
+    "You might disagree... but we're not the only ones with names.",
+    4.1
+   ],
+   [
+    "Let me save you some time: yes, elephants have names.",
+    3.6
+   ]
+  ]
+ },
+ "facts_and_sources": [
+  {
+   "claim": "469 rumbles, 101 callers, 117 receivers; wild African elephants, Kenya",
+   "source": "Scientific American; NPR; National Geographic; Colorado State Univ.",
+   "url": "https://www.scientificamerican.com/article/elephants-call-their-relatives-by-name-across-the-savanna/"
+  },
+  {
+   "claim": "Model matched the call to the right elephant 27.5% of the time, much better than the control with random data",
+   "source": "NPR, 7 Jun 2024",
+   "url": "https://www.npr.org/2024/06/07/nx-s1-4994426/wild-elephants-individual-names"
+  },
+  {
+   "claim": "Rumbles reach down to about 5 Hz; humans hear to about 20 Hz; which part of the call is the name is unknown",
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/elephants-call-their-relatives-by-name-across-the-savanna/"
+  },
+  {
+   "claim": "Elephants do not seem to imitate the receiver (dolphins do copy signature whistles)",
+   "source": "Colorado State University, 10 Jun 2024",
+   "url": "https://warnercnr.source.colostate.edu/elephants-have-names-like-people"
+  },
+  {
+   "claim": "Donatella, a matriarch: to a call addressed to her she called eight times, approached the speaker and searched behind it; to a call meant for another elephant she barely reacted",
+   "source": "National Geographic, 2024",
+   "url": "https://www.nationalgeographic.com/premium/article/african-elephants-names-communication"
+  },
+  {
+   "claim": "Playbacks to 17 elephants: faster approach, faster and more replies to calls meant for them",
+   "source": "NPR / Scientific American",
+   "url": "https://www.npr.org/2024/06/07/nx-s1-4994426/wild-elephants-individual-names"
+  }
+ ],
+ "honesty_notes": "Researchers say 'name-like calls'; the script says 'seem to', 'we don't know' (which part is the name) and 'not always right'. Donatella's spoken line is imagined. Squiggles, colours and the calf/mother scenes are illustrations.",
+ "rejected_claim": "A dead elephant's recorded voice played to her family (3 and 23 months later): only found second-hand (blogs), primary paper not readable, so NOT used.",
+ "music_suggestions": [
+  "soft warm kalimba or marimba",
+  "quiet ambient strings",
+  "none"
+ ]
+}
