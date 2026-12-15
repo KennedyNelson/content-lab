@@ -1,0 +1,27 @@
+{
+ "topic": "Why you cannot tickle yourself (cerebellum prediction cancels self-generated touch)",
+ "lane": "EVERYDAY MYSTERY, clean family, body quirk",
+ "language": "Hindi voice, English captions",
+ "hook_bank": "#10 Have you ever noticed that... (curious, rising pitch on the question; frame 1 text CAN'T TICKLE YOURSELF?)",
+ "hook_candidates": [
+  "क्या तुमने कभी ध्यान दिया... कोई और गुदगुदाए तो हँसी, खुद करो तो कुछ नहीं?!",
+  "Nobody talks about this: your hand is innocent",
+  "You're not gonna like this: you can never tickle yourself",
+  "I just realized something: a tickle needs a surprise",
+  "Here's the hard truth: your brain is a spoiler"
+ ],
+ "facts": [
+  "Sarah-Jayne Blakemore (UCL): the cerebellum predicts the sensation when your OWN movement causes it, not when someone else does; the prediction cancels the response of other brain areas to the touch (Scientific American Q&A, posted 2003).",
+  "Somatosensory cortex (processes touch) and anterior cingulate cortex (pleasant information) are less active during self-tickling than when someone else tickles (same source).",
+  "Robot studies: a small delay between your movement and the resulting touch can make it feel tickly; the longer the delay, the more tickly (same source). NO millisecond value is claimed in the reel.",
+  "UCL news item: the cerebellum 'tamps down the brain's response ahead of time'."
+ ],
+ "sources": [
+  "https://www.scientificamerican.com/article/why-cant-a-person-tickle/ (opened)",
+  "https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself (opened, short)",
+  "https://www.sciencealert.com/THE-SCIENTIFIC-REASON-YOU-CAN-T-TICKLE-YOURSELF (opened)",
+  "https://pubmed.ncbi.nlm.nih.gov/10943682/ (opened, page empty; not used)"
+ ],
+ "notes": "Gauge fills and signal bars are illustrations, no numbers claimed. The cerebellum character and the robot are cartoons. 'Brain thinks it is someone else' is the standard explanation as described in the sources.",
+ "trend_research": "WebSearch for trending science reels returned only generic pages (virlo, fluxnote); low confidence. Lane rotation used instead: yesterday coding, last everyday mystery 12-13."
+}
