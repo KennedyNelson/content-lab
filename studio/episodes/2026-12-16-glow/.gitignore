@@ -1,0 +1,4 @@
+data/*.wav
+data/render.mp4
+data/vo.words.json
+takes/
