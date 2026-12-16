@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-16",
+ "channel": "FunWithKen YouTube",
+ "type": "Type 1 funny knowledge",
+ "lane": "A wow fact",
+ "title": "You're Glowing Right Now. Literally.",
+ "family": "A flat cinematic 2D (not in FunWithKen's last 3: F, D, C); own girl rig + talking mirror, no stickman engine, no looks.js",
+ "hook": {
+  "used": "HOOK-BANK #6 'You might disagree': You might disagree... but you are GLOWING right now! No, no... I mean... LITERALLY!",
+  "tonality": "whispered confidence, shout on GLOWING, slow build to LITERALLY",
+  "candidates": [
+   [
+    "You might disagree... but you are GLOWING right now! I mean... LITERALLY!",
+    4.7
+   ],
+   [
+    "Your face is leaking light right now.",
+    4.5
+   ],
+   [
+    "Nobody talks about this... but humans glow in the dark.",
+    4.4
+   ],
+   [
+    "You're not gonna like this: you peak at 4 PM.",
+    4.1
+   ],
+   [
+    "Have you ever noticed you glow brighter in the afternoon?",
+    3.9
+   ],
+   [
+    "Scientists photographed a human shining in total darkness.",
+    4.3
+   ],
+   [
+    "When you die, a light really does go out.",
+    4.4
+   ],
+   [
+    "I just realized something... I'm a lamp.",
+    3.8
+   ]
+  ]
+ },
+ "facts_and_sources": [
+  {
+   "claim": "Body light is ~1000x lower than the sensitivity of the naked eye",
+   "source": "Kobayashi, Kikuchi & Okamura 2009, PLoS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/"
+  },
+  {
+   "claim": "Five healthy men in their 20s, light-tight dark room, 20-minute exposures, CCD camera at -120 C",
+   "source": "same",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/"
+  },
+  {
+   "claim": "Face brighter than body; cheeks highest",
+   "source": "same; National Geographic",
+   "url": "https://www.nationalgeographic.com/science/article/photographing-the-glow-of-the-human-body"
+  },
+  {
+   "claim": "Peak ~16:00; cheeks at 16:00 about double the 10:00 value",
+   "source": "same",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/"
+  },
+  {
+   "claim": "No significant correlation with skin temperature; thought to come from free-radical reactions in energy metabolism",
+   "source": "same",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/"
+  },
+  {
+   "claim": "Mice imaged alive and after death: the glow dropped significantly (kept at body temperature)",
+   "source": "University of Calgary 2025; ScienceAlert",
+   "url": "https://www.ucalgary.ca/news/ucalgary-scientists-go-viral-study-shows-all-living-things-emit-eerie-glow | https://www.sciencealert.com/we-emit-a-visible-light-that-vanishes-when-we-die-says-surprising-new-study"
+  }
+ ],
+ "honesty_note": "Small study (5 young men). Body picture, dot field, curve shape between 10 AM and 4 PM, glowing people and mouse are illustrations (the glow is hugely exaggerated so it can be seen). 'A tiny speck of light slips out' simplifies excited molecules emitting photons."
+}
