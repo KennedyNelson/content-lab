@@ -1,0 +1,14 @@
+{
+ "title": "Winter: we are closer to the Sun",
+ "lane": "space / astronomy, rage-bait banter", "language": "English",
+ "hook": "HOOK-BANK #9 You're not gonna like this",
+ "hook_candidates": ["You're not gonna like this: it's winter and we're flying TOWARDS the Sun (chosen)", "You might disagree: winter has nothing to do with distance", "Here's the hard truth: your school diagram lied", "It's December and we're almost closest to the Sun!", "Have you ever noticed we freeze when the Sun is nearest?"],
+ "facts": [
+  "Perihelion 3 January 2027 about 02:33 UTC at 147,104,598 km (EarthSky)",
+  "Aphelion early July about 152.1 million km (timeanddate distance in miles, converted); difference about 5.0 million km (our subtraction)",
+  "Seasons are caused by the axial tilt of about 23.5 degrees, not distance (EarthSky, Scientific American)",
+  "December solstice 2026: 21 December 20:50 UTC (EarthSky)",
+  "Northern winter falls near perihelion while the southern hemisphere has summer"
+ ],
+ "sources": ["https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/", "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html", "https://www.scientificamerican.com/article/earths-aphelion-isnt-the-reason-for-the-seasons/", "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/"]
+}
