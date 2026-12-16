@@ -113,3 +113,12 @@ Outlier multiple = plays / account median of latest 12.
 - zackvdesi (2,159, median 6,252): 572x 3,574,093 "Friends in every group" 9.6 s (DgHTypyzkJr); 256x 1,598,299 18 s (De-19iyz2ff); 197x 1,232,797 10 s (Def7_FTzDPJ).
 - Formula taken (not scripts): a friend brags about something that looks like a win, one cold turn shows who is really on the other end. Web search for December trends gave only year-in-review pages. Confidence low (36 reels, 3 accounts).
 - Used for the 2026-12-14 Kalu reel "Ek rupaya".
+
+## 2026-12-16 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane a)
+Outlier multiple = plays / account median of latest 12.
+- kp_animatess (49,459 followers, median 210,662): 75.2x 15,846,339 19.1 s (Df2DATLII6-); 25.4x 5,340,599 "Men will be men" 13.2 s (DgAXPbDIxu0); 15.1x 3,172,373 16.1 s (DgaBwPFI1yj).
+- _tushtoonz (7,881, median 154,654): 31.6x 4,889,276 8.8 s (Detzre0BZVa); 20.5x 3,166,489 13 s (Dd6BmWIB7Iz); 12.9x 1,990,238 16.5 s (Dgg-FRHhJ8g).
+- nikhiltoonz (3,823, median 26,802): 190x 5,093,003 13.7 s (Dew2q8IBF1C); 52.1x 1,395,132 11 s (DfhoMnMhM6D).
+- haskit.insta (15,937, median 7,926): 261.5x 2,072,238 "Madical store" 13 s (Dgzs3A0TiIs); 19.6x "Wrong number" 14.4 s (DgSJrxdznln).
+- Formula taken (not scripts): an everyday family moment where a secret slips out to exactly the wrong person, then one cheeky last line. Web search for December trends gave only year-in-review meme lists. Confidence low (48 reels, 4 accounts).
+- Used for the 2026-12-16 Kalu reel "Blood group".

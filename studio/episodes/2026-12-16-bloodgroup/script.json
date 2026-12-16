@@ -1,0 +1,24 @@
+{
+ "title": "Blood group",
+ "lane": "a (embarrassing family secret, spicy taboo)",
+ "setup_line": "Jab BLOOD REPORT / Papa ke saamne padh lo",
+ "hook": "Papa!! Aap dono O positive ho... toh main AB negative kaise?!",
+ "hook_candidates": [
+  "Papa!! Aap dono O positive ho... toh main AB negative kaise?!",
+  "Mummy, meri blood report mein kuch gadbad hai...",
+  "Papa, ek DNA wala sawaal hai.",
+  "Lab wale bol rahe hain main aapka ho hi nahi sakta!",
+  "Papa, aap baith jaiye... report aa gayi hai."
+ ],
+ "punchline_candidates": [
+  "Papaaa!! Badhai ho... Sharma ji ka beta... main hi hoon!!",
+  "Mummy: Beta, blood group se zyada Sharma ji se match mat karna.",
+  "Sharma ji: Sunday ko khana main khilaunga, beta."
+ ],
+ "voices": {"k (Kalu)": "Aarav AIA-VFDS-54YX-9EY2", "p (Papa)": "Om AIA-Y9GP-4E6T-U6QZ", "m (Mummy)": "Nisha AIA-5RGU-W796-6JA3", "s (Sharma ji)": "Ishaan AIA-8CPQ-8QER-6YT4"},
+ "gen_speed": [1.2, 1.05, 1.22, 1.08, 1.18, 1.12],
+ "atempo": [1.24, 1.26, 1.18, 1.26, 1.3, 1.2],
+ "note": "raw/l4.mp3 is take l4c with the leading sigh and one extra 'haan' cut out",
+ "fact": "Two blood-group O parents cannot have an AB child (rare genetic exceptions exist)",
+ "research": "SWIPE.md 2026-12-16"
+}
