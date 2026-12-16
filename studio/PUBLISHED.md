@@ -549,3 +549,17 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - research: scrapecreators YouTube Shorts search returned empty lists for both queries, so pacing follows our earlier Shorts
 - QA fixes: gold mirror frame cut across the hook (path bug); glowing cheeks had hard edges; shirt text clashed with captions; hair corners looked like cat ears on the body photo; CHEEKS label had a box; 0.6 s freezes in the lab and schedule shots; silence after the hook was only 0.37 s (chime tail); graph note overlapped the hair
 - push note: pushed via the funwithken-videos rename route (TOOLS.md)
+
+## 2026-12-16 | Instagram (account: Kalu jokes, kaalu.boi, ID 28634952752843590) | Lane (a) embarrassing family secret, spicy | "Blood group"
+- link: https://www.instagram.com/reel/DhAzhWvSnYX/ (media id 18104773553203223), posted 2026-12-16 19:51 IST via Composio (account instagram_rugate-iceman), returned username kaalu.boi, share_to_feed true, caption "Report mat padhna 💀" + #kaalujokes #desicomedy #darkhumor #bloodgroup #relatable
+- file 2026-12-16-blood-group-reel.mp4 (repo root); source studio/episodes/2026-12-16-bloodgroup (asm.py, lines.json with direction, script.json, raw/; takes local only), studio/src/stickman-gary/ep-bloodgroup.js; kp.js gained hair 'swirl' with o.streak
+- idea: Kalu's report says AB negative though both parents are O. Papa roars, Mummy blames the lab, Papa is relieved, then Sharma ji drops by for sugar: "AB negative? mera bhi yahi hai!" Kalu: "Badhai ho... Sharma ji ka beta main hi hoon!!" The matching white hair streak is circled; Papa turns grey on the sofa. Setup line "Jab BLOOD REPORT / Papa ke saamne padh lo".
+- hook: "Papa!! Aap dono O positive ho... toh main AB negative kaise?!" (5 candidates in script.json)
+- style: flat 2D bright cartoon (toon + kp), living room, push-ins / whip blur / shakes / flashes; explainer-board insert (O + O = AB ?! NAHI HOTA); flying chai cup; box-free captions. Kalu: new 'swirl' hair with white streak, coral tee.
+- voices: AI Awaaz v3 Expressive (list_models v1/v2/v3). Kalu = Aarav (AIA-VFDS-54YX-9EY2), Papa = Om (AIA-Y9GP-4E6T-U6QZ), Mummy = Nisha (AIA-5RGU-W796-6JA3), Sharma ji = Ishaan (AIA-8CPQ-8QER-6YT4). Gen speeds l1-l6: 1.2, 1.05, 1.22, 1.08, 1.18, 1.12 (asm.py atempo 1.24, 1.26, 1.18, 1.26, 1.3, 1.2). 688 characters incl. takes (76,190 left).
+- emotion_check (pitch SD st / loudness range dB): l1 9.1/33.8, l2 5.2/38.8, l3 5.8/37.9, l4 4.6/30.7, l5 5.4/34.3, l6 5.4/35.6; none FLAT; mean-pitch spread 9.9 st, mean-loudness spread 7.9 dB. l4 took 4 takes (a, b, d FLAT; c used with a stray extra "haan" cut out). STT: no doubled words.
+- SFX (sfx_library): anime-ahh, windows-xp-critical-error, punch-gaming (x2), huh, B04 aayein, cid, undertakers-bell, meme-de-creditos-finales
+- length 26.9 s, -16.0 LUFS, no freeze over 0.5 s
+- research: SWIPE.md 2026-12-16; low confidence
+- QA fixes: hands over faces, report covering Papa / cut at frame edges, half-cut faces in close shots, hair streak hidden behind the setup box
+- push note: pushed via the funwithken-videos rename route (TOOLS.md)
