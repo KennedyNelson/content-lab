@@ -129,3 +129,7 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 - Very short V3 reaction lines (3 to 5 words) usually fail the emotion gate; give each two clauses (quiet aside, then loud) with 2+ tags.
 - A two-voice English reel fits 30 s with about 75 spoken words: trimmed speech about 35 s, then atempo 1.2 to 1.28.
 - Dark code boards: keep the presenter inside a cream spotlight (spot() in ep-fourth.js). Full-body presenters: feet y about 1895, scale 0.76, captions about y 1190.
+
+## Learned 2026-12-16 (winter reel)
+- asm.py trimmer can clip the end of a whispered word ("genius" heard as "jeans"): give that line a lower threshold (REL in episodes/2026-12-16-winter/asm.py) and re-run stt.py.
+- Late timing changes: keep scenes and captions on the first assembly and map audio time onto it with matched word anchors (warp() in ep-winter.js).
