@@ -602,3 +602,17 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - length 52.2 s, -16.5 LUFS, no freeze over 0.8 s, no baked music, light synthesised whoosh/plink/thud/ding
 - sources: https://engadget.com/2307731/why-ev-fast-charging-slows-after-80-percent ; https://www.slashgear.com/2125532/why-battery-charge-slower-last-20-percent ; https://www.androidauthority.com/how-long-phone-charge-3064602/ (the 36 min test, 2022, labelled on screen) ; https://nrel.gov/docs/fy20osti/77463.pdf . "80%" is approximate; seats and meters are illustrations.
 - QA fixes: a "not equal" sign rendered as "=" in Anton (headline reworded), faces invisible on the dark phone screen, plating lumps looked like stars, a render crash at one scene transition
+
+## 2026-12-17 | Instagram (account: Kalu jokes, kaalu.boi, ID 28634952752843590) | Lane (c) invented-world story, ironic ending, spicy | "One star"
+- link: https://www.instagram.com/reel/DhDYhp4Bn43/ (media id 18112324367566157), posted 2026-12-17 19:53 IST via Composio (account instagram_rugate-iceman), returned username kaalu.boi, share_to_feed true, caption "Mummy ka honest review 💀" + #kaalujokes #desicomedy #darkhumor #rishta #relatable
+- file 2026-12-17-one-star-reel.mp4 (repo root); source studio/episodes/2026-12-17-onestar (asm.py, lines.json with direction, script.json, raw/; takes local only), studio/src/stickman-gary/ep-onestar.js
+- idea: before a rishta the groom's reviews are read; Kalu has ONE star; the reviewer is his own Mummy ("nine months in the stomach, no return policy"), with a sleeping photo; the girl says her account is BANNED, after husband number three; Mummy: "RISHTA PAKKA, take him today". Last visual: Kalu with a SOLD / NO RETURNS tag
+- hook: "EK STAR?! Is ladke ko... kis paagal ne diya?!" plus a 1.0 rating card on frame 1. Setup box: "Jis duniya mein RISHTE se pehle / ladke ke REVIEWS padhe jaate hain"
+- style: flat 2D bright cartoon (toon + kp), drawing room with marigold toran; push-ins, whip blur, shakes; review card, uploaded-photo card, ACCOUNT BANNED and RISHTA PAKKA stamps, parcel tag; box-free roman Hinglish captions. Kalu: top bun with green band, mustard shirt
+- voices: AI Awaaz v3 Expressive (list_models v1/v2/v3). Papaji = Pranav (AIA-YSXC-8SQP-JYY6), Kalu = Naksh (AIA-AH7P-N4TX-FMD2), Mummy = Aditi (AIA-NBZ8-KPBN-EDQ8), Girl = Simran (AIA-C29J-9VME-7MS7). Gen speeds l1-l7: 1.22, 1.26, 0.98, 1.15, 1.18, 1.02, 1.28 (asm.py atempo 1.18, 1.18, 1.3, 1.14, 1.2, 1.2, 1.14). 919 characters incl. takes (71,957 left)
+- emotion_check (pitch SD st / loudness range dB): l1 4.3/37.1, l2 6.4/36.6, l3 5.1/32.2, l4 6.8/39.1, l5 4.1/32.1, l6 4.4/37.7, l7 5.0/37.9; none FLAT; mean-pitch spread 11.1 st, loudness spread 7.8 dB. Rejected FLAT takes: l1a, l1d, l3a, l5a, l5b, l5c. voice_lint clean. STT on processed clips: no doubled words
+- SFX (sfx_library/downloaded_by_user, no music): anime-ahh, windows-xp-critical-error, punch-gaming (x2), huh, cid, undertakers-bell, spongebob-fail (end)
+- length 27.4 s, -16.2 LUFS, no freeze over 0.5 s
+- research: SWIPE.md 2026-12-17; low confidence
+- QA fixes: half-cut faces in close shots, rating card and stamp covering heads
+- push note: pushed via the funwithken-videos rename route (TOOLS.md)
