@@ -133,3 +133,7 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 ## Learned 2026-12-16 (winter reel)
 - asm.py trimmer can clip the end of a whispered word ("genius" heard as "jeans"): give that line a lower threshold (REL in episodes/2026-12-16-winter/asm.py) and re-run stt.py.
 - Late timing changes: keep scenes and captions on the first assembly and map audio time onto it with matched word anchors (warp() in ep-winter.js).
+
+## Learned 2026-12-17 (slow-charging reel)
+- Anton draws "≠" like "=": never use it in a headline.
+- Hindi V3 takes written as one smooth sentence often fail the emotion gate; short clauses alternating <whisper> and <loud> questions pass.
