@@ -1,0 +1,62 @@
+[
+ [
+  "n",
+  "<soft>मुझे अभी एक बात समझ आई...</soft> [pause] <loud>क्या?!</loud> अस्सी के बाद... तुम्हारा फ़ोन <loud>जान-बूझकर</loud> <whisper>सुस्त हो जाता है?!</whisper>",
+  "I just realized something... WHAT?! After 80, your phone slows down on purpose?!",
+  "hook #7: hushed thought then loud discovery 4/5, speed 1.0 | take d, gen speed 1.0"
+ ],
+ [
+  "n",
+  "<build-intensity>बीस से अस्सी?</build-intensity> <loud>फटाफट!!</loud> [pause] <soft>और अस्सी से सौ?</soft> <loud>अरे बाप रे!</loud> <decrease-intensity>कछुआ भी आगे निकल जाए...</decrease-intensity>",
+  "20 to 80? Zoom! And 80 to 100? Oh no! Even a tortoise would overtake!",
+  "relatable exasperation 4/5, fast then deflated | take c, gen speed 1.15"
+ ],
+ [
+  "n",
+  "<loud>पहली बात!</loud> [pause] <whisper>बैटरी के अंदर... कौन रहता है?</whisper> <loud>नन्हे-नन्हे कण!</loud> <soft>और वो भागते हैं...</soft> <loud>कुर्सी ढूँढने?!</loud>",
+  "Part one: tiny particles (lithium ions) run across to find a seat",
+  "curious storyteller 3/5 | take b, gen speed 1.15"
+ ],
+ [
+  "c",
+  "[gasp] <loud>क्या?! पूरा हॉल खाली?!</loud> [pause] <whisper>सिर्फ़ मेरे लिए?</whisper> <loud>वाह वाह वाह!</loud> <soft>इधर बैठूँ...</soft> <loud>या उधर?!</loud>",
+  "Wow, whole hall empty! Sit anywhere!",
+  "ion, giddy party energy 5/5, fast | take c, gen speed 1.25"
+ ],
+ [
+  "n",
+  "<loud>दूसरी बात!</loud> <whisper>अब हॉल लगभग भर गया...</whisper> [pause] <loud>तो नया कण कहाँ बैठे?!</loud> <soft>बेचारा... घुटनों के बीच से निकलकर...</soft> <loud>आख़िरी कुर्सी खोजता है!</loud>",
+  "Part two: hall nearly full, each newcomer squeezes past knees",
+  "building mock drama 4/5 | take c, gen speed 1.18"
+ ],
+ [
+  "c",
+  "<sigh> भाईसाहब... ज़रा पैर हटाइए! [pause] <loud>क्या?! यहाँ भी कोई बैठा है?!</loud> <soft>हे राम...</soft>",
+  "Excuse me, move your legs! What, taken too?!",
+  "ion, squashed and fed up 5/5 | take a, gen speed 1.2"
+ ],
+ [
+  "n",
+  "<loud>और अगर ज़बरदस्ती भीड़ ठूँसी?!</loud> [pause] <whisper>तो कण... बाहर ही...</whisper> <loud>धातु बनकर जम सकते हैं!</loud> [pause] <soft>यानी बैटरी को...</soft> <loud>पक्का घाव!</loud>",
+  "Force the crowd in and they can plate as metal outside: lasting damage",
+  "ominous secret then alarm 4/5, slow | take b, gen speed 0.98"
+ ],
+ [
+  "g",
+  "<loud>रुको! धीरे! एक-एक करके!</loud> [pause] <soft>मैं हूँ चार्जिंग का पहरेदार...</soft> <emphasis>भीड़ मैं घटाता हूँ,</emphasis> बैटरी मैं बचाता हूँ!",
+  "Stop! Slowly! I am the charging guard",
+  "guard, stern bouncer then proud 4/5 | take a, gen speed 1.05"
+ ],
+ [
+  "n",
+  "<whisper>और सबसे मज़े की बात?</whisper> [pause] <soft>एक जाँच में, एक फ़ोन बोला...</soft> <loud>सौ प्रतिशत!</loud> <whisper>झूठ!</whisper> [pause] <loud>छत्तीस मिनट और बिजली पीता रहा?!</loud>",
+  "The fun part: in one test a phone said 100 percent! Liar! It drew power for 36 more minutes!",
+  "conspiratorial then stunned 5/5 | take b, gen speed 1.15"
+ ],
+ [
+  "n",
+  "<whisper>तो वो सुस्ती...</whisper> आलस <emphasis>नहीं</emphasis> है! [pause] <loud>वो तुम्हारा फ़ोन,</loud> <soft>अपनी लंबी उम्र</soft> <loud>बचा रहा है!</loud>",
+  "So that slowness is not laziness: your phone is protecting its long life",
+  "warm reveal building to proud 4/5 | take b, gen speed 1.0"
+ ]
+]

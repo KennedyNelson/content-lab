@@ -1,0 +1,7 @@
+{"title":"Slow on purpose","date":"2026-12-17","account":"professor.kaalu","lane":"everyday mystery (tech in the pocket)","language":"Hindi voice, English captions","rage_bait":false,
+"hook":{"bank":"#7 I just realized something","tone":"hushed thought, shocked 'kya?!', sing-song reveal","candidates":["#7 I just realized... after 80% your phone slows down ON PURPOSE (chosen)","#10 Ever noticed the last 20% takes forever?","#9 You're not gonna like this: 100% is not 100%","#1 Nobody talks about why your phone crawls at 80","#3 Let me save you time: stop waiting for 100"]},
+"facts":[
+{"claim":"Near full, lithium ions find less room to enter the graphite anode, so the charger lowers the current","sources":["https://engadget.com/2307731/why-ev-fast-charging-slows-after-80-percent","https://www.slashgear.com/2125532/why-battery-charge-slower-last-20-percent","https://www.androidauthority.com/how-long-phone-charge-3064602/"]},
+{"claim":"Forced current can make lithium plate as metal on the anode surface; partly irreversible","sources":["https://engadget.com/2307731/why-ev-fast-charging-slows-after-80-percent","https://nrel.gov/docs/fy20osti/77463.pdf"]},
+{"claim":"In one test an iPhone 13 Pro Max showed full at about 100 minutes and kept drawing power for 36 more","sources":["https://www.androidauthority.com/how-long-phone-charge-3064602/"]}],
+"notes":"'80%' is approximate and varies by phone. Cinema hall, seat counts, ions, guard and meters are illustrations. The test is from 2022 and is labelled on screen."}
