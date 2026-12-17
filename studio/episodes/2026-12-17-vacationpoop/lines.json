@@ -1,0 +1,86 @@
+[
+ [
+  "k",
+  "<slow>Nobody talks about this,</slow> [pause] <build-intensity>but it's day FOUR of my vacation...</build-intensity> <loud>and I <emphasis>STILL</emphasis> can't... POOP!</loud>",
+  "Nobody talks about this... but it's day FOUR of my vacation... and I STILL can't... POOP!",
+  "hook #1: low slow confession building to an embarrassed outburst 5/5, hunched on the closed lid; speed 1.15 (take d of 4: a 3.8 FLAT, b passed only on breath noise, c 3.7 FLAT)"
+ ],
+ [
+  "g",
+  "Because <emphasis>I</emphasis>... [pause] <loud>am NOT <emphasis>WORKING</emphasis></loud> [pause] <decrease-intensity>in this place!</decrease-intensity>",
+  "Because I... am NOT WORKING in this place!",
+  "sly start, union-strike outrage, snobbish drop 4/5; speed 1.15 (take c of 4; a 2.4, d 1.9 FLAT, b breath noise)"
+ ],
+ [
+  "k",
+  "[gasp] <whisper>Who's there?</whisper> [pause] <loud>WHO... <emphasis>IS... TALKING?!</emphasis></loud>",
+  "Who's there? WHO is TALKING?!",
+  "frightened whisper to panic 5/5; speed 1.3 (take d of 4; a, b, c FLAT)"
+ ],
+ [
+  "g",
+  "<loud>Your GUT!</loud> [pause] <soft>And that thing...</soft> [breath] <decrease-intensity>is not</decrease-intensity> <emphasis>MY</emphasis> toilet.",
+  "Your GUT! And that thing... is not MY toilet.",
+  "proud announcement, then disgusted deadpan 4/5; speed 1.12"
+ ],
+ [
+  "g",
+  "<soft>Relax...</soft> [pause] <build-intensity>about FORTY percent of travellers...</build-intensity> [breath] <whisper>all blocked up.</whisper> <loud>Just like YOU!</loud>",
+  "Relax... about 40% of travellers... all blocked up. Just like YOU!",
+  "smug gossip, whispered scandal, teasing jab 4/5; speed 1.05"
+ ],
+ [
+  "k",
+  "<soft>Forty percent?!</soft> [pause] <loud>But... but <emphasis>WHYYY?!</emphasis></loud>",
+  "Forty percent?! But... but WHY?!",
+  "stunned murmur then a wail 5/5; speed 1.2 (take b of 2)"
+ ],
+ [
+  "g",
+  "<loud>Because I run on a <emphasis>CLOCK!</emphasis></loud> [breath] <whisper>All night... shhh... I sleep.</whisper> [pause] <build-intensity>You wake up...</build-intensity> <loud><emphasis>BOOM!</emphasis></loud> <soft>I squeeze...</soft> <loud>THREE times harder!</loud>",
+  "Because I run on a CLOCK! All night... shhh... I sleep. You wake up... BOOM! I squeeze THREE times harder!",
+  "proud professional, lullaby whisper, explosive demonstration 5/5; speed 1.12 (take b of 2; a FLAT 3.7 st)"
+ ],
+ [
+  "g",
+  "<loud>But YOU?!</loud> [breath] <soft>New time zone...</soft> [pause] <build-intensity>up at NOON...</build-intensity> <loud>and NO <emphasis>breakfast!</emphasis></loud>",
+  "But YOU?! New time zone... up at NOON... and NO breakfast!",
+  "prosecutor listing crimes, rising outrage 4/5; speed 1.2"
+ ],
+ [
+  "k",
+  "<loud>Excuse ME?!</loud> [pause] <whisper>It's called...</whisper> [breath] <build-intensity>a</build-intensity> <loud><emphasis>VACAAATION!</emphasis></loud>",
+  "Excuse ME?! It's called... a VACATION!",
+  "offended, tight whisper, shout 5/5; speed 1.25 (take b of 2; a FLAT 0.4 st)"
+ ],
+ [
+  "g",
+  "<loud>Okay, FINE!</loud> [pause] I'm... <emphasis>SCARED!</emphasis> <build-intensity>Strange bathroom! Travel STRESS!</build-intensity> [pause] <soft>I just...</soft> <decrease-intensity>freeze.</decrease-intensity>",
+  "Okay, FINE! I'm... SCARED! Strange bathroom! Travel STRESS! I just... freeze.",
+  "pride cracks, blurted confession, tiny ashamed end 5/5; speed 1.08 (take d of 5; a 1.4, c 3.97, e 3.2 FLAT)"
+ ],
+ [
+  "k",
+  "<decrease-intensity>Okay, okay!</decrease-intensity> [pause] <build-intensity>What... do you...</build-intensity> <loud><emphasis>WANT from me?!</emphasis></loud>",
+  "Okay, okay! What... do you... WANT from me?!",
+  "defeated negotiator, then bursts 4/5; speed 1.2 (take b of 2)"
+ ],
+ [
+  "g",
+  "<loud>Water!</loud> [pause] <soft>A real... vegetable.</soft> [breath] <build-intensity>Morning coffee...</build-intensity> <whisper>and when I knock?</whisper> <loud><emphasis>OPEN</emphasis> the door!</loud>",
+  "Water! A real... vegetable. Morning coffee... and when I knock? OPEN the door!",
+  "ransom demands, ominous whisper, bark 4/5; speed 1.15"
+ ],
+ [
+  "k",
+  "[breath] <loud>FINALLY!</loud> [sigh] <soft>Home... sweet...</soft> [pause] <whisper>ho—</whisper>",
+  "FINALLY! Home... sweet... ho—",
+  "huge relief melting into bliss, cut off 4/5; speed 1.08 (take b of 2; a FLAT 2.9 st)"
+ ],
+ [
+  "g",
+  "<soft>Hold on...</soft> [pause] <build-intensity>is that OUR toilet?!</build-intensity> <loud>Oh, YES! <emphasis>RUN! RUN!</emphasis></loud>",
+  "Hold on... is that OUR toilet?! Oh, YES! RUN! RUN!",
+  "payoff: dawning joy to emergency siren 5/5; speed 1.25 (take c of 4; d FLAT)"
+ ]
+]

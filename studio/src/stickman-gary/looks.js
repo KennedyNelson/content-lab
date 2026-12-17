@@ -24,6 +24,7 @@ export const KALU_LOOKS = [
   { name: 'bun-raspberry-hoodie', hair: 'bun', hairFill: '#15110f', body: '#C2356B', tw: 66, torso: 226, legH: 288, r: 121, shoe: '#F4EFE3' }, // [20] 2026-12-11 IG stomach growl (library)
   { name: 'part-mustard-flannel', hair: 'part', hairFill: '#15110f', body: '#D9901F', tw: 60, torso: 234, legH: 296, r: 119, shoe: '#2B3F7A' }, // [21] 2026-12-14 IG float 0.1+0.2 (hostel room, 2 AM)
   { name: 'quiff-teal-muffler', hair: 'quiff', hairFill: '#15110f', body: '#0F6E72', tw: 66, torso: 232, legH: 292, r: 120, shoe: '#C65D3B' }, // [22] 2026-12-16 IG winter (rooftop, red muffler)
+  { name: 'afro-turquoise-hibiscus', hair: 'afro', hairFill: '#15110f', body: '#17B3C4', tw: 72, torso: 224, legH: 284, r: 122, shoe: '#F2C230' }, // [23] 2026-12-17 YT vacation poop (hotel bathroom; hibiscus holiday shirt, yellow sunglasses on the hair, stocky)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },

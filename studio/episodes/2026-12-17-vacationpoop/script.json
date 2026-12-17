@@ -1,0 +1,65 @@
+{
+ "title": "Why You Can't Poop on Vacation",
+ "date": "2026-12-17",
+ "channel": "FunWithKen",
+ "type": "2 relatable comedy with real facts",
+ "lane": "B taboo-but-normal (non-sexual body education)",
+ "family": "H rigged engine + explain.js CLEAN boards",
+ "takeaway": "About 4 in 10 travellers get constipated because the gut runs on a daily clock, meals and calm; water, vegetables, coffee and not holding it in help.",
+ "hooks_scored": [
+  [
+   "Nobody talks about this... day four of my vacation and I still can't poop",
+   4.8
+  ],
+  [
+   "Your gut goes on strike the moment you travel",
+   4.5
+  ],
+  [
+   "4 in 10 travellers share one secret",
+   4.2
+  ],
+  [
+   "Have you ever noticed you can't poop in hotels?",
+   4.5
+  ],
+  [
+   "Your butt knows it's not home",
+   4.4
+  ],
+  [
+   "You're not gonna like this: your gut hates your vacation",
+   4.0
+  ],
+  [
+   "Your gut has a bedtime",
+   3.9
+  ],
+  [
+   "Why does everyone poop the second they get home?",
+   4.3
+  ]
+ ],
+ "pacing_brief": "57 s dialogue comedy, 14 short lines, new shot or board beat every 1 to 2.5 s, 0.63 s silence after the hook, payoff in the last 5 s.",
+ "facts": [
+  {
+   "claim": "About 40% of travellers experience constipation away from home",
+   "source": "https://whyy.org/segments/trouble-pooping-on-vacation/",
+   "note": "Dr Trisha Pasricha on WHYY The Pulse, 2026; the page names no primary study, so the board says ABOUT 4 IN 10 and credits her. Other surveys vary (1978 Swiss study of 10,500 travellers: 14%; 2003 study of 73: 40%, both via HowStuffWorks)."
+  },
+  {
+   "claim": "Colon is quiet in sleep; about threefold rise in colonic pressure activity right after waking and after meals",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2950682",
+   "note": "Review citing Rao et al. 2001 (25 healthy people). Also https://pubmed.ncbi.nlm.nih.gov/3817580/. The curve shape is an illustration. Review notes it is not proven whether this is truly circadian or wake-driven."
+  },
+  {
+   "claim": "Unfamiliar bathrooms cause anxiety; holding it in makes the urge fade; water, fibre, normal routine help; see a provider if it lasts or comes with nausea/vomiting",
+   "source": "https://health.clevelandclinic.org/travel-constipation"
+  },
+  {
+   "claim": "You need to feel safe to go; order a real vegetable; morning coffee stimulates the colon",
+   "source": "https://whyy.org/segments/trouble-pooping-on-vacation/"
+  }
+ ],
+ "jokes_not_facts": "The gut talking, being on strike, recognising the home toilet and the sprint are comedy; no source claims a homecoming reflex."
+}
