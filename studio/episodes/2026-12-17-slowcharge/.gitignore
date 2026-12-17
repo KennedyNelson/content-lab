@@ -1,0 +1,3 @@
+# local only: unused voice takes and regenerable render files (asm.py + caps.py rebuild data/)
+takes/
+data/
