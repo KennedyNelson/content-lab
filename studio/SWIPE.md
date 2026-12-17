@@ -122,3 +122,11 @@ Outlier multiple = plays / account median of latest 12.
 - haskit.insta (15,937, median 7,926): 261.5x 2,072,238 "Madical store" 13 s (Dgzs3A0TiIs); 19.6x "Wrong number" 14.4 s (DgSJrxdznln).
 - Formula taken (not scripts): an everyday family moment where a secret slips out to exactly the wrong person, then one cheeky last line. Web search for December trends gave only year-in-review meme lists. Confidence low (48 reels, 4 accounts).
 - Used for the 2026-12-16 Kalu reel "Blood group".
+
+## 2026-12-17 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane c)
+Outlier multiple = plays / account median of latest 12.
+- kirahy_mation (15,661 followers, median 60,468): 84.4x 5,102,971 "Rojgaar" 8.9 s (Dd9EF5rp39t); 79.6x 4,813,257 gf call 18.3 s (DePGuynJeaU); 18.2x 1,098,511 21.3 s "sister's lipstick gifted to girlfriend" (Dg4-J-HxKH6, posted 12-13).
+- local__guyy (193,481, median 37,283): 51x 1,902,291 11.3 s (DgxKKjJBBrF, posted 12-10; transcript read: a man threatens God to stop testing him); 5.5x 23.5 s (Dgr-00QBqtN).
+- wag_guy (512,889, median 126,131): 32.8x 4,137,286 18.4 s (Dg4I7TloUlf); 18.7x 2,358,331 21.9 s (Dgw_LGRihBm; transcript read: an over-the-top threat about a plant drying).
+- Formula taken (not scripts): one absurdly high stake from a calm everyday object, and a gift or favour that exposes the giver. Web search for December trends gave only year-end recap pages. Confidence low (36 reels, 3 accounts).
+- Used for the 2026-12-17 Kalu reel "One star".

@@ -1,0 +1,30 @@
+{
+ "title": "One star",
+ "date": "2026-12-17",
+ "lane": "c (invented world, ironic ending)",
+ "world_rule": "before a rishta, the groom's reviews are read",
+ "setup": "Jis duniya mein RISHTE se pehle / ladke ke REVIEWS padhe jaate hain",
+ "hook_candidates": [
+  "EK STAR?! Is ladke ko... kis paagal ne diya?!",
+  "Verified owner: return policy hi nahi thi!",
+  "Beta, tumhari rating 1.0 kyun hai?",
+  "Is ladke ko toh apni maa ne bhi report kiya hai!",
+  "Rishta cancel! Reviews padh liye humne!"
+ ],
+ "hook": "EK STAR?! Is ladke ko... kis paagal ne diya?!",
+ "chosen_takes": [
+  "l1c",
+  "l2a",
+  "l3b",
+  "l4b",
+  "l5d",
+  "l6a",
+  "l7b"
+ ],
+ "voices": {
+  "Papaji": "Pranav AIA-YSXC-8SQP-JYY6",
+  "Kalu": "Naksh AIA-AH7P-N4TX-FMD2",
+  "Mummy": "Aditi AIA-NBZ8-KPBN-EDQ8",
+  "Girl": "Simran AIA-C29J-9VME-7MS7"
+ }
+}

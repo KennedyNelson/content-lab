@@ -1,0 +1,51 @@
+[
+[
+"p",
+"EK STAR?! Is ladke ko... kis paagal ne diya?!",
+"hook: shocked father, 5/5, shout then stunned whisper, standing with phone",
+"[gasp] <loud><emphasis>एक</emphasis> स्टार?!</loud> [breath] <whisper>इस लड़के को...</whisper> <build-intensity>किस पागल ने दिया?!</build-intensity>",
+1.22
+],
+[
+"k",
+"Uncle, kasam se FAKE review hai! Kisi dushman ne... jalan mein likha hai!",
+"panic 5/5, sweating, swearing",
+"[gasp] <loud>अंकल, कसम से <emphasis>फ़ेक</emphasis> रिव्यू है!</loud> [breath] <whisper>किसी दुश्मन ने...</whisper> <build-intensity>जलन में लिखा है!</build-intensity>",
+1.26
+],
+[
+"p",
+"Verified owner... \"Nau mahine pet mein rakha... RETURN POLICY hi nahi thi!\"",
+"slow dramatic reading, 3/5 to 5/5",
+"[breath] <whisper>वेरिफ़ाइड ओनर...</whisper> [pause] <build-intensity>\"<emphasis>नौ महीने</emphasis> पेट में रखा...</build-intensity> [long-pause] <loud>रिटर्न पॉलिसी ही नहीं थी!\"</loud> [sigh]",
+0.98
+],
+[
+"k",
+"Mummy...? Ye AAPNE likha hai?!",
+"betrayed, 4/5, tiny voice then cry",
+"[breath] <whisper>मम्मी...?</whisper> [long-pause] <loud><emphasis>ये आपने</emphasis> लिखा है?!</loud>",
+1.15
+],
+[
+"m",
+"Arre jhooth kyun likhungi?! Mera raja beta... sote hue PHOTO bhi daali hai!!",
+"sweet proud mum, mock offence 4/5",
+"[gasp] <loud>अरे झूठ क्यों लिखूँगी?!</loud> [pause] <soft>मेरा राजा बेटा...</soft> <build-intensity><emphasis>सोते हुए</emphasis> फ़ोटो भी डाली है!!</build-intensity>",
+1.18
+],
+[
+"s",
+"Koi baat nahi ji... mera toh account hi BAN hai. Teesre pati ke baad.",
+"calm, sweet deadpan 2/5, dark drop",
+"<soft>कोई बात नहीं जी...</soft> [pause] मेरा तो अकाउंट ही <loud><emphasis>बैन</emphasis></loud> है। [breath] <whisper>तीसरे पति के बाद।</whisper>",
+1.02
+],
+[
+"m",
+"Sach mein?! RISHTA PAKKA!! Aaj hi le jaao ise!!",
+"ecstatic mum, 5/5, fast",
+"[breath] <whisper>सच में?!</whisper> [pause] <loud><emphasis>रिश्ता पक्का!!</emphasis></loud> [gasp] <build-intensity>आज ही ले जाओ इसे!!</build-intensity>",
+1.28
+]
+]
