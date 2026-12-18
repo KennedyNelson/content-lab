@@ -1,0 +1,14 @@
+{
+ "date":"2026-12-18","account":"Professor Kaalu (IG professor_kaalu, ig_user_id 28743020845381144)","lane":"crazy fact (history); not everyday mystery (yesterday was one); rage bait no","language":"English voice + English captions (yesterday Hindi)",
+ "choices":["Lane: history crazy fact because 12-17 was an everyday mystery and 12-16 space rage-bait","Topic: Oxford teaching is older than the Aztec capital and empire","Hook HOOK-BANK #4 'Here's the hard truth' (firm, low, weight on OLDER); not used in the last days","Character-free kit boards (dark/cream, tint per part, leader labels, one NO WAY! stamp, gold poster); no looks.js characters","Voice: AI Awaaz v3 Expressive, Vikram (AIA-TER5-B6MH-9EVC, first use) as narrator","Length ~30.7 s (fact lane 20-30 s: 0.4 s of it is silent tail)"],
+ "facts":[
+  {"claim":"Teaching in Oxford was under way by 1096 (a 'no later than' date, not a formal founding)","src":"https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/"},
+  {"claim":"Tenochtitlan founded 1325, 229 years after teaching began (our subtraction matches the article)","src":"same"},
+  {"claim":"Aztec Empire formed by the 1428 alliance","src":"same"},
+  {"claim":"Spanish and allies captured Tenochtitlan in 1521, ending the empire after less than a century (1428 to 1521 = 93 years, our subtraction)","src":"same"},
+  {"claim":"~930 years of Oxford = 2026 minus 1096, derived, labelled with ~ on screen","src":"derived"}],
+ "hook_candidates":["#4 Here's the hard truth (chosen)","#10 Have you ever noticed history feels ordered?","#1 Nobody talks about this","#9 You're not gonna like this"],
+ "tonality_hook":"firm, low, no smile; breath, slow 'hard truth', long pause, whispered Oxford University, loud OLDER",
+ "script":["1 Here's the hard truth about history... Oxford University is OLDER than the Aztec Empire!","2 WHAT?! No way. Teaching was already happening in Oxford in 1096!","3 Meanwhile the Aztec capital, Tenochtitlan, didn't exist until 1325!","4 Do the maths... 229 years! Oxford was already teaching before their city even existed.","5 And then... 1521! The Spanish captured the city less than a hundred years after the empire began!","6 Empires rise and fall. But Oxford? Still teaching."],
+ "caption":"Older than the Aztecs? #history #facts #didyouknow #oxford #education"
+}
