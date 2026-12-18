@@ -1,0 +1,7 @@
+data/*.wav
+data/*.mp4
+data/*.jpg
+data/fr/
+data/sheet.jpg.d/
+data/vo.words.json
+takes/

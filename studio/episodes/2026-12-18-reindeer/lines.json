@@ -1,0 +1,98 @@
+[
+ [
+  "n",
+  "I just realized something! Every winter... a reindeer's eyes CHANGE COLOUR! From gold... to deep... BLUE!",
+  "hushed discovery, slow weighty GOLD, shouted BLUE; 5/5; leaning in close; HOOK-BANK #7; take b of 2 (a FLAT 3.8 st); the opening breath + whispered 'Wait...' (inaudible, 1.1 s) is cut in asm.py so the hook starts on the first word",
+  "1.05",
+  "b",
+  "[breath] <whisper>Wait...</whisper> <emphasis>I just realized something!</emphasis> Every winter... a reindeer's eyes <loud>CHANGE COLOUR!</loud> From <soft>gold...</soft> <build-intensity>to deep... BLUE!</build-intensity>"
+ ],
+ [
+  "r",
+  "Excuse me?! You noticed my EYES... before my antlers? Rude.",
+  "offended diva gasp, loud, then hurt murmur, dry one-word sulk; 5/5; head whipping round; take b of 2 (a 6.6 st)",
+  "1.22",
+  "b",
+  "<loud>Excuse me?!</loud> [pause] You noticed my <emphasis>EYES...</emphasis> <whisper>before my antlers?</whisper> [sigh] Rude."
+ ],
+ [
+  "n",
+  "Up in the Arctic... winter means MONTHS of darkness. The sun? It barely shows up.",
+  "building campfire suspense, then a soft deadpan aside; 4/5",
+  "1.12",
+  "a",
+  "<build-intensity>Up in the Arctic... winter means MONTHS of darkness.</build-intensity> [pause] <soft>The sun? It barely shows up.</soft>"
+ ],
+ [
+  "r",
+  "So my pupils stay wide open... ALL. WINTER. LONG! Exhausting.",
+  "drained, slow deadpan, sigh; 3/5 low energy on purpose; eyes huge and tired; take b of 2 (a FLAT 2.9 st)",
+  "1.05",
+  "b",
+  "[sigh] <soft>So my pupils stay wide open...</soft> <loud>ALL. WINTER. LONG!</loud> [sigh] <whisper>Exhausting.</whisper>"
+ ],
+ [
+  "n",
+  "And that does something WILD! Pressure builds up inside the eye... squeezes the mirror at the back... and the mirror turns BLUE!",
+  "excited burst, conspiratorial whisper, then triumphant shout; 5/5",
+  "1.12",
+  "a",
+  "<emphasis>And that does something WILD!</emphasis> [pause] <whisper>Pressure builds up inside the eye...</whisper> squeezes the mirror at the back... [pause] <loud>and the mirror turns BLUE!</loud>"
+ ],
+ [
+  "r",
+  "Now the light bounces around in there... and I catch MORE of it!",
+  "giddy fast realisation, bouncing, proud shout; 5/5; take a of 2 (b FLAT)",
+  "1.25",
+  "a",
+  "[gasp] <fast>Now the light bounces around in there...</fast> [pause] <loud>and I catch MORE of it!</loud>"
+ ],
+ [
+  "n",
+  "In lab tests... the blue winter eyes were about a THOUSAND times more sensitive to light!",
+  "hushed lab secret, slow build, big amazed number; 5/5",
+  "1.02",
+  "a",
+  "[breath] <soft>In lab tests...</soft> [pause] the blue winter eyes were <build-intensity>about a THOUSAND times</build-intensity> <loud>more sensitive to light!</loud>"
+ ],
+ [
+  "r",
+  "The catch? Everything's a little... fuzzy... Pfft! SMALL PRICE!",
+  "mock-serious question, embarrassed mumble, shrugging shout; 4/5; squinting; take c of 4 (a 3.2, b FLAT; d 5.6 doubled words)",
+  "1.15",
+  "c",
+  "<emphasis>The catch?</emphasis> [pause] Everything's a little... <slow>fuzzy...</slow> [pause] <loud>Pfft! SMALL PRICE!</loud>"
+ ],
+ [
+  "n",
+  "And there's more. Reindeer see ULTRAVIOLET! Snow reflects it... but lichen, their dinner, swallows it... so it shows up DARK on the white!",
+  "whispered tease, loud wow, playful explainer, building to the reveal; 5/5",
+  "1.12",
+  "a",
+  "<whisper>And there's more.</whisper> [pause] <loud>Reindeer see ULTRAVIOLET!</loud> Snow reflects it... [pause] but lichen, <emphasis>their dinner</emphasis>, swallows it... <build-intensity>so it shows up DARK on the white!</build-intensity>"
+ ],
+ [
+  "r",
+  "Ooh, snack! Snack... snack... WAIT. WOLF?! Nope, nope, BYE!",
+  "happy grazing murmur, sudden panic scream, fast exit; 5/5; bolts off; take d of 4 (a 3.1, b 1.3, c FLAT)",
+  "1.25",
+  "d",
+  "Ooh, snack! [pause] Snack... <soft>snack...</soft> [pause] <loud>WAIT. WOLF?!</loud> <fast>Nope, nope, BYE!</fast>"
+ ],
+ [
+  "n",
+  "Gold eyes for summer... blue eyes for winter...",
+  "slow, dreamy, almost a lullaby wrap-up; 3/5 tender",
+  "1.05",
+  "a",
+  "<slow>Gold eyes for summer...</slow> [pause] <soft>blue eyes for winter...</soft>"
+ ],
+ [
+  "r",
+  "Night mode? PLEASE! I had it... FIRST!",
+  "smug scoff, dismissive drop, proud loud brag; 5/5; sunglasses-energy; take c of 4 (a 3.3, b 3.9, d FLAT)",
+  "1.12",
+  "c",
+  "<soft>Night mode?</soft> [pause] <loud>PLEASE!</loud> [breath] <whisper>I had it...</whisper> <loud>FIRST!</loud>"
+ ]
+]

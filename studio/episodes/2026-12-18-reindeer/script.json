@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-18",
+ "channel": "FunWithKen YouTube",
+ "type": "Type 1 funny knowledge (seasonal wow fact)",
+ "lane": "A wow fact",
+ "title": "Reindeer Eyes Turn Blue Every Winter",
+ "family": "C hand-drawn, styles-pack GLOW SKETCH (not in FunWithKen's last 3: H, A, F); own dotted-light reindeer rig, character-free of Kalu/Battery, no stickman engine, no looks.js",
+ "hook": {
+  "used": "HOOK-BANK #7 'I just realized something': I just realized something! Every winter... a reindeer's eyes CHANGE COLOUR! From gold... to deep... BLUE!",
+  "tonality": "excited discovery, shouted CHANGE COLOUR, soft gold, build to a shouted BLUE; 0.66 s voice gap after (0.49 s below -42 dB in the mix)",
+  "frame1": "two glowing gold eyes in the dark + REINDEER EYES / CHANGE COLOUR?!",
+  "candidates": [
+   ["I just realized something... every winter a reindeer's eyes change colour. From gold to deep blue!", 4.7],
+   ["Reindeer eyes turn BLUE every winter. Literally.", 4.5],
+   ["Nobody talks about this: reindeer have night mode built into their eyes.", 4.6],
+   ["You're not gonna like this... Santa's reindeer can see things you can't.", 3.9],
+   ["Have you ever noticed reindeer eyes glow blue in winter photos?", 3.8],
+   ["A reindeer's eyes are 1,000 times more sensitive in winter.", 4.2],
+   ["Here's the hard truth: in the Arctic, the sun doesn't come up for months.", 3.6],
+   ["Reindeer can see ultraviolet. Their dinner shows up black on the snow.", 4.3]
+  ],
+  "note": "#1 scored 4.6 but was yesterday's FunWithKen hook (no repeats on consecutive Shorts)"
+ },
+ "facts_and_sources": [
+  {"claim": "Reindeer eyes (tapetum) are golden in summer and deep blue in winter", "source": "National Geographic (Ed Yong, 2013) on Stokkan et al. 2013 Proc R Soc B; UCL 2022 ('gold-turquoise in the summer and deep blue in the winter')", "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter | https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision"},
+  {"claim": "Arctic winter: months of darkness ('three months of perpetual winter darkness')", "source": "National Geographic", "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"},
+  {"claim": "Pupils stay dilated for months; pressure builds inside the eye; collagen fibres of the tapetum get squeezed tighter and reflect blue", "source": "National Geographic (the mechanism is the study's proposal; UCL describes it as a pressure-driven change)", "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"},
+  {"claim": "Light bounces around and gets captured, increasing sensitivity; blue winter eyes at least ~1000x more sensitive to light in the tests", "source": "National Geographic on Stokkan et al. 2013 (tests on retinas; other scientists think the tapetum alone may not explain the whole gain), shown as 'in lab tests'", "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"},
+  {"claim": "Cost: the image is brighter but slightly fuzzier", "source": "UCL 2022 (Dr Robert Fosbury)", "url": "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision"},
+  {"claim": "Reindeer see ultraviolet; snow reflects up to 80% of UV; lichens absorb UV and appear black on snow", "source": "American Museum of Natural History", "url": "https://www.amnh.org/explore/news-blogs/caribou-uv-vision-food"},
+  {"claim": "Wolf fur appears dark against the snow too", "source": "UCL 2022 ('Both lichen and wolf fur ... appear dark against the snow-covered landscape')", "url": "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision"}
+ ],
+ "illustrations_not_facts": ["NOV/DEC/JAN dots, the phone night-mode toggle, the bounce path and photon streams are illustrations", "'24h sun' in summer follows NatGeo's 'constant summer sunlight'"],
+ "research": "WebSearch (standard) for the reindeer eye and UV facts, pages opened via web-fetch; seasonal (Christmas week) wow fact; Composio scrapecreators not used this run (it returned empty lists on the last two runs)",
+ "voices": {"n": "Sneha AIA-H8XS-TPQX-KS5J (narrator, first FunWithKen use)", "r": "Rana AIA-FWXT-CMHZ-XT84 (the reindeer, first FunWithKen use)"}
+}
