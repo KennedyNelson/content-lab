@@ -1,0 +1,72 @@
+[
+ [
+  "n",
+  "1.0->0.95 take b",
+  "<whisper>क्या तूने कभी ध्यान दिया?</whisper> [pause] <loud>नाभि की रुई!</loud> [pause] <soft>रोज़... आती कहाँ से है?!</soft> <loud>कहाँ से?!</loud>",
+  "Ever noticed...? Navel fluff! Every day, from WHERE?!",
+  "hook #10 curious, whispered question, loud 'where', 0.95"
+ ],
+ [
+  "n",
+  "a 1.1",
+  "[breath] <loud>गंदगी नहीं है ये!</loud> [pause] <whisper>ये तो शायद... शरीर का अपना सफ़ाई-तरीक़ा है...</whisper> <emphasis>चालाक!</emphasis>",
+  "NOT dirt! Maybe your body's own cleaning trick... CLEVER!",
+  "reframe: firm, then conspiratorial whisper, then delighted"
+ ],
+ [
+  "n",
+  "c 1.1",
+  "<loud>पहली बात!!</loud> [pause] <whisper>रुई... बनी किससे है?</whisper> [pause] <loud>कपड़ों के रेशे!</loud> [breath] <whisper>पुरानी त्वचा...</whisper> <loud>और धूल!!</loud>",
+  "Part 1: clothing fibres, old skin, dust",
+  "list reveal, shout/whisper alternation"
+ ],
+ [
+  "f",
+  "b 1.2",
+  "[gasp] <loud>अरे अरे अरे!!</loud> <whisper>ये... फिसलपट्टी?</whisper> [pause] <loud>वाह वाह वाह वाह!!</loud> <soft>नीचे... जा रहा... हूँ...</soft> <loud>बचाओ!</loud>",
+  "Fibre buddy: whoa, a slide, wow, going down, HELP",
+  "giddy then panicked"
+ ],
+ [
+  "n",
+  "a 1.12",
+  "<loud>दूसरी बात!</loud> पेट के छोटे बाल... <soft>कपड़े से रेशे रगड़कर उतारते हैं...</soft> [pause] <loud>और सीधे नाभि की तरफ़ धकेलते हैं!</loud>",
+  "Part 2: belly hairs rub fibres off clothes and push them to the navel",
+  "explanation with a soft middle and loud payoff"
+ ],
+ [
+  "n",
+  "d 1.12",
+  "<loud>दो हज़ार नौ!</loud> [pause] <whisper>एक वैज्ञानिक ने गौर से देखा...</whisper> [gasp] <loud>बाल गोल-गोल सजे हैं... बिल्कुल कीप!!</loud> <whisper>रेशे... सीधे अंदर.</whisper>",
+  "2009: a scientist noticed the hairs form a funnel",
+  "wonder, gasp, whisper"
+ ],
+ [
+  "n",
+  "b 1.2",
+  "<loud>तीसरी बात!</loud> [pause] <whisper>जिसके पेट पर ज़्यादा बाल...</whisper> <loud>उसकी नाभि में ज़्यादा रुई!</loud> <soft>बाल घटे... तो रुई घटे.</soft>",
+  "Part 3: more hair, more fluff; less hair, less fluff",
+  "brisk"
+ ],
+ [
+  "f",
+  "b 1.1",
+  "<whisper>बाल... हटा दिए?</whisper> [gasp] <loud>अरे! फिर मेरी फिसलपट्टी कौन बनाएगा?!</loud> [sigh] <decrease-intensity>मैं तो बेरोज़गार हो जाऊँगा...</decrease-intensity>",
+  "Fibre buddy: hair removed? who builds my slide? I'll be jobless",
+  "comic deadpan to outrage to deflation"
+ ],
+ [
+  "n",
+  "a 1.05",
+  "<whisper>और रंग?</whisper> अक्सर कपड़ों जैसा... [pause] <loud>नीला?</loud> <soft>माना यही जाता है... जींस का रंग!</soft>",
+  "Colour: usually your clothes'; blue? leading theory jeans dye",
+  "soft question, loud, soft"
+ ],
+ [
+  "n",
+  "b 0.97",
+  "[breath] <soft>तो नाभि की रुई...</soft> [pause] <loud>गंदगी नहीं!!</loud> <emphasis>बालों का बिछाया... जाल!</emphasis> [pause] <whisper>हानिरहित है... बस... नाखून से... मत कुरेदना.</whisper>",
+  "So navel fluff: not dirt, a trap laid by hairs. Harmless, just don't dig with a nail",
+  "payoff, ends on takeaway"
+ ]
+]

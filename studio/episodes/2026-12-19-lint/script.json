@@ -1,0 +1,30 @@
+{
+ "title": "Belly-button fluff",
+ "date": "2026-12-19",
+ "account": "Professor Kaalu (professor_kaalu, ig 28743020845381144)",
+ "lane": "EVERYDAY MYSTERY (body quirk, clean family; yesterday crazy fact)",
+ "language": "Hindi voice, English captions",
+ "rage_bait": false,
+ "hook": "HOOK-BANK #10 'Have you ever noticed that...' (curious, whispered then loud 'WHERE?!'), 0.70 s silence after",
+ "hook_candidates": [
+  "Have you ever noticed where navel fluff comes from? (#10, chosen)",
+  "I wish somebody told me this about belly-button lint (#2)",
+  "Nobody talks about your navel fluff (#1)",
+  "Here's the hard truth: it's not dirt (#4)",
+  "You're not gonna like where it comes from (#9)"
+ ],
+ "facts": [
+  "Navel lint is mostly stray clothing fibres plus dead skin, fat, dust (TIME 2017; Mental Floss 2015)",
+  "A 2009 study by chemist Georg Steinhauser: abdominal hair rubs fibres off clothing and channels them toward the navel (TIME); hairs arranged in concentric circles almost like a funnel (Mental Floss)",
+  "Men with hairy bellies tend to have a lot more navel lint; removing belly hair can limit build-up (TIME)",
+  "Steinhauser's hypothesis (not proven): the hairs are the body's deliberate self-cleaning (Mental Floss) - shown on screen as 'one scientist's idea'",
+  "Colour: why blue is 'something of a mystery'; leading theory is jeans dye (Mental Floss) - labelled 'leading theory'",
+  "Harmless (Dr Rob Danoff in TIME); a 2012 PLOS ONE study found diverse navel bacteria not linked to infection; digging with a fingernail can break skin and cause infection (TIME)"
+ ],
+ "sources": [
+  "https://time.com/4958884/what-is-belly-button-lint/",
+  "https://www.mentalfloss.com/science/body/what-belly-button-fluff",
+  "https://neatorama.com/2016/03/08/Navel-Lint-Studies (context only; Kruszelnicki survey, not used on screen)"
+ ],
+ "notes": "Original 2009 paper could not be opened (fetch blocked), so claims rest on TIME and Mental Floss. Fart-tears-underwear idea dropped: no reliable source. Hair counts, bars, fibre paths are illustrations; cartoon only, no graphic body imagery."
+}
