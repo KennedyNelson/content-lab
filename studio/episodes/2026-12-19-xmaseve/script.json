@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-19",
+ "account": "FunWithKen YouTube",
+ "type": "Type 3 mild dark comedy with real facts (warm payoff)",
+ "title": "Christmas Eve, 10 PM: The Riskiest Hour for Your Heart",
+ "family": "F comic & illustration, styles-pack COMIC ART (not in FunWithKen's last 3: C, H, A)",
+ "lane": "A wow fact (seasonal), mild dark",
+ "hook": {"bank": "#2 I wish somebody would have told me this", "tonality": "regretful whisper, weighty DANGEROUS, slow 'Christmas Eve', loud '10 PM'", "score": 4.7,
+  "candidates": [
+   ["I wish somebody had told me this... The most dangerous hour of the whole year? Christmas Eve. 10 PM.", 4.7],
+   ["You're not gonna like this: your heart's worst night of the year is Christmas Eve.", 4.4],
+   ["Nobody talks about this: heart attacks spike 37% on Christmas Eve.", 4.3],
+   ["Have you ever noticed hospitals get busier at Christmas? Here's why.", 3.6],
+   ["The deadliest gift under the tree? Stress.", 3.4],
+   ["Here's the hard truth: December 25th kills more hearts than any other day.", 4.2],
+   ["What if the most dangerous hour of your year is at a party?", 3.9],
+   ["Your uncle's political rant has a measurable body count. Kind of.", 3.8]
+  ]},
+ "facts": [
+  {"claim": "Swedish study of 283,014 heart attacks (SWEDEHEART registry, 1998-2013): Christmas Eve had 37% higher risk, peaking around 10 pm; risk greatest in over-75s and people with diabetes/heart disease; emotional stress suggested; observational study", "source": "https://www.eurekalert.org/news-releases/768791 (BMJ 2018, doi 10.1136/bmj.k4811)"},
+  {"claim": "More cardiac deaths occur on December 25 than on any other day of the year (US), then Dec 26 and Jan 1; causes include more eating and drinking, too little sleep, stress, ignoring warning signs ('a trip to the doctor can wait until after the new year'); advice: don't ignore symptoms, call for help", "source": "https://www.eurekalert.org/news-releases/972885 (American Heart Association 2022, citing Phillips et al., Circulation 2004)"}
+ ],
+ "notes": "'37% MORE risk' is the Swedish Christmas Eve figure vs control periods; the uncle argument is a joke stand-in for emotional stress. No medical advice beyond 'never ignore chest pain, call for help'."
+}
