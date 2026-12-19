@@ -19,3 +19,4 @@ Owner brief: keep sending/using ideas like these PERIODICALLY so the channel sta
 ## Used
 (none yet; add "date - title - link" here after posting)
 - 2026-12-15 - Why you can't tickle yourself (agent idea, not from the list) - https://www.instagram.com/reel/Dg-OlIHhzjq/
+- 2026-12-19 - Belly-button fluff (agent idea; fart-tears-underwear checked but no reliable source, still unused) - https://www.instagram.com/reel/DhIiHRNlp28/
