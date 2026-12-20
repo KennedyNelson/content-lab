@@ -1,0 +1,38 @@
+[
+ [
+  "n",
+  "[breath] <soft>Let me save you some time.</soft> [pause] Two eggs... a hundred floors... <build-intensity> and binary search is the <loud>WRONG</loud> answer.",
+  "HOOK #3 'Let me save you some time': hushed, confident, then a loud WRONG; gen speed 1.05, atempo 1.28, take l1a (l1b FLAT 3.1)",
+  1.05
+ ],
+ [
+  "n",
+  "<loud>Highest</loud> safe floor? [pause] <whisper>That's the goal.</whisper> But break <loud>both</loud> eggs? [sigh] <soft>Game over.</soft>",
+  "explain the rules: shout, whisper, shout, deadpan sigh; 1.15, take l2b (l2a FLAT 2.4)",
+  1.15
+ ],
+ [
+  "n",
+  "<whisper>Start at fifty...</whisper> <loud>CRACK!</loud> [gasp] <soft>Now you crawl.</soft> <loud>FIFTY floors!</loud> [sigh] <decrease-intensity> One... by... one.",
+  "reaction: whisper, crack, gasp, then dread; 1.25, take l3c (l3a/l3b FLAT)",
+  1.25
+ ],
+ [
+  "n",
+  "<whisper>Here's the trick.</whisper> [pause] <loud>FOURTEEN!</loud> <soft>Then thirteen more...</soft> then <emphasis>twelve</emphasis>... <build-intensity> eleven... ten... the steps keep <loud>SHRINKING!</loud>",
+  "reveal: secret whisper into a shout, countdown building; 1.1, take l4b (l4a FLAT 3.1)",
+  1.1
+ ],
+ [
+  "n",
+  "Why? [breath] Because every drop leaves you <emphasis>one fewer</emphasis> floor to crawl. <soft>So every path...</soft> costs the <loud>same.</loud>",
+  "curious question, steady explanation, soft then loud; 1.12, take l5a (l5b FLAT 2.8)",
+  1.12
+ ],
+ [
+  "n",
+  "[breath] Fourteen plus thirteen, down to one... [pause] <loud>A HUNDRED AND FIVE!</loud> <whisper>Fourteen drops.</whisper> <emphasis>Worst case.</emphasis> <loud>Always.</loud> (as generated: l6d)",
+  "PAYOFF: soft sum, wow shout, deadpan whisper, firm finish; 1.0, take l6d (l6a FLAT 2.4; l6b 8.3 st but too long; l6c 5.1)",
+  1.0
+ ]
+]

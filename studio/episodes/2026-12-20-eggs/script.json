@@ -1,0 +1,29 @@
+{
+ "topic": "Two eggs, 100 floors: the interview puzzle answer is 14 drops",
+ "lane": "interview puzzle / coding-interview family (not everyday mystery; no rage bait)",
+ "language": "English voice, English captions",
+ "hook": {
+  "bank": "#3 Let me save you some time",
+  "tonality": "confident, brisk, hushed first sentence then loud WRONG",
+  "candidates": [
+   "Let me save you some time: two eggs, a hundred floors, binary search is the wrong answer.",
+   "Everyone gets this interview puzzle wrong.",
+   "Two eggs. A hundred floors. One chance to be clever.",
+   "Binary search fails here, and that is the whole trick.",
+   "You will break both eggs if you start at fifty."
+  ]
+ },
+ "facts": [
+  "Puzzle: two eggs, 100-floor building, find the highest safe floor minimising worst-case drops (Brilliant egg-dropping wiki; GeeksforGeeks puzzle set 35)",
+  "Optimal worst case is 14 drops (both pages)",
+  "Strategy: drop first egg from 14, then 27, 39, 50, 60, 69, 77, 84, 90, 95, 99, 100 (steps 14,13,12,...,4, then 1): first x floors, then x-1, then x-2 (GfG, Brilliant)",
+  "Why 14: x(x+1)/2 >= 100; 13x14/2=91 is not enough, 14x15/2=105 works (GfG states 13x14=182 <200, 14x15=210>=200 as the doubled form)",
+  "Binary search starts at 50: if it breaks, 49 one-by-one checks remain, so 50 drops worst case (Brilliant: 'potential for 49 drop tests'; 50 drops)",
+  "Every path costs 14: break at 14 = 1 drop + 13 checks; at 27 = 2 + 12; at 39 = 3 + 11 (derived from the strategy)"
+ ],
+ "sources": [
+  "https://brilliant.org/wiki/egg-dropping/",
+  "https://www.geeksforgeeks.org/aptitude/puzzle-set-35-2-eggs-and-100-floors/"
+ ],
+ "labels": "Tower, eggs, bars are illustrations; 'MORE THAN 100 FLOORS' = 105 >= 100; the last step in the real sequence is shortened (99 to 100)."
+}
