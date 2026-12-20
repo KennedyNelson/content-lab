@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-20",
+ "account": "FunWithKen YouTube",
+ "type": "Type 1 funny knowledge (lane B taboo-but-normal, mild non-sexual body education)",
+ "title": "Your Love Bite Is Just a Bruise",
+ "family": "D toy & retro, styles-pack CLAY 3D EXPLAINER look (zackd-films.md) drawn in 2D canvas (not in FunWithKen's last 3: F, C, H)",
+ "lane": "B taboo-but-normal (hickeys are in the VARIETY-AND-TOPICS section 5 list); educational, cartoon/cutaway visuals, no nudity or sexual acts",
+ "hook": {"bank": "#1 Nobody talks about this", "tonality": "secretive whisper, curious 'a hickey?', soft dismissive 'not a love bite', loud BRUISE, whispered 'and once', building into a loud STROKE", "score": 4.8,
+  "candidates": [
+   ["Nobody talks about this... a hickey? Not a love bite. It's a bruise! And once... it caused a stroke!", 4.8],
+   ["You're not gonna like this: that love bite is literally broken blood vessels.", 4.3],
+   ["A hickey once gave a woman a stroke. Here's how.", 4.5],
+   ["Here's the hard truth: a hickey is just a bruise with good PR.", 4.1],
+   ["What nobody tells you about hickeys: the colours are your body eating the evidence.", 4.0],
+   ["Have you ever noticed a hickey turns green before it goes away?", 3.7],
+   ["I wish somebody had told me this before my first hickey...", 3.6],
+   ["The 'love bite' your friends tease you about? Doctors call it a bruise.", 3.9]
+  ]},
+ "facts": [
+  {"claim": "A hickey (love bite) is a mark caused by intense suction that breaks little blood vessels under the surface", "source": "https://www.webmd.com/skin-problems-and-treatments/hickey-what-you-need-to-know"},
+  {"claim": "Suction damages the capillaries (small blood vessels under the skin); the leaked blood gets trapped under the skin and appears purple", "source": "https://www.healthline.com/health/how-long-do-hickeys-last"},
+  {"claim": "Colour stages: red day 1, bluish purple days 1-2 as haemoglobin changes, green/yellow days 5-10, yellowish brown fading days 10-14; takes 3 days to 2 weeks to go away", "source": "https://www.webmd.com/skin-problems-and-treatments/hickey-what-you-need-to-know"},
+  {"claim": "New Zealand: a 44-year-old woman could not move her left arm; doctors found a clot in the artery beneath the hickey and concluded she had a stroke; treated with an anticoagulant, the clot disappeared within a week; reported in the New Zealand Medical Journal ('Love bites - an unusual cause of blunt internal carotid artery injury')", "source": "https://www.nbcnews.com/id/wbna41188500"},
+  {"claim": "Serious injuries after hickeys (paralysis, stroke) have happened but are not very likely; advice: avoid the carotid artery area on the side of the neck", "source": "https://www.webmd.com/skin-problems-and-treatments/hickey-what-you-need-to-know"},
+  {"claim": "Capillaries are thinner than a hair (illustrative comparison; capillaries are a few micrometres wide)", "source": "general physiology; shown as a comparison, no number on screen"}
+ ],
+ "notes": "Cleanup cells nibbling the mark and the day counter are illustrations of the WebMD stage timeline. NBC and WebMD describe the clot slightly differently (artery under the hickey vs clot in the brain); the script only says 'a clot formed' and 'her left arm stopped moving'.",
+ "research": "WebSearch + web-fetch (NBC News, Healthline x2, WebMD); scrapecreators skipped (empty lists on recent runs)",
+ "voices": {"narrator": "Nisha (AIA-5RGU-W796-6JA3)", "Cappy the capillary": "Shaurya (AIA-7ZDW-YR8X-TPPA)", "tested": "Aditi (narrator, many FLAT takes), Ishita and Simran (one test each)"}
+}

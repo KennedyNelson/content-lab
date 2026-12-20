@@ -1,0 +1,90 @@
+[
+ [
+  "n",
+  "Nobody talks about this... a hickey? Not a love bite. It's a bruise! And once... it caused a stroke!",
+  "secretive whisper, curious 'a hickey?', soft dismissive 'not a love bite', loud BRUISE, whispered suspense, building into a loud STROKE; 5/5; leaning in; HOOK-BANK #1; Nisha take g (Aditi takes a 3.2, b 3.8, c 3.1 FLAT, f 5.0 ok but narrator switched; Ishita d 4.4 test; Nisha h 4.0)",
+  "0.98",
+  "g",
+  "[breath] <whisper>Nobody talks about this...</whisper> [pause] <emphasis>a hickey?</emphasis> [pause] <soft>Not a love bite.</soft> <loud>It's a BRUISE!</loud> [pause] <whisper>and once...</whisper> [pause] <build-intensity>it caused a</build-intensity> <loud>STROKE!</loud>"
+ ],
+ [
+  "c",
+  "Hi! Tiny blood vessel here. A capillary. Thinner than a hair... and I live right under your skin.",
+  "the capillary: bouncy cheerful hello, proud, fast aside, then a secretive whisper; 4/5; waving; take a of 2 (b 5.2 but STT heard 'H.I.' and 'at Capillary')",
+  "1.22",
+  "a",
+  "<loud>Hi!</loud> Tiny blood vessel here! [pause] A <emphasis>capillary.</emphasis> <fast>Thinner than a hair...</fast> [pause] <whisper>and I live right under your skin.</whisper>"
+ ],
+ [
+  "n",
+  "Then... comes the suction! It pulls the skin up... up... up... and these tiny vessels? They break!",
+  "thriller build: whisper, loud SUCTION, rising pull, soft question, hard loud BREAK; 5/5; Nisha take e (Aditi a 3.3, b 4.1; Ishita c 2.9; Nisha d 4.0, f 4.7)",
+  "1.15",
+  "e",
+  "<whisper>Then...</whisper> [pause] comes the <loud>SUCTION!</loud> [breath] It pulls the skin up... <build-intensity>up... UP...</build-intensity> [pause] <soft>and these tiny vessels?</soft> [pause] <loud>They BREAK!</loud>"
+ ],
+ [
+  "c",
+  "Ow! OW! I'm leaking! Somebody call a plumber!",
+  "panic, high, breathless, frantic; 5/5; spurting; take a of 2 (b FLAT 2.8)",
+  "1.28",
+  "a",
+  "[gasp] <loud>Ow! OW!</loud> [pause] I'm <emphasis>leaking!</emphasis> <fast>Somebody call a plumber!</fast>"
+ ],
+ [
+  "n",
+  "The blood can't get out! So it pools... right under the skin. Red! Then... deep purple! That's your love bite.",
+  "alarm, then hushed, bright 'Red!', loud DEEP PURPLE, deadpan drop; 4/5; Nisha take f (Aditi a 3.5, b 2.7, c 3.2, d 3.5 FLAT; Simran e 5.0)",
+  "1.05",
+  "f",
+  "[breath] The blood <emphasis>can't get out!</emphasis> [pause] <whisper>So it pools...</whisper> right under the skin. <emphasis>Red!</emphasis> [pause] then... <loud>DEEP PURPLE!</loud> [long-pause] <decrease-intensity>That's your love bite.</decrease-intensity>"
+ ],
+ [
+  "c",
+  "Love... bite? Excuse me? This is a crime scene!",
+  "offended gasp, disbelieving whisper, indignant, then outraged shout; 5/5; hands on hips; take b of 2 (a 5.4 but loudness range 21.6)",
+  "1.22",
+  "b",
+  "[gasp] <whisper>Love... bite?</whisper> [pause] <emphasis>Excuse me?</emphasis> [breath] <loud>This is a CRIME SCENE!</loud>"
+ ],
+ [
+  "n",
+  "Then your body cleans up... like a slow colour show! Purple... green... yellow... gone in up to two weeks.",
+  "delighted wonder, loud SHOW, colours soft-medium-loud, whispered relieved end; 4/5; Nisha take e (Aditi a 4.5 ok but narrator switched; Nisha b 3.1, d 3.7 FLAT; c 4.8 but its whispered 'Purple' was ~27 dB under speech and unheard by STT)",
+  "1.12",
+  "e",
+  "[breath] <emphasis>Then</emphasis> your body cleans up... <loud>like a slow colour SHOW!</loud> [pause] <soft>Purple...</soft> [pause] <emphasis>green...</emphasis> [pause] <loud>YELLOW...</loud> [pause] <whisper>gone in up to two weeks.</whisper>"
+ ],
+ [
+  "n",
+  "And the stroke? New Zealand. A 44-year-old woman. Her hickey? Right over a big neck artery! A clot formed... and her left arm stopped moving.",
+  "dark secret: hushed question, building, loud RIGHT OVER, long pause, whispered clot, sinking end; 4/5; Nisha take f (Aditi a 3.0, b 2.6, c 3.2, d 3.1 FLAT; Simran e failed)",
+  "1.05",
+  "f",
+  "<whisper>And the stroke?</whisper> [pause] <build-intensity>New Zealand.</build-intensity> A forty-four-year-old woman. [pause] Her hickey? <loud>RIGHT OVER a big neck artery!</loud> [long-pause] <whisper>A clot formed...</whisper> [pause] <decrease-intensity>and her left arm stopped moving.</decrease-intensity>"
+ ],
+ [
+  "c",
+  "Hold on, hold on... from a kiss?! Seriously?!",
+  "stunned soft, rising disbelief, shocked shriek; 5/5; frozen; take d of 4 (a doubled 'wait' + FLAT, b FLAT, c 5.3)",
+  "1.25",
+  "d",
+  "<soft>Hold on, hold on...</soft> [pause] <build-intensity>from a kiss?!</build-intensity> [pause] <loud>SERIOUSLY?!</loud>"
+ ],
+ [
+  "n",
+  "Doctors gave her blood thinners... and the clot was gone within a week. It's super rare! But doctors say... keep it off the side of the neck.",
+  "reassuring warm, bright 'super rare', then firm loud rule; 4/5; Nisha take b (Aditi a 5.4 ok but narrator switched)",
+  "1.12",
+  "b",
+  "[breath] <soft>Doctors gave her blood thinners...</soft> and the clot was gone within a week. [pause] It's <emphasis>super</emphasis> rare! [pause] <build-intensity>But doctors say...</build-intensity> <loud>keep it OFF the side of the neck.</loud>"
+ ],
+ [
+  "c",
+  "So next time someone says love bite... it's a bruise. With a backstory!",
+  "sly knowing whisper, dry 'bruise', proud loud BACKSTORY; 4/5; bandaged, winking; take b of 2 (a FLAT 2.3)",
+  "1.12",
+  "b",
+  "[breath] <whisper>So next time someone says love bite...</whisper> [pause] <emphasis>it's a bruise.</emphasis> [pause] <build-intensity>With a</build-intensity> <loud>BACKSTORY!</loud>"
+ ]
+]
