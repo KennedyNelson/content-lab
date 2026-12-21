@@ -138,3 +138,7 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 ## Learned 2026-12-17 (slow-charging reel)
 - Anton draws "≠" like "=": never use it in a headline.
 - Hindi V3 takes written as one smooth sentence often fail the emotion gate; short clauses alternating <whisper> and <loud> questions pass.
+
+## Learned 2026-12-21 (cold-weather bathroom reel)
+- Full-body presenters in a room scene: put captions high (y about 595, under the headline); y 1190 lands on the faces.
+- Avoid any hands-low "desperate" pose for bathroom topics; use raised or folded arms.
