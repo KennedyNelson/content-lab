@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-21", "account": "FunWithKen YouTube", "type": "Type 4 emotional (real science, homecoming week)",
+ "title": "Your Dog Really Does Cry When You Come Home",
+ "family": "A flat cinematic 2D, outline-free flat vector (not in FunWithKen's last 3: D, F, C); own dog and people rigs",
+ "lane": "A wow fact",
+ "hook": {"bank": "#10 Have you ever noticed (as 'Have you ever looked...')", "tonality": "hushed curiosity, close whisper, then a loud astonished TEARS", "score": 4.7,
+  "candidates": [
+   ["Have you ever looked... at your dog's eyes when you come home? Look closer... Those are TEARS!", 4.7],
+   ["Your dog cries when you come home. Real tears. But only for you.", 4.6],
+   ["Nobody talks about this: your dog tears up when you walk in.", 4.2],
+   ["Scientists measured dog tears. Only one person made them rise.", 4.3],
+   ["Your dog is not being dramatic. It's hormones.", 4.0],
+   ["Leave your dog for two hours and the tail wagging triples.", 3.9],
+   ["You leave for 7 hours. Your dog's eyes do this.", 4.1],
+   ["I just realized my dog cries happy tears.", 3.8]]},
+ "facts": [
+  {"claim": "Tear volume in dogs rose significantly at reunion with the owner but not with a familiar non-owner; oxytocin solution on the eyes also raised tear volume", "source": "https://pubmed.ncbi.nlm.nih.gov/35998592/"},
+  {"claim": "Dogs were apart from their owners about five to seven hours (Scientific American quotes five or six); Japanese team", "source": "https://gizmodo.com/dogs-cry-reunion-with-owner-research-1849440885"},
+  {"claim": "Dog tears do not fall as human tears often do, but the eyes get teary; oxytocin as the likely mechanism", "source": "https://www.eurekalert.org/news-releases/962142"},
+  {"claim": "12 dogs filmed after 0.5, 2 and 4 h alone; tail wagging at reunion 0.27 vs 0.09 after 2 h vs 0.5 h (three times)", "source": "https://research.slu.se/en/publications/the-effect-of-time-left-alone-at-home-on-dog-welfare/"}],
+ "notes": "Tear-drop levels are labelled 'illustration, not exact amounts'. 'Probably' and 'likely' kept for oxytocin. The dog's lines are comedy. The 2011 study cannot say whether dogs knew how long they were alone, so the script does not claim it.",
+ "research": "WebSearch + web-fetch; scrapecreators skipped (empty lists on recent runs)",
+ "voices": {"narrator": "Meera (AIA-KMJ4-NB8G-6WJJ)", "Biscuit the dog": "Kabir (AIA-YHF7-AEXS-3N44)"}
+}

@@ -1,0 +1,90 @@
+[
+ [
+  "n",
+  "Have you ever looked... at your dog's eyes when you come home? Look closer... Those are TEARS!",
+  "hushed curiosity, tender on 'dog's eyes', close whisper, then a loud astonished TEARS; 5/5; leaning in; HOOK-BANK #10",
+  "1.05",
+  "a",
+  "<soft>Have you ever looked...</soft> [pause] at your <emphasis>dog's eyes</emphasis> when you come home? [breath] <whisper>Look closer...</whisper> [pause] <loud>Those are TEARS!</loud>"
+ ],
+ [
+  "d",
+  "I'm NOT crying! It's just... you were gone... for seven YEARS!",
+  "the dog: indignant gasp and shout, voice cracks to a whisper, builds to a melodramatic YEARS; 5/5",
+  "1.25",
+  "b",
+  "[gasp] <loud>I'm NOT crying!</loud> [pause] It's just... [breath] <whisper>you were gone...</whisper> <build-intensity>for SEVEN...</build-intensity> <loud>YEARS!!</loud>"
+ ],
+ [
+  "n",
+  "Seven... hours. And that's almost exactly what scientists in Japan tested! Five to seven hours apart... and then? The owner walks IN!",
+  "amused sigh, deadpan correction, brightening wonder, whispered suspense, rising reveal; 4/5",
+  "1.12",
+  "a",
+  "[sigh] <decrease-intensity>Seven... hours.</decrease-intensity> [pause] And that's almost <emphasis>exactly</emphasis> what scientists in Japan tested! Five to seven hours apart... [pause] <whisper>and then?</whisper> <build-intensity>The owner walks IN!</build-intensity>"
+ ],
+ [
+  "n",
+  "They measured the dogs' tears... When their OWN person came back? The tears went UP! But when it was someone else they knew? Nothing.",
+  "secretive, tender stress on OWN, delighted loud UP, then a small soft 'Nothing'; 5/5",
+  "1.15",
+  "b",
+  "<whisper>They measured the dogs' tears...</whisper> [pause] When their <emphasis>OWN person</emphasis> came back? <build-intensity>The tears went...</build-intensity> <loud>UP!</loud> [breath] But when it was someone <emphasis>else</emphasis> they knew? [pause] <soft>Nothing.</soft>"
+ ],
+ [
+  "d",
+  "You're HOME! Oh... it's just... Steve.",
+  "ecstatic shout that collapses into flat polite disappointment; 5/5 to 1/5",
+  "1.05",
+  "b",
+  "<loud>You're HOME!</loud> [pause] Oh... [sigh] <decrease-intensity>it's just... Steve.</decrease-intensity>"
+ ],
+ [
+  "n",
+  "They don't roll down like ours. Their eyes just... fill up. And the reason? Probably oxytocin! The LOVE hormone!",
+  "intimate and moved, whispered 'fill up', curious question, warm loud LOVE; 4/5",
+  "1.05",
+  "a",
+  "<soft>They don't roll down like ours.</soft> [breath] <whisper>Their eyes just... fill up.</whisper> [pause] And the reason? Probably <emphasis>oxytocin!</emphasis> [pause] <loud>The LOVE hormone!</loud>"
+ ],
+ [
+  "d",
+  "So... I'm not dramatic? I'm HORMONAL!",
+  "tiny hopeful whisper, then triumphant shout; 5/5",
+  "1.25",
+  "b",
+  "[breath] <whisper>So... I'm not dramatic?</whisper> [pause] <loud>I'm HORMONAL!</loud>"
+ ],
+ [
+  "n",
+  "Another study filmed dogs left home alone. After half an hour? A small hello. After two hours? Three TIMES the tail wagging!",
+  "brisk storyteller, tiny soft 'small hello', big build to THREE TIMES; 4/5",
+  "1.15",
+  "a",
+  "Another study <emphasis>filmed</emphasis> dogs left home alone. [breath] After half an hour? <soft>A small hello.</soft> [pause] After two hours? <build-intensity>Three TIMES</build-intensity> <loud>the tail wagging!</loud>"
+ ],
+ [
+  "d",
+  "I hit the lamp? TWICE! No... regrets.",
+  "rising mock-innocent question, proud shout, sigh, deadpan; 5/5 to 1/5",
+  "1.25",
+  "d",
+  "<build-intensity>I hit the lamp?</build-intensity> <loud>TWICE!</loud> [pause] [sigh] <decrease-intensity>No... regrets.</decrease-intensity>"
+ ],
+ [
+  "n",
+  "So this week... when you walk through that door? Don't rush past! For you, it's just... coming home. For them...",
+  "sigh, tender, firm plea, slow warm, whispered hand-over; 4/5",
+  "1.05",
+  "b",
+  "[sigh] <soft>So this week...</soft> when you walk through that <emphasis>door?</emphasis> [pause] <loud>Don't rush past!</loud> [breath] For you, it's just... coming home. [pause] <whisper>For them...</whisper>"
+ ],
+ [
+  "d",
+  "You came BACK! You always come back.",
+  "overwhelmed build to a shout, long pause, soft relieved near-whisper; 5/5",
+  "1.05",
+  "b",
+  "<build-intensity>You... came...</build-intensity> <loud>BACK!</loud> [long-pause] <soft>You <emphasis>always</emphasis> come back.</soft> [sigh]"
+ ]
+]
