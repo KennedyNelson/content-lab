@@ -720,3 +720,17 @@ Same video as Dgiq5I7BIfn with all laugh/chuckle tags removed and lines retaken 
 - research: WebSearch + web-fetch; scrapecreators skipped (empty lists on recent runs)
 - QA fixes: closed door drew transparent (leaf colour bug), eyes looked like spectacles (bigger irises, thinner rim), title overlaps, empty title during the gauge shot, "same wait" label removed (not in the sources), whispers lifted ("you were gone", "regrets", "for them", "always come back"), hook silence 0.12 -> 0.70 s (sfx tails removed from the gap), 0.6 to 1.0 s stills (breathing camera)
 - push note: pushed via the funwithken-videos rename route (TOOLS.md)
+
+## 2026-12-21 | Instagram (account: Kalu jokes, kaalu.boi, ID 28634952752843590) | Lane (b) dark/absurd premise | "Yamraj pickup"
+- link: https://www.instagram.com/reel/DhNq8aStAUb/ (media id 18199346482404819), posted 2026-12-21 19:50 IST via Composio (account instagram_rugate-iceman), returned username kaalu.boi, share_to_feed true, caption "History delete kar dena 💀" + #kaalujokes #desicomedy #darkhumor #yamraj #relatable
+- file 2026-12-21-yamraj-history-reel.mp4 (repo root); source studio/episodes/2026-12-21-yamraj (asm.py, lines.json with direction, script.json, raw/; takes local only), studio/src/stickman-gary/ep-yamraj.js
+- idea: Yamraj arrives at 3 AM; Kalu only wants to delete his phone history first. "No need": it will play on the big screen at his condolence meet, in front of Mummy. Kalu cancels dying; last visual: push-ups with karela juice, Yamraj facepalms
+- hook: "UTH Kalu!! Tu MAR chuka hai!" (5 candidates in script.json). Setup box "Jab YAMRAAJ raat 3 baje / LENE aa jaaye"
+- style: flat 2D bright cartoon (toon + kp), night bedroom with the buffalo at the window; push-ins, whip blur, shakes, flashes; pickup-order card, history counter, condolence-hall projector insert, CANCELLED and FITNESS ERA stamps; box-free roman Hinglish captions. Kalu: curly hair, cream tee. Yamraj: teal, horned crown, mace
+- voices: AI Awaaz v3 Expressive (list_models v1/v2/v3). Yamraj = Rana (AIA-FWXT-CMHZ-XT84), Kalu = Chirag (AIA-QZCE-V38V-6N5X). Gen speeds l1-l6: 1.08, 1.28, 1.0, 1.22, 1.03, 1.18 (asm.py atempo 1.16, 1.16, 1.3, 1.18, 1.14, 1.14). 831 characters incl. takes
+- emotion_check (pitch SD st / loudness range dB): l1 6.5/37.6, l2 4.0/36.3, l3 8.2/37.1, l4 4.2/33.2, l5 4.6/35.9, l6 5.0/35.2; none FLAT; mean-pitch spread 18.8 st, mean-loudness spread 5.5 dB (first chosen set was 3.6 dB, fixed with a whispered l3 take). voice_lint clean. STT on processed clips: no doubled words ("Uth Kalu" is heard run together as "utkalu")
+- SFX (sfx_library/downloaded_by_user, no music): undertakers-bell, windows-xp-critical-error, huh, anime-ahh, punch-gaming (x2), cid, faaah (end)
+- length 23.3 s, -16.0 LUFS, no freeze over 0.5 s
+- research: SWIPE.md 2026-12-21; low confidence
+- QA fixes: mace over Yamraj's face, crown behind the setup box, Kalu's hands over his face, push-up shot cropping heads, banner over faces, scripted "ruko ruko ruko" re-recorded without the repeat
+- push note: pushed via the funwithken-videos rename route (TOOLS.md)

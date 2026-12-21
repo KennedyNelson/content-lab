@@ -130,3 +130,11 @@ Outlier multiple = plays / account median of latest 12.
 - wag_guy (512,889, median 126,131): 32.8x 4,137,286 18.4 s (Dg4I7TloUlf); 18.7x 2,358,331 21.9 s (Dgw_LGRihBm; transcript read: an over-the-top threat about a plant drying).
 - Formula taken (not scripts): one absurdly high stake from a calm everyday object, and a gift or favour that exposes the giver. Web search for December trends gave only year-end recap pages. Confidence low (36 reels, 3 accounts).
 - Used for the 2026-12-17 Kalu reel "One star".
+
+## 2026-12-21 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane b)
+Outlier multiple = plays / account median of latest 12.
+- kirahy_mation (16,505 followers, median 57,610): 88.6x 5,106,199 "Rojgaar" 8.9 s (Dd9EF5rp39t); 83.7x 4,820,327 18.3 s gf call (DePGuynJeaU); 28.1x 1,620,367 25 s "Doctor / Yamraaj" (DhF4t3lRWBe, posted 12-18; transcript read: a doctor vlogs and threatens the patient over likes).
+- kp_animatess (49,561, median 221,658): 72.7x 16,109,142 19.1 s (Df2DATLII6-); 24.4x 5,413,822 13.2 s (DgAXPbDIxu0); 14.7x 3,261,792 16.1 s (DgaBwPFI1yj).
+- haskit.insta (16,206, median 9,201): 272.5x 2,506,998 13 s (Dgzs3A0TiIs); 17x 156,656 14.4 s (DgSJrxdznln).
+- Formula taken (not scripts): a Yamraaj framing raises the stakes of an ordinary everyday fear to life and death. Web search for December trends gave only year-in-review pages. Confidence low (36 reels, 3 accounts).
+- Used for the 2026-12-21 Kalu reel "Yamraj pickup".
