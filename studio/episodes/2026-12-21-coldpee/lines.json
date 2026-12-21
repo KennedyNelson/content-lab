@@ -1,0 +1,13 @@
+[
+ ["k","<soft>इस बारे में... कोई बात ही नहीं करता।</soft> [breath] [pause] <loud>ठंड लगी नहीं...</loud> <whisper>कि</whisper> <loud>पेशाब हाज़िर?!</loud>","HOOK #1: hushed secret, then loud disbelief (4/5, shivering); take l1d of 5 (speed 0.98)",0.98],
+ ["b","<whisper>कमज़ोर?</whisper> [pause] <loud>बिल्कुल नहीं!</loud> [gasp] <soft>पगले...</soft> <loud>शरीर गरमी बचा रहा है!</loud>","teasing, delighted reframe 4/5; take l2c (1.2)",1.2],
+ ["b","<loud>पहली बात!</loud> <whisper>ठंड लगी... नसें सिकुड़ीं...</whisper> [pause] <loud>चमड़ी से खून गायब!</loud> [gasp] कहाँ गया? <whisper>अंदर।</whisper>","detective energy 4/5; take l3b (1.1)",1.1],
+ ["k","[gasp] <loud>अंदर?!</loud> <whisper>सारा का सारा?</whisper> [pause] <build-intensity>तो अंदर तो <loud>भीड़</loud> लग गई होगी!</build-intensity>","shocked reaction 5/5; take l4a (1.25)",1.25],
+ ["b","<loud>बिल्कुल!</loud> <whisper>अंदर दबाव बढ़ा...</whisper> [pause] गुर्दे घबराए — [gasp] <loud>अरे बाप रे! पानी ज़्यादा! फेंको!</loud>","acting out panicking kidneys 5/5; take l5c (1.15)",1.15],
+ ["b","[sigh] <whisper>और सुन... पानी रोकने वाला संदेशा?</whisper> [pause] <emphasis>वो भी</emphasis> <decrease-intensity>धीमा पड़ जाता है...</decrease-intensity> <loud>दोहरी मार!</loud>","secret, deadpan drop, shout 3/5; take l6a (1.05)",1.05],
+ ["b","<loud>सुन!</loud> [pause] <whisper>पानी ज़्यादा है ही नहीं...</whisper> [breath] <loud>बस जगह कम पड़ गई!</loud> <whisper>धोखा!</whisper> <loud>पूरा धोखा!</loud>","WOW: whisper/shout alternation 5/5; take l7b (1.0)",1.0],
+ ["k","<loud>आहा!</loud> [pause] <soft>तो आज से पानी पीना...</soft> <loud>बंद! बिल्कुल बंद!</loud> <whisper>झंझट ख़त्म।</whisper>","smug bad plan 4/5; take l8a (1.3)",1.3],
+ ["b","<loud>अरे रुक! रुक!</loud> [gasp] <whisper>ठंड में प्यास कम लगती है...</whisper> <soft>पर शरीर को पानी?</soft> <loud>चाहिए ही चाहिए!</loud>","alarmed stop 5/5; take l9d (1.2)",1.2],
+ ["b","[breath] <soft>पर अगर जलन हो... खून दिखे...</soft> [pause] या गरम होकर भी न रुके — <loud>सीधा डॉक्टर!</loud> <whisper>समझा?</whisper>","serious caring warning 3/5; take l10a (1.0)",1.0],
+ ["k","<whisper>यानी रज़ाई से बार-बार उठना...</whisper> [long-pause] <loud>कमज़ोरी नहीं?!</loud> [gasp] <soft>मेरा शरीर तो...</soft> <loud>होशियार निकला!</loud>","PAYOFF: dawning pride 5/5; take l11c of 3 (1.0)",1.0]
+]

@@ -25,6 +25,7 @@ export const KALU_LOOKS = [
   { name: 'part-mustard-flannel', hair: 'part', hairFill: '#15110f', body: '#D9901F', tw: 60, torso: 234, legH: 296, r: 119, shoe: '#2B3F7A' }, // [21] 2026-12-14 IG float 0.1+0.2 (hostel room, 2 AM)
   { name: 'quiff-teal-muffler', hair: 'quiff', hairFill: '#15110f', body: '#0F6E72', tw: 66, torso: 232, legH: 292, r: 120, shoe: '#C65D3B' }, // [22] 2026-12-16 IG winter (rooftop, red muffler)
   { name: 'afro-turquoise-hibiscus', hair: 'afro', hairFill: '#15110f', body: '#17B3C4', tw: 72, torso: 224, legH: 284, r: 122, shoe: '#F2C230' }, // [23] 2026-12-17 YT vacation poop (hotel bathroom; hibiscus holiday shirt, yellow sunglasses on the hair, stocky)
+  { name: 'buzz-cherry-pyjama-beanie', hair: 'buzz', hairFill: '#15110f', body: '#B22F4B', tw: 70, torso: 222, legH: 280, r: 124, shoe: '#8FD6B8' }, // [24] 2026-12-21 IG cold pee (winter bedroom, mustard woollen cap)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },
@@ -48,4 +49,5 @@ export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-brick-sweatshirt', hair: 'curly', hairFill: '#2A1D16', body: '#C65D3B', tw: 62, torso: 220, legH: 290, r: 115, shoe: '#2B3F7A', skin: '#E8B98F' }, // [18] 2026-12-11 IG stomach growl
   { name: 'spiky-indigo-sweatshirt', hair: 'spiky', hairFill: '#2A1D16', body: '#4658B8', tw: 58, torso: 228, legH: 292, r: 114, shoe: '#E8553D', skin: '#E8B98F' }, // [19] 2026-12-14 IG float 0.1+0.2
   { name: 'afro-tomato-three-sweaters', hair: 'afro', hairFill: '#2A1D16', body: '#D6453D', tw: 86, torso: 232, legH: 282, r: 116, shoe: '#3A3A3A', skin: '#EBC49A' }, // [20] 2026-12-16 IG winter (three sweaters)
+  { name: 'quiff-forest-sweater-earmuffs', hair: 'quiff', hairFill: '#2A1D16', body: '#2F6B4F', tw: 58, torso: 238, legH: 305, r: 112, shoe: '#D9A033', skin: '#EBC49A' }, // [21] 2026-12-21 IG cold pee (winter bedroom, coral earmuffs)
 ];
