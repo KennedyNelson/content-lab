@@ -1,0 +1,34 @@
+{
+ "title": "Yamraj pickup",
+ "date": "2026-12-21",
+ "lane": "b (dark / absurd premise)",
+ "setup": "Jab YAMRAAJ raat 3 baje / LENE aa jaaye",
+ "hook_candidates": [
+  "Uth Kalu!! Tu mar chuka hai!",
+  "Kalu, tera time khatam. Chal!",
+  "Aakhri ichha bol, Kalu!",
+  "Marne ke baad teri history ka kya hoga?",
+  "Bhainsa bahar khada hai, jaldi chal!"
+ ],
+ "hook": "Uth Kalu!! Tu mar chuka hai!",
+ "chosen_takes": [
+  "l1a",
+  "l2c",
+  "l3d",
+  "l4b",
+  "l5b",
+  "l6b"
+ ],
+ "voices": {
+  "Yamraj": "Rana AIA-FWXT-CMHZ-XT84",
+  "Kalu": "Chirag AIA-QZCE-V38V-6N5X"
+ },
+ "spoken_lines": [
+  "उठ कालू!! तू मर चुका है!",
+  "रुको!! एक minute... please... पहले मेरे फ़ोन की history delete करने दो!!",
+  "अरे बेटा... उसकी कोई ज़रूरत ही नहीं...",
+  "सच?... अपने आप delete हो जाती है क्या?!",
+  "नहीं... तेरी शोक सभा में, बड़ी screen पे चलेगी!!",
+  "मम्मी के सामने?! cancel करो। मैं मर ही नहीं रहा।"
+ ]
+}
