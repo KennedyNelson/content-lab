@@ -1,0 +1,98 @@
+[
+ [
+  "n",
+  "You might disagree... but your evenings? They started getting... LONGER! Two weeks ago.",
+  "hook: calm whispered challenge, half-smile, builds to a shouted LONGER, dry falling 'two weeks ago'; 5/5; leaning in; HOOK-BANK #6",
+  "1.04",
+  "b",
+  "[breath] <whisper>You might... disagree.</whisper> [pause] But your evenings? <build-intensity>They started getting...</build-intensity> <loud>LONGER!</loud> [pause] <decrease-intensity>Two weeks ago.</decrease-intensity>"
+ ],
+ [
+  "s",
+  "Wait, WHAT?! Yesterday was the SHORTEST day! I clocked out... SO early!",
+  "the Sun: gasping indignant office worker, shouting, building outrage; 5/5",
+  "1.25",
+  "p",
+  "[gasp] <loud>Wait, WHAT?!</loud> [pause] Yesterday was the <emphasis>SHORTEST</emphasis> day! <build-intensity>I clocked out... SO early!</build-intensity>"
+ ],
+ [
+  "n",
+  "Shortest day, yes. But the earliest sunset? That was around December eighth. Since then, every sunset... a little LATER.",
+  "amused sigh, deadpan agreement, conspiratorial whisper on the date, rising delight; 4/5",
+  "1.12",
+  "a",
+  "[sigh] <decrease-intensity>Shortest day, yes.</decrease-intensity> [pause] But the <emphasis>earliest</emphasis> sunset? <whisper>That was around... December eighth.</whisper> [breath] Since then, <build-intensity>every sunset... a little LATER.</build-intensity>"
+ ],
+ [
+  "s",
+  "Ohh! So my mornings get brighter too! Right? ...Right?",
+  "the Sun: sudden hope and excitement, then a small doubtful whisper; 4/5 to 1/5",
+  "1.08",
+  "c",
+  "Ohh! <build-intensity>So my mornings get brighter too!</build-intensity> [pause] <emphasis>Right?</emphasis> [long-pause] <whisper>...Right?</whisper>"
+ ],
+ [
+  "n",
+  "Nope. Sunrise keeps getting... LATER! until about... January fifth.",
+  "flat deadpan 'Nope', then a loud LATER, soft trailing date; 3/5",
+  "0.98",
+  "a",
+  "<decrease-intensity>Nope.</decrease-intensity> [pause] Sunrise keeps getting... <loud>LATER!</loud> [breath] <soft>until about... January fifth.</soft>"
+ ],
+ [
+  "s",
+  "Later sunrise... AND later sunset?! That makes ZERO sense!",
+  "the Sun: gasp, disbelief climbing to a shout; 5/5",
+  "1.28",
+  "a",
+  "[gasp] Later sunrise... <emphasis>AND</emphasis> later sunset?! [pause] <loud>That makes ZERO sense!</loud>"
+ ],
+ [
+  "n",
+  "Here's the trick. Right now, one full day... noon to noon... takes about twenty-four hours... and THIRTY seconds!",
+  "secret whisper, careful build, loud wow on THIRTY; 4/5",
+  "1.1",
+  "a",
+  "[breath] <whisper>Here's the trick.</whisper> [pause] Right now, one full day... noon to noon... takes about <emphasis>twenty-four hours...</emphasis> [pause] <loud>and THIRTY seconds!</loud>"
+ ],
+ [
+  "s",
+  "Thirty seconds?! I'm working OVERTIME?!",
+  "the Sun: gasping outrage, shouting OVERTIME; 5/5",
+  "1.25",
+  "a",
+  "[gasp] <emphasis>Thirty seconds?!</emphasis> [pause] <loud>I'm working OVERTIME?!</loud>"
+ ],
+ [
+  "n",
+  "Two reasons. Earth's tilt... and Earth is speeding UP as it swings closer to you, Sun! So it has to spin a little extra... to face you again.",
+  "teacher wonder: firm count, building excitement on speeding UP, soft gentle close; 4/5",
+  "1.12",
+  "a",
+  "<emphasis>Two reasons.</emphasis> [pause] Earth's tilt... [breath] and Earth is <build-intensity>speeding UP</build-intensity> as it swings closer to you, Sun! [pause] <soft>So it has to spin a little extra... to face you again.</soft>"
+ ],
+ [
+  "n",
+  "So sunrise... noon... sunset... they ALL slide about half a minute later! Every. Single. Day!",
+  "whispered list, building, shouted rhythmic Every Single Day; 5/5",
+  "1.15",
+  "b",
+  "<whisper>So sunrise...</whisper> [pause] <soft>noon...</soft> [pause] <emphasis>sunset...</emphasis> [breath] <build-intensity>they ALL slide about half a minute later!</build-intensity> [pause] <loud>Every. Single. Day!</loud>"
+ ],
+ [
+  "n",
+  "And right now... daylight itself barely shrinks. So the slide... WINS.",
+  "hushed close aside, then a triumphant WINS; 4/5",
+  "1.02",
+  "a",
+  "[breath] <whisper>And right now... daylight itself barely shrinks.</whisper> [pause] <emphasis>So the slide...</emphasis> <loud>WINS.</loud>"
+ ],
+ [
+  "s",
+  "Wait... so I'm NOT lazy?! I'm just fashionably... LATE! Until January.",
+  "payoff, the Sun: gasp of realisation, relieved shout, smug build, whispered wink; 5/5",
+  "1.05",
+  "c",
+  "[gasp] Wait... <emphasis>so I'm NOT lazy?!</emphasis> [pause] <build-intensity>I'm just fashionably...</build-intensity> <loud>LATE!</loud> [pause] <whisper>Until January.</whisper>"
+ ]
+]

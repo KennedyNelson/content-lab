@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-22", "account": "FunWithKen YouTube", "type": "Type 1 funny knowledge (seasonal wow fact, day after the solstice)",
+ "title": "Your Earliest Sunset Already Happened",
+ "family": "E data & charts (not in FunWithKen's last 3: A, D, F; last E 2026-12-10) with one own character, the Sun as an office worker; NOT the stickman engine or looks.js",
+ "lane": "A wow fact / C everyday mystery",
+ "hook": {"bank": "#6 You might disagree", "tonality": "whispered calm challenge, half-smile, building to a shouted LONGER, dry falling 'two weeks ago'", "score": 4.8,
+  "candidates": [
+   ["You might disagree... but your evenings? They started getting LONGER. Two weeks ago.", 4.8],
+   ["Today is one of the longest days of the year: twenty-four hours and thirty seconds.", 4.6],
+   ["Nobody talks about this: the earliest sunset of the year already happened.", 4.5],
+   ["Your clock and the Sun disagree by thirty seconds a day right now.", 4.4],
+   ["You're not gonna like this: your mornings keep getting darker until January.", 4.4],
+   ["Here's the hard truth: yesterday was the shortest day and it changed nothing about your evenings.", 4.3],
+   ["I just realized something: the shortest day isn't the darkest evening.", 4.3],
+   ["Have you ever noticed it's darkest at 5 PM in early December, not on the shortest day?", 4.2]]},
+ "facts": [
+  {"claim": "At 40 degrees north the earliest sunset is around December 8 and the latest sunrise around January 5; solstice about December 21", "source": "https://aa.usno.navy.mil/faq/rs_solstices"},
+  {"claim": "Sunrise and sunset are delayed from one day to the next by up to half a minute in December/January; solar days mid-Nov to early Feb are longer than 24 h by a few seconds to half a minute", "source": "https://aa.usno.navy.mil/faq/rs_solstices"},
+  {"claim": "Near the solstice daylight barely changes (USNO: on Dec 15 only half a minute less than the day before)", "source": "https://aa.usno.navy.mil/faq/rs_solstices"},
+  {"claim": "Solar day about 30 seconds longer than 24 h at this time of year; Earth moves fastest near perihelion (early January) so it must spin a little more", "source": "https://www.scientificamerican.com/article/the-winter-solstice-has-a-surprising-secret/"},
+  {"claim": "Varying solar day length comes from the elliptical orbit and the axial tilt (about 23.4 degrees); New York 2024: earliest sunset Dec 7, latest sunrise Jan 3-4", "source": "https://www.timeanddate.com/astronomy/earliest-sunset.html"}],
+ "notes": "Chart curves are schematic (shape at 40N), source line says SHAPE AT 40N; no exact clock times on the axes. Dates are 'around'/'about' and shift with latitude. Time card 7:17 / 4:32 is a gag prop (New York solstice-ish times). The Sun's lines are comedy.",
+ "research": "WebSearch + web-fetch (USNO, timeanddate, Scientific American); scrapecreators skipped (empty lists on recent runs)",
+ "voices": {"narrator": "Diya (AIA-KC2X-WFTB-V9MD)", "the Sun": "Pranav (AIA-YSXC-8SQP-JYY6); Manav tested once for l2, not used"}
+}

@@ -3,3 +3,8 @@ __pycache__/
 node_modules/
 .DS_Store
 .render-*
+studio/episodes/2026-12-22-sunset/data/
+studio/episodes/2026-12-22-sunset/takes/
+studio/episodes/2026-12-22-sunset/qa/
+studio/episodes/2026-12-22-sunset/qa2/
+studio/episodes/2026-12-22-sunset/sheet1.jpg.d/
