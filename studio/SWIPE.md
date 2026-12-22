@@ -138,3 +138,11 @@ Outlier multiple = plays / account median of latest 12.
 - haskit.insta (16,206, median 9,201): 272.5x 2,506,998 13 s (Dgzs3A0TiIs); 17x 156,656 14.4 s (DgSJrxdznln).
 - Formula taken (not scripts): a Yamraaj framing raises the stakes of an ordinary everyday fear to life and death. Web search for December trends gave only year-in-review pages. Confidence low (36 reels, 3 accounts).
 - Used for the 2026-12-21 Kalu reel "Yamraj pickup".
+
+## 2026-12-22 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane a)
+Outlier multiple = plays / account median of latest 12.
+- wag_guy (527,505 followers, median 265,833): 133.0x 35,357,506 "Mummy ki baat to Maan Li" 11.8 s (DhE6rKpoFkv, 12-18; transcript: guests rise to leave, the host threatens them to sit longer); 16.8x 4,460,571 18.4 s (Dg4I7TloUlf).
+- local__guyy (195,480, median 23,119): 116.9x 2,703,133 "BHAGWAN BAS BHI KARO" 11.3 s (DgxKKjJBBrF, 12-10; one-line bargain with God as the punchline; religion-pivot NOT used by us); 52.2x 1,205,638 "Gaali ki paribhasha" 18 s (DhNe1ExBxyz, 12-21; mock-formal textbook definition of a relatable taboo, ends with a worship line).
+- _tushtoonz (8,161, median 348,459): 14.0x 4,891,316 8.8 s; 9.1x 3,167,832 13 s; 6.0x 2,105,341 16.5 s (all "Tag a friend" relatable one-beat gags).
+- Formula taken (not scripts): 9 to 18 s, one public humiliation beat in the first second, one-line deadpan punchline, a mock-formal or ritual voice for a relatable embarrassment. Web search for December trends gave only year-in-review pages. Confidence low-medium (36 reels, 3 accounts).
+- Used for the 2026-12-22 Kalu reel "Secret Santa swap": the roast note is read aloud in public in second 1 (public-shaming hook), the punchline is a single murmured line.
