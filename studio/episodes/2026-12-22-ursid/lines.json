@@ -1,0 +1,44 @@
+[
+ [
+  "n",
+  "[breath] Here's the <emphasis>hard truth</emphasis>... [pause] <loud>Shooting stars</loud>... <soft>aren't stars.</soft> [pause] <loud>They're grains of SAND!</loud>",
+  "HOOK #4: firm, lower pitch, then shouted reveal (4/5); take l1a of 2 (speed 1.0)",
+  1.0
+ ],
+ [
+  "g",
+  "[gasp] <loud>Excuse me?!</loud> [breath] <build-intensity>I'm a CELEBRITY! People make WISHES on me!</build-intensity> [sigh] <decrease-intensity>Rude.</decrease-intensity>",
+  "Grain offended, vain, then deflated 4/5; take l2e of 6 (Chirag 1.2)",
+  1.2
+ ],
+ [
+  "n",
+  "<build-intensity>Yep!</build-intensity> A crumb of space rock... [pause] <loud>about a MILLIMETRE wide!</loud> [breath] <whisper>It slams into our air</whisper> <loud>at TWO HUNDRED AND SIXTY THOUSAND kilometres an hour!</loud>",
+  "wonder building to a shout 4/5; take l3b of 3 (1.15)",
+  1.15
+ ],
+ [
+  "g",
+  "<loud>AAAH!</loud> [breath] <whisper>Why is it so... warm?</whisper> <loud>Somebody OPEN a window!</loud>",
+  "panic then sheepish whisper then shout 5/5; take l4d of 4 (Chirag 1.22)",
+  1.22
+ ],
+ [
+  "n",
+  "[gasp] <loud>Not friction!</loud> [pause] <soft>The air in front gets squashed...</soft> <build-intensity>and squashed air hits THOUSANDS of degrees!</build-intensity>",
+  "myth bust, conspiratorial, then build 4/5; take l5c of 3 (1.2)",
+  1.2
+ ],
+ [
+  "g",
+  "<soft>Hold on...</soft> [gasp] <loud>I'M GLOWING?! I'M GLOWING!</loud> <emphasis>Everybody look UP!</emphasis> <decrease-intensity>Mum... I'm in the sky.</decrease-intensity>",
+  "delight, shout, tender drop 5/5; take l6e of 5 (Chirag 1.28)",
+  1.28
+ ],
+ [
+  "n",
+  "[breath] <whisper>And tonight... the Ursid meteor shower peaks.</whisper> [pause] <loud>The Moon is bright, so hunt for the BEST ones!</loud> [pause] <decrease-intensity>Each one... a tiny speck</decrease-intensity> <loud>lighting up the whole sky.</loud>",
+  "soft invitation, push, quiet awe then payoff 4/5; take l7b of 4 (1.05)",
+  1.05
+ ]
+]

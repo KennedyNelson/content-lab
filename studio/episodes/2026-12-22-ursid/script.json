@@ -1,0 +1,50 @@
+{
+ "title": "Shooting stars are sand",
+ "lane": "SPACE / science fact + current affairs (Ursid shower peak 2026-12-22); not everyday mystery (EM yesterday); RAGE BAIT no",
+ "language": "English voice, English captions (yesterday Hindi)",
+ "hook": "HOOK-BANK #4 'Here's the hard truth' (myth busted; firm lower pitch then shouted reveal). 0.72 s real silence after it",
+ "hook_candidates": [
+  "Here's the hard truth: shooting stars aren't stars (chosen)",
+  "Have you ever noticed a shooting star lasts a second?",
+  "Nobody talks about this: shooting stars are sand",
+  "I just realized something about shooting stars",
+  "You're not gonna like this: you wished on a grain of sand"
+ ],
+ "facts": [
+  {
+   "claim": "Most meteors that make shooting stars are about grains of sand; almost all meteoroids are at most a millimetre.",
+   "sources": [
+    "https://www.space.com/3113-meteors-meteor-showers-science.html",
+    "https://www.scientificamerican.com/article/the-science-of-shooting-stars/"
+   ]
+  },
+  {
+   "claim": "Entry speeds 40,000 to 260,000 km/h (SciAm). The reel says 'up to 260,000 km an hour'.",
+   "sources": [
+    "https://www.scientificamerican.com/article/the-science-of-shooting-stars/"
+   ]
+  },
+  {
+   "claim": "Meteors are not heated by friction; they compress the air in front (ram pressure) and the air heats; heated to more than 3000 F. Reel: 'thousands of degrees'; gauge 3,000°F+ (Space.com).",
+   "sources": [
+    "https://www.space.com/3113-meteors-meteor-showers-science.html",
+    "https://www.scientificamerican.com/article/the-science-of-shooting-stars/"
+   ]
+  },
+  {
+   "claim": "Meteors become visible about 60 miles (~97 km) up (Space.com); SciAm ~100 km. On screen 'glows about 100 km up' (approximate).",
+   "sources": [
+    "https://www.space.com/3113-meteors-meteor-showers-science.html",
+    "https://www.scientificamerican.com/article/the-science-of-shooting-stars/"
+   ]
+  },
+  {
+   "claim": "Ursids 2026 peak est. about 22:00 UTC on 22 Dec, about 5-10 meteors per hour, parent comet 8P/Tuttle, bright gibbous Moon (full moon Dec 24 01:28 UTC) hides faint ones.",
+   "sources": [
+    "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/",
+    "https://starwalk.space/en/news/ursids-meteor-shower"
+   ]
+  }
+ ],
+ "note": "Sand grain face/character is a cartoon personification; on-screen 'GLOWS ABOUT 100 KM UP' and 1 mm are approximate."
+}
