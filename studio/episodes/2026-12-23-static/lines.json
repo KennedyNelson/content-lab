@@ -1,0 +1,68 @@
+[
+ [
+  "n",
+  "[breath] क्या तूने कभी <emphasis>ध्यान</emphasis> दिया... [pause] सिर्फ़ <emphasis>सर्दियों</emphasis> में... <loud>हर चीज़ झटका क्यों मारती है?!</loud>",
+  "HOOK #10: curious, conversational, rising, then loud disbelief (4/5); take l1a of 2 (Kabir 1.0, atempo 1.18)",
+  1.0
+ ],
+ [
+  "n",
+  "[gasp] <loud>भूत नहीं है, भाई!</loud> [pause] ये <emphasis>चिंगारी</emphasis> है... <soft>और ये जितनी डरावनी लगती है... उतनी है नहीं.</soft>",
+  "reframe: shout then soft reassurance 3/5; l2a (1.15)",
+  1.15
+ ],
+ [
+  "g",
+  "[gasp] <loud>अरे! मुझे भूत मत बोल!</loud> [breath] <build-intensity>मैं हूँ... स्थिर बिजली!</build-intensity> [sigh] <decrease-intensity>बहुत ग़लत बात है.</decrease-intensity>",
+  "Spark offended, proud, deflated 4/5; l3a of 2 (Kunal 1.25)",
+  1.25
+ ],
+ [
+  "n",
+  "[breath] <emphasis>भाग एक:</emphasis> रगड़! <soft>स्वेटर... कालीन... जूते...</soft> [pause] <build-intensity>हर रगड़ पर नन्हे इलेक्ट्रॉन तेरे ऊपर चढ़ते जाते हैं!</build-intensity>",
+  "wonder, list in a hush, building 4/5; l4a (1.12)",
+  1.12
+ ],
+ [
+  "n",
+  "[breath] <emphasis>भाग दो:</emphasis> सूखी हवा! [pause] नमी वाली हवा चार्ज को चुपचाप निकल जाने देती है... <loud>पर सर्दी की सूखी हवा... उसे क़ैद कर लेती है!</loud>",
+  "explain then shout on the trap 4/5; l5a (1.1)",
+  1.1
+ ],
+ [
+  "g",
+  "[gasp] <loud>कोई तो निकालो मुझे!</loud> <whisper>मैं फँसा हूँ... तेरे बदन पर...</whisper> [pause] <loud>और धातु छूते ही... चट!</loud>",
+  "Spark panic, whisper, zap 5/5; l6b of 2 (Kunal 1.28)",
+  1.28
+ ],
+ [
+  "n",
+  "[gasp] अरे! <whisper>कितना... चार्ज?</whisper> [breath] <build-intensity>हज़ार... दो हज़ार... तीन हज़ार वोल्ट!</build-intensity> <loud>तब जाके... झटका लगता है!</loud>",
+  "curious whisper then count-up to a shout 4/5; l7d of 5 (Kabir 1.15)",
+  1.15
+ ],
+ [
+  "n",
+  "<loud>हज़ारों वोल्ट?!</loud> [pause] तो फिर हम बचते कैसे हैं?! [breath] <whisper>क्योंकि नुकसान वोल्ट से नहीं... धारा से होता है.</whisper>",
+  "shock, question, secret reveal whisper 4/5; l8a (1.05)",
+  1.05
+ ],
+ [
+  "n",
+  "<emphasis>भाग तीन:</emphasis> चिंगारी में चार्ज... बस एक बूँद! [pause] दबाव बहुत ऊँचा... <loud>पर समय... एक सेकंड के दस-लाखवें हिस्से जितना!</loud>",
+  "deadpan then dramatic point 3/5; l9a (1.0)",
+  1.0
+ ],
+ [
+  "n",
+  "[pause] <soft>तरकीब:</soft> हाथ से पहले... <emphasis>चाबी</emphasis> छुआ दे! <build-intensity>और घर में नमी रख... या सूती कपड़े पहन!</build-intensity>",
+  "friendly tip, brisk 3/5; l10a (1.12)",
+  1.12
+ ],
+ [
+  "g",
+  "<build-intensity>मैं... मैं तो सिर्फ़...</build-intensity> <loud>सूखी हवा का क़ैदी हूँ!</loud> [sigh] <soft>चाबी छुआ दे... मुझे आज़ाद कर दे.</soft> [pause] <loud>मेरी ग़लती नहीं है!</loud>",
+  "PAYOFF blame-shift: stammer, shout, plea, final indignant shout 5/5; l11d of 4 (Kunal 1.1)",
+  1.1
+ ]
+]

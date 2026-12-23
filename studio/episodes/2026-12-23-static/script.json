@@ -1,0 +1,34 @@
+{
+ "topic": "Why winter makes everything shock you (static electricity)",
+ "lane": "EVERYDAY MYSTERY (clean family, winter physics; space fact yesterday)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #10 'Have you ever noticed that...' (curious, rising, then loud disbelief)",
+ "hook_candidates": [
+  "Have you ever noticed... only in winter... everything shocks you?! (chosen, #10)",
+  "Nobody talks about this... the door handle is not haunted",
+  "Here's the hard truth: the zap is a few thousand volts",
+  "You might disagree... static shock is harmless",
+  "You're not gonna like this... you are carrying thousands of volts"
+ ],
+ "facts": [
+  "Rubbing different materials moves electrons between them (triboelectric effect) - McGill OSS",
+  "Humid air lets charge leak away; dry winter air keeps it on the body; heating makes indoor relative humidity drop further - McGill OSS, UMBC, Discovery",
+  "Shock is felt from roughly 2,000-3,000 V (sources differ: InCompliance ~1,000 noticed, ~2,000 unpleasant; BiologyInsights 2,000-3,000) - labelled approximate on screen",
+  "Harm comes from sustained current, not voltage; static discharge carries a tiny charge, energy well under a millijoule, lasting about a microsecond or less (a few hundred ns to 1 us) - BiologyInsights, QDT; approximate",
+  "Tips: touch a key or coin to metal, run a humidifier, cotton over wool/nylon - McGill OSS, Mental Floss, UMBC"
+ ],
+ "not_used": "35,000 V figure (InCompliance calls it apocryphal); fuel-vapour caution omitted for length",
+ "sources": [
+  "https://www.mcgill.ca/oss/article/environment-general-science/how-can-i-stop-getting-static-shocks",
+  "https://umbc.edu/stories/shocking-news-physicists-deffner-and-ibrahim-explain-winters-extra-helping-of-static-electricity/",
+  "https://www.discovery.com/science/Heres-Why-Static-Shock-Is-Worse-Winter",
+  "https://www.mentalfloss.com/science/why-static-worse-cold",
+  "https://biologyinsights.com/how-many-volts-is-a-static-shock/",
+  "https://www.quickanddirtytips.com/qdtarchive/why-doesnt-static-electricity-kill-you/",
+  "https://incompliancemag.com/static-electricity-and-people/"
+ ],
+ "voices": {
+  "narrator": "Kabir AIA-YHF7-AEXS-3N44",
+  "spark": "Kunal AIA-ZM8X-Z736-GDJH"
+ }
+}
