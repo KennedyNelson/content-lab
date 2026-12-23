@@ -26,6 +26,7 @@ export const KALU_LOOKS = [
   { name: 'quiff-teal-muffler', hair: 'quiff', hairFill: '#15110f', body: '#0F6E72', tw: 66, torso: 232, legH: 292, r: 120, shoe: '#C65D3B' }, // [22] 2026-12-16 IG winter (rooftop, red muffler)
   { name: 'afro-turquoise-hibiscus', hair: 'afro', hairFill: '#15110f', body: '#17B3C4', tw: 72, torso: 224, legH: 284, r: 122, shoe: '#F2C230' }, // [23] 2026-12-17 YT vacation poop (hotel bathroom; hibiscus holiday shirt, yellow sunglasses on the hair, stocky)
   { name: 'buzz-cherry-pyjama-beanie', hair: 'buzz', hairFill: '#15110f', body: '#B22F4B', tw: 70, torso: 222, legH: 280, r: 124, shoe: '#8FD6B8' }, // [24] 2026-12-21 IG cold pee (winter bedroom, mustard woollen cap)
+  { name: 'bun-petrol-shirt-mustard-tie', hair: 'bun', hairFill: '#15110f', body: '#1D5C63', tw: 64, torso: 228, legH: 292, r: 120, shoe: '#7A4B2A' }, // [25] 2026-12-23 YT leisure sickness (office last day -> purple living room; red scarf, red nose; borrows Cortisol's sweatband + whistle)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },

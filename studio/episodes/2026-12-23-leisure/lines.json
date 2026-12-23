@@ -1,0 +1,98 @@
+[
+ [
+  "n",
+  "You're not gonna like this... your body WAITS... for your holiday... to get SICK!",
+  "hook: low sinking warning, slow, weight on WAITS, small pause, then a hard loud landing on SICK; 5/5; leaning in close; HOOK-BANK #9",
+  "1.02",
+  "Simran take a (sa)",
+  "[breath] <whisper>You're not gonna like this...</whisper> [pause] your body... <emphasis>WAITS</emphasis>... <decrease-intensity>for your holiday...</decrease-intensity> [pause] <loud>to get SICK!</loud>"
+ ],
+ [
+  "k",
+  "YESSS! Last day of WORK! Ten days... of sleeping till NOON! Wait. Why is my throat... scratchy?",
+  "Kalu: bursting joy, shouting, building fast, then a sudden worried small voice; 5/5 to 2/5; arms up then hand on throat",
+  "1.2",
+  "d",
+  "[gasp] <loud>YESSS! Last day of WORK!</loud> [pause] <build-intensity>Ten days... of sleeping till NOON!</build-intensity> [long-pause] <whisper>Wait.</whisper> [pause] <soft>Why is my throat... scratchy?</soft>"
+ ],
+ [
+  "n",
+  "Oh, this has a NAME! Leisure sickness. One Dutch survey. Almost two THOUSAND people... about three in a hundred said it happens to THEM!",
+  "mock-serious documentary, conspiratorial whisper on the name, rising curiosity on the number; 3/5",
+  "1.12",
+  "Simran (s)",
+  "[gasp] Oh, this has a NAME! [pause] <whisper>Leisure... sickness.</whisper> [breath] <emphasis>One Dutch survey.</emphasis> Almost <loud>two THOUSAND</loud> people... [pause] <build-intensity>about three in a hundred said it happens to THEM!</build-intensity>"
+ ],
+ [
+  "k",
+  "Three in a hundred?! And I'm the lucky one?! Why ME?!",
+  "Kalu: gasping outrage, high and loud, voice cracking on ME; 5/5; jumping",
+  "1.28",
+  "a",
+  "[gasp] <loud>Three in a HUNDRED?!</loud> [pause] And I'm the... <emphasis>lucky</emphasis> one?! <loud>Why ME?!</loud>"
+ ],
+ [
+  "c",
+  "Because I just clocked out, buddy! Three months of deadlines... I kept you RUNNING!",
+  "Cortisol: exhausted proud gym coach, panting, a tired sigh, then loud chest-thumping pride; 4/5",
+  "1.15",
+  "a",
+  "[sigh] <emphasis>Because I just clocked OUT, buddy!</emphasis> [breath] Three months of deadlines... [pause] <loud>I kept you RUNNING!</loud>"
+ ],
+ [
+  "n",
+  "Meet... CORTISOL! He and adrenaline? Your stress hormones. In short bursts, they can BOOST parts of your immune system... and even dull pain.",
+  "delighted wonder, playful introduction, slows down to a secret on 'even dull pain'; 3/5",
+  "1.12",
+  "Simran (s)",
+  "<emphasis>Meet... CORTISOL!</emphasis> [pause] He and adrenaline? <soft>Your stress hormones.</soft> [breath] <build-intensity>In short bursts, they can BOOST parts of your immune system...</build-intensity> [pause] <whisper>and even... dull pain.</whisper>"
+ ],
+ [
+  "c",
+  "Headache? MUTED! Sore throat? MUTED! I was holding this WHOLE place together!",
+  "Cortisol: fast proud bragging, staccato, shouting the second MUTED, swaggering; 5/5",
+  "1.28",
+  "b",
+  "<soft>Headache?</soft> [pause] <loud>MUTED!</loud> [pause] <soft>Sore throat?</soft> [pause] <loud>MUTED!</loud> [breath] <build-intensity>I was holding this WHOLE place together!</build-intensity>"
+ ],
+ [
+  "n",
+  "Then... the stress stops. The hormones... drop. And everything they were muting... gets LOUD!",
+  "slow ominous whisper, each phrase lower, then a sudden shout on LOUD; 1/5 to 5/5",
+  "1.0",
+  "Simran (s)",
+  "[breath] <whisper>Then... the stress stops.</whisper> [pause] <soft>The hormones... drop.</soft> [long-pause] <build-intensity>And everything they were muting...</build-intensity> <loud>gets... LOUD!</loud>"
+ ],
+ [
+  "k",
+  "So I finally relax... and my body sends me the BILL?!",
+  "Kalu: weary disbelief turning into a shouted complaint; 2/5 to 5/5; flopping on the sofa",
+  "1.22",
+  "a",
+  "[sigh] <decrease-intensity>So I finally relax...</decrease-intensity> [pause] and my body sends me the... <loud>BILL?!</loud>"
+ ],
+ [
+  "n",
+  "Honestly? The proof is thin. Busy people may just NOTICE symptoms more... and holiday travel means MORE germs!",
+  "dry honest deadpan, a tiny shrug in the voice, quicker on the germs; 2/5",
+  "1.05",
+  "Simran (s)",
+  "<soft>Honestly?</soft> [pause] <decrease-intensity>The proof is... thin.</decrease-intensity> [breath] Busy people may just <emphasis>NOTICE</emphasis> symptoms more... [pause] <build-intensity>and holiday travel means MORE germs!</build-intensity>"
+ ],
+ [
+  "c",
+  "Want my advice? Don't CRASH-LAND! Slow down... a few days early. Sleep! Walk! WASH. YOUR. HANDS!",
+  "Cortisol: brisk warm coach, counting on fingers, punchy short commands; 4/5",
+  "1.18",
+  "c",
+  "<soft>Want my advice?</soft> [pause] <loud>Don't CRASH-LAND!</loud> [breath] Slow down... a few days EARLY. [pause] <emphasis>Sleep!</emphasis> [pause] <emphasis>Walk!</emphasis> [pause] <loud>WASH. YOUR. HANDS!</loud>"
+ ],
+ [
+  "k",
+  "Fine! Starting TODAY... I'm in TRAINING! To do absolutely... nothing.",
+  "Kalu payoff: determined athlete swagger building up, then a lazy deadpan drop on NOTHING; 4/5 to 1/5",
+  "1.02",
+  "b",
+  "<emphasis>Fine!</emphasis> [pause] <build-intensity>Starting TODAY... I'm in TRAINING!</build-intensity> [pause] <decrease-intensity>To do absolutely... nothing.</decrease-intensity>"
+ ]
+]
