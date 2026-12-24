@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-24", "account": "FunWithKen YouTube", "type": "Type 1 funny knowledge (lane B taboo-but-normal, mild, non-explicit; seasonal: Christmas Eve)",
+ "title": "Why So Many Birthdays Are in September",
+ "family": "B clean kinetic board (explain.js CLEAN, dark boards with tints) + own personified calendar pages (September, December); not in last 3 (A, E, H)",
+ "lane": "B taboo-but-normal (conception timing), framed as statistics",
+ "hook": {"used": "HOOK-BANK #4 'Here's the hard truth' (last 3 FunWithKen: #10, #6, #9)", "text": "Here's the hard truth... if you were born in September... your parents? Had a VERY merry Christmas!", "score": 4.8,
+  "candidates": [
+   ["Here's the hard truth... born in September? Your parents had a VERY merry Christmas.", 4.8],
+   ["I just realized something: the most common birthday is nine months after Christmas.", 4.4],
+   ["Your birthday was probably decided... at a Christmas party.", 4.3],
+   ["Nobody talks about this: nine of the top ten birthdays are in September.", 4.2],
+   ["Christmas is one of the RAREST birthdays... but it makes the most common ones.", 4.4],
+   ["Have you ever noticed how many of your friends are born in September?", 4.0],
+   ["You're not gonna like this... count back nine months from your birthday.", 4.1],
+   ["You might disagree, but September babies are Christmas presents.", 3.9]]},
+ "facts": [
+  {"claim": "Sept 9 is the most common US birthday (births 1994-2014, NCHS + SSA via FiveThirtyEight / Matt Stiles); 9 of the top 10 days fall Sept 9-20", "source": "https://time.com/4933041/most-popular-common-birthday-september"},
+  {"claim": "Top-10 order (Sept 9,19,12,17,10,20, July 7, Sept 15,16,18); ~38 weeks from conception: Sept 9 <- Dec 17; scheduled inductions and C-sections avoided on holidays; short days / hormone hypotheses", "source": "https://www.popsci.com/science/why-september-9-most-common-birthday/"},
+  {"claim": "Dec 25 and Jan 1 the least popular US birthdays (July 4 also very uncommon); parents/doctors schedule around holidays", "source": "https://time.com/4933041/most-popular-common-birthday-september"},
+  {"claim": "Scientific Reports study (Indiana University + Instituto Gulbenkian): Google Trends 2004-2014 and Twitter, nearly 130 countries; interest in sex peaks around Christmas (Eid in Muslim-majority countries); correlates with births nine months later; cause unclear", "source": "https://time.com/5077370/sex-holidays-fertility/"},
+  {"claim": "England & Wales: Sept 26 most common (39 weeks 2 days after Christmas); bank holidays -> planned births rescheduled", "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/articles/howpopularisyourbirthday/2015-12-18"}],
+ "notes": "Search/birth chart in the globe beat is schematic and labelled SCHEMATIC. 'Rarest birthdays' list excludes leap day (shown on screen).",
+ "research": "WebSearch + web-fetch (4 pages opened); scrapecreators skipped (empty lists on recent runs)",
+ "voices": "AI Awaaz v3 Expressive: narrator Aditya (AIA-G79X-XHV4-G6HW), September = Ishita (AIA-X8RJ-ARWA-XJF2); Kunal, Yash, Chirag tested as narrator (flat)"
+}
