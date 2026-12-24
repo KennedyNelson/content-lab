@@ -1,0 +1,14 @@
+{
+ "title": "Earthrise was off schedule",
+ "lane": "HISTORY / SPACE anniversary (Apollo 8, Christmas Eve 1968, 58 years ago today); everyday mystery yesterday; RAGE BAIT no",
+ "language": "English voice, English captions (yesterday Hindi)",
+ "hook": "HOOK-BANK #1 'Nobody talks about this' (hushed secret, then shouted reveal); 0.745 s real silence after (silencedetect -42 dB)",
+ "hook_candidates": ["Nobody talks about this: one of the most famous photos ever was NOT on the schedule (chosen)", "Have you ever noticed the most famous Earth photo was taken from the Moon?", "You're not gonna like this: NASA told them not to take it", "I just realized something about Christmas Eve 1968", "Here's the hard truth: nobody planned the Earthrise photo"],
+ "facts": [
+  {"claim": "Apollo 8, 24 Dec 1968; Bill Anders' task was to take photos of the Moon's surface; crew circled the Moon looking for potential landing sites.", "sources": ["https://weather.com/science/space/news/2018-12-23-apollo-8-earthrise-photo-anniversary"]},
+  {"claim": "Anders exclaimed 'Oh my God, look at that picture over there! It's the Earth coming up.' Borman: 'Hey, don't take that, it's not scheduled.' Mission parameters included nothing about photographing the Earth. Photo made by Anders.", "sources": ["https://weather.com/science/space/news/2018-12-23-apollo-8-earthrise-photo-anniversary", "https://www.popsci.com/science/apollo-8-christmas-eve-broadcast/", "https://www.history.com/articles/remembering-the-apollo-8-christmas-eve-broadcast"]},
+  {"claim": "58 years ago today = 2026 - 1968 (own arithmetic).", "sources": []}
+ ],
+ "dropped_unverified": ["~1 billion viewers of the Christmas Eve broadcast (TV Guide estimate, method unknown; line cut for length)", "Earth-Moon distance, orbit number, colour-film details, Anders 'discovered the Earth' quote: not found in fetched sources, not used"],
+ "note": "Borman's line is dramatised in the reel as 'Hey, hey, hey! Don't take that! It's not scheduled.' (source wording: 'Hey, don't take that, it's not scheduled.')"
+}

@@ -1,0 +1,38 @@
+[
+ [
+  "n",
+  "[breath] <soft>Nobody talks about this...</soft> [pause] <emphasis>One of the most famous photos ever taken</emphasis>... <loud>was NOT on the schedule!</loud>",
+  "HOOK #1: hushed secret then a shouted reveal (4/5); speed 1.0",
+  1.0
+ ],
+ [
+  "n",
+  "[breath] <soft>Christmas Eve, nineteen sixty-eight.</soft> <build-intensity>Apollo 8 is circling the Moon... and Bill Anders has ONE job:</build-intensity> <loud>photograph the Moon!</loud>",
+  "scene-setting, curious then firm 3/5; 1.15",
+  1.15
+ ],
+ [
+  "n",
+  "[pause] And then... [gasp] <loud>\"Oh my God, look at that picture over there!\"</loud> <whisper>The Earth... rising over the Moon.</whisper>",
+  "gasp, shout, awed whisper 5/5; 1.2",
+  1.2
+ ],
+ [
+  "b",
+  "<loud>Hey! Don't take that!</loud> [pause] <decrease-intensity>It's not... scheduled.</decrease-intensity>",
+  "gruff commander, then dry deadpan 4/5; 1.0",
+  1.0
+ ],
+ [
+  "n",
+  "<build-intensity>Nothing in NASA's plan said to photograph the Earth...</build-intensity> [pause] <loud>so Anders shot it ANYWAY!</loud>",
+  "building then triumphant 4/5; 1.25",
+  1.25
+ ],
+ [
+  "n",
+  "[sigh] <decrease-intensity>They flew all that way to look at the Moon...</decrease-intensity> [pause] <loud>and gave us a picture of HOME.</loud>",
+  "quiet awe then a warm shout, payoff 5/5; 1.0",
+  1.0
+ ]
+]
