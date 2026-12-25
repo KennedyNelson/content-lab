@@ -146,3 +146,12 @@ Outlier multiple = plays / account median of latest 12.
 - _tushtoonz (8,161, median 348,459): 14.0x 4,891,316 8.8 s; 9.1x 3,167,832 13 s; 6.0x 2,105,341 16.5 s (all "Tag a friend" relatable one-beat gags).
 - Formula taken (not scripts): 9 to 18 s, one public humiliation beat in the first second, one-line deadpan punchline, a mock-formal or ritual voice for a relatable embarrassment. Web search for December trends gave only year-in-review pages. Confidence low-medium (36 reels, 3 accounts).
 - Used for the 2026-12-22 Kalu reel "Secret Santa swap": the roast note is read aloud in public in second 1 (public-shaming hook), the punchline is a single murmured line.
+
+## 2026-12-25 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts, latest 12 each; for the Kalu reel, lane d)
+Outlier multiple = plays / account median of latest 12.
+- wag_guy (527,918 followers, median 303,790): 123.2x 37,418,344 "Mummy ki baat to Maan Li" 11.8 s (DhE6rKpoFkv, 12-18); 5.4x 1,635,497 16 s (DhMuh1sC0bh); 3.0x 919,563 "Friend X / Actor tick" 15 s (Dg_yZGqA_L_).
+- kirahy_mation (16,809, median 49,233): 103.8x 5,108,781 "Rojgaar X" 8.9 s (Dd9EF5rp39t); 98.0x 4,826,740 18.3 s (DePGuynJeaU); 34.6x 1,702,636 "Doctor X / Yamraaj tick" 25 s (DhF4t3lRWBe, 12-18).
+- kp_animatess (49,693, median 227,476): 71.8x 16,325,317 "Ek baar fail karwa do bhagwan" 19.1 s (Df2DATLII6-); 23.9x 5,442,338 "Men will be men" 13.2 s (DgAXPbDIxu0); 14.6x 3,325,094 "Bhola Boyfriend" 16.1 s (DgaBwPFI1yj).
+- rcccreator.d: profile unavailable (404) on this pass.
+- Formula taken (not scripts): a big loyal promise ("jaan bhi maang le") met with a tiny shameful ask, one cold turn at the end; a "label X / label Y" swap caption style is common in the top reels. Web search for December trends: only year-in-review memes pages (Hmmm-text relatable clip; "Delhi metro" reel trend). Confidence low-medium (36 reels, 3 accounts).
+- Used for the 2026-12-25 Kalu reel "Jaan de dunga" (Netflix password, Continue Watching shame).

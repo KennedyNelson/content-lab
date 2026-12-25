@@ -1,0 +1,44 @@
+[
+[
+"b",
+"Arre bhai!! Tu bol... jaan bhi maang le?! Hanske de dunga... sachchi!",
+"chest-thumping heroic loyalty, loud, teary, proud, 5/5 (take 1d, gen 1.2)",
+"[breath] <loud>अरे भाई!!</loud> तू बोल... [pause] <emphasis>जान</emphasis> भी माँग ले?! <loud>हँसके</loud> दे दूँगा... <soft>सच्ची!</soft>"
+],
+[
+"k",
+"Pakka?! Sach mein?! Tu kuch bhi de dega bhai?",
+"sweet, shocked, over-eager, voice rising, 4/5 (take 2e, gen 1.15)",
+"[gasp] पक्का?! सच में?! [pause] <build-intensity>तू कुछ भी दे देगा... भाई?</build-intensity>"
+],
+[
+"b",
+"Kuch bhi!! Tu mera bhai hai yaar... sab tera!",
+"loud then breaking, emotional vow, 5/5 (take 3c, gen 1.3)",
+"<loud>कुछ भी!!</loud> [breath] <build-intensity>तू मेरा भाई है यार... सब तेरा!</build-intensity>"
+],
+[
+"k",
+"Bas ek chhoti si cheez... Netflix ka password!",
+"innocent whisper turning into a devilish ask, 4/5 (take 4c, gen 1.05)",
+"[pause] <whisper>बस...</whisper> एक छोटी सी चीज़... <build-intensity>नेटफ्लिक्स... का... पासवर्ड!</build-intensity>"
+],
+[
+"b",
+"Netflix ka?! Arre jaan le le bhai! Par Continue Watching mat dekhna!!",
+"instant sweating panic, voice cracking up to a scream, 5/5 (take 5a, gen 1.3, one continuous take)",
+"[gasp] नेटफ्लिक्स का?! <fast>अरे... <loud>जान ले ले भाई!</loud> पर कंटिन्यू वॉचिंग मत देखना!!</fast>"
+],
+[
+"k",
+"Pe... Peppa Pig? Saat season?! ...Teen baar?",
+"frozen disbelief, tiny voice, then a cracked shout, then a whisper, 4/5 (take 6b, gen 1.05)",
+"[long-pause] <soft>पे... पेप्पा पिग?</soft> <emphasis>सात</emphasis> सीज़न?! [pause] <whisper>...तीन बार?</whisper>"
+],
+[
+"b",
+"Daddy Pig! Wo mujhe samajhta hai bhai... sirf wahi samajhta hai.",
+"broken, loud sob then a quiet crumble, 5/5 (take 7f, gen 1.1)",
+"[breath] <loud>डैडी पिग!</loud> [pause] वो मुझे... <emphasis>समझता</emphasis> है, भाई... <decrease-intensity>सिर्फ़ वही... समझता है।</decrease-intensity>"
+]
+]
