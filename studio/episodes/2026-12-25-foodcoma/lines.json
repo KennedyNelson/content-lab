@@ -1,0 +1,68 @@
+[
+ [
+  "n",
+  "[breath] <slow><emphasis>कड़वा सच</emphasis> ये है...</slow> [pause] क्रिसमस के खाने के बाद जो नींद आती है... <loud>वो टर्की की वजह से नहीं आती!</loud>",
+  "HOOK #4: firm, grounded, slow, then a loud reveal (4/5); take l1a of 2 (Aditya 1.0, atempo 1.15)",
+  1.0
+ ],
+ [
+  "n",
+  "[gasp] <loud>क्या?!</loud> [pause] हाँ! <whisper>असली मुजरिम...</whisper> [breath] <loud>तेरे दिमाग़ के अंदर बैठा है!</loud> [pause] <soft>एक नन्हा... चौकीदार.</soft>",
+  "reframe: shout, whisper, shout, soft (4/5); l2b of 2 (1.2)",
+  1.2
+ ],
+ [
+  "g",
+  "[breath] <loud>अरे! मैं चौकीदार हूँ!</loud> तेरे दिमाग़ का! <build-intensity>जगाए रखना... मेरा काम है...</build-intensity> [sigh] <whisper>पर आज... आँखें भारी हैं...</whisper>",
+  "Guard proud then drooping (4/5); l3b of 2 (Nikhil 1.1)",
+  1.1
+ ],
+ [
+  "n",
+  "[breath] <whisper>मिथक... एक...</whisper> [pause] <loud>टर्की!</loud> [pause] ट्रिप्टोफ़ैन? <soft>हाँ, है...</soft> [breath] <loud>पर बाक़ी माँस में भी उतना ही है!!</loud>",
+  "myth bust, whisper then shout (4/5); l4b of 2 (1.25)",
+  1.25
+ ],
+ [
+  "n",
+  "[breath] <whisper>मिथक दो...</whisper> [pause] <loud>सारा ख़ून पेट में चला जाता है?!</loud> [pause] <soft>तो दिमाग़... भूखा?</soft> [gasp] <loud>नहीं नहीं नहीं! दिमाग़ का ख़ून नहीं घटता!!</loud>",
+  "myth 2, rising disbelief then firm denial (5/5); l5b of 2 (1.25)",
+  1.25
+ ],
+ [
+  "n",
+  "[breath] <whisper>असली वजह...</whisper> [pause] <loud>भारी खाना!</loud> चावल... मिठाई... [pause] <build-intensity>शक्कर चढ़ती है... और चढ़ती है... और चढ़ती है...</build-intensity> <loud>इंसुलिन की बाढ़!!</loud>",
+  "real cause, building to a shout (4/5); l6b of 2 (1.12)",
+  1.12
+ ],
+ [
+  "g",
+  "[gasp] <loud>नहीं! नहीं! ये मीठा... मुझे बंद कर रहा है!</loud> <whisper>सब... धुँधला...</whisper> [pause] <loud>मुझे जगाओ!</loud>",
+  "Guard panic, fading, last shout (5/5); l7b of 2 (Nikhil 1.28)",
+  1.28
+ ],
+ [
+  "n",
+  "[breath] <whisper>लैब में...</whisper> [pause] <loud>शक्कर चौकीदार की कोशिकाओं को चुप करा देती है!!</loud> [long-pause] <soft>चूहों में पक्का...</soft> [breath] <decrease-intensity>इंसानों में... जाँच जारी है.</decrease-intensity>",
+  "wow then honest caveat, deadpan drop (4/5); l8b of 2 (1.0)",
+  1.0
+ ],
+ [
+  "n",
+  "[gasp] <loud>ऊपर से!</loud> दोपहर में शरीर की घड़ी भी... <soft>ढीली पड़ती है...</soft> [pause] <build-intensity>और नींद सबसे भारी...</build-intensity> <loud>खाने के एक से दो घंटे बाद!!</loud>",
+  "bonus fact, build to a shout (4/5); l9b of 2 (1.2)",
+  1.2
+ ],
+ [
+  "n",
+  "[gasp] <loud>तरकीब सुन!</loud> [pause] <whisper>थाली... छोटी...</whisper> [breath] <loud>और खाते ही सोफ़े पर मत गिर!!</loud> [pause] <soft>उठ... धीरे... धीरे... टहल.</soft>",
+  "the fix, shout/whisper/shout/soft (4/5); l10c of 4 (1.28)",
+  1.28
+ ],
+ [
+  "g",
+  "[sigh] <soft>तू आलसी नहीं है...</soft> [pause] <loud>बस तेरा चौकीदार... सो गया!</loud>",
+  "PAYOFF: soft consolation then loud punchline (4/5); l11a of 2 (Nikhil 1.0)",
+  1.0
+ ]
+]

@@ -1,0 +1,30 @@
+{
+ "topic": "Why a big meal makes you sleepy (food coma); Christmas lunch angle",
+ "lane": "Everyday mystery (clean family, body/brain)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #4 Here's the hard truth (firm, grounded, slow then loud reveal)",
+ "hook_candidates": [
+  "#4 कड़वा सच ये है... टर्की की वजह से नहीं (chosen)",
+  "#10 क्या तूने कभी ध्यान दिया... (used 12-23)",
+  "#9 तुझे ये पसंद नहीं आएगा...",
+  "#1 इस बारे में कोई बात नहीं करता (used 12-24)",
+  "#6 शायद तू सहमत न हो..."
+ ],
+ "facts": [
+  "Turkey has tryptophan comparable to other meats; tryptophan alone works on an empty stomach, a meal has lots of other protein (Sci American/PBS Markel).",
+  "Blood flow to the brain does not drop after a meal; the blood-diverted-to-gut idea is a myth (SciAm/PBS; Cleveland Clinic: 'now they know this isn't accurate'; Sleep Foundation: 'scientific evidence has debunked this myth'). ScienceABC still repeats it, one source disagrees.",
+  "Carb-heavy meals spike blood sugar and insulin (JSTOR Daily; SciAm: insulin pulls other amino acids into muscle, more tryptophan reaches the brain -> serotonin -> melatonin).",
+  "Glucose inhibits orexin (wake-promoting) neurons in vitro (The Scientist; Live Science/Burdakov, Neuron). Mouse study (Varin et al, J Neurosci 2015): glucose activates sleep-promoting VLPO neurons, mice slept sooner and longer. NOT shown in humans -> reel says 'lab cells and mice yes, humans still studied'. Guard = personified simplification of wake-promoting orexin neurons.",
+  "Early-afternoon body-clock dip contributes (Cleveland Clinic, Sleep Foundation). Sleepiness usually peaks 1 to 2 hours after eating (Cleveland Clinic).",
+  "Tips: smaller balanced meals, 10-30 minute walk after eating, limit alcohol at lunch (Cleveland Clinic); lighter meal = less sleepiness (Sleep Foundation). Reel says: small plate, short walk."
+ ],
+ "sources": [
+  "https://www.scientificamerican.com/article/eating-turkey-sleepy-thanksgiving/",
+  "https://www.the-scientist.com/sweet-and-low-34750",
+  "https://my.clevelandclinic.org/health/symptoms/food-coma",
+  "https://www.sleepfoundation.org/physical-health/why-do-i-get-sleepy-after-eating",
+  "https://www.livescience.com/10503-siesta-science-lunch-sleepy.html",
+  "https://daily.jstor.org/eating-food-make-sleepy",
+  "https://www.scienceabc.com/nature/why-do-we-feel-sleepy-after-a-heavy-meal.html"
+ ]
+}
