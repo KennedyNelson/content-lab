@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-25",
+  "channel": "FunWithKen YouTube",
+  "type": "Type 4 emotional (real history, Christmas Day)",
+  "lane": "A wow fact (history) / emotional",
+  "family": "C hand-drawn: charcoal sketchbook (not in the last 3: B, H, E)",
+  "title": "The Night Enemies Sang Together",
+  "hook_bank": "#1 Nobody talks about this (last used 2026-12-20; last three #6, #9, #4)",
+  "hook_candidates": [
+    ["Nobody talks about this... Christmas Eve, 1914. World War One. And enemy soldiers climbed OUT of their trenches... to shake hands!", 4.7, "chosen: shock 5, curiosity 5, relatability 4, truth 5"],
+    ["About 100,000 soldiers just... stopped a world war. For Christmas.", 4.5, "number is an estimate (TIME); History says unknowable"],
+    ["In 1914, two armies trying to kill each other spent Christmas swapping cigarettes.", 4.4, ""],
+    ["I just realized something... the most famous Christmas party in history happened in a war zone.", 4.2, "#7 used 2026-12-18"],
+    ["What would you do if your enemy sang you a Christmas carol?", 4.1, ""],
+    ["Have you ever noticed that nobody fights on Christmas?... In 1914 they actually stopped.", 3.8, "#10 used 2026-12-21; false premise"],
+    ["The generals were furious: their soldiers made friends with the enemy.", 4.0, "spoils the turn"],
+    ["Enemies. Football. No man's land. Christmas 1914.", 3.6, "no curiosity gap"]
+  ],
+  "facts": [
+    ["Late on Christmas Eve 1914 British troops heard German carols and saw lanterns/small fir trees along the German trenches", "IWM; History.com (candles on trees)"],
+    ["War began August 1914, so the truce came about five months in (own arithmetic; History.com says 'six months', not used)", "dates"],
+    ["Germans in places held up signs reading 'You no shoot, we no shoot' and called 'Merry Christmas'", "TIME"],
+    ["A British sergeant called back 'You come half-way. I come half-way' (Bairnsfather's account)", "History.com"],
+    ["They exchanged cigarettes, buttons, food and hats; a haircut was traded for cigarettes", "TIME, NPR, IWM; History.com (barbershop)"],
+    ["Informal kick-abouts happened; organised matches don't stand up in the documentation", "IWM, History.com; NPR quoting Alan Wakefield (IWM)"],
+    ["Both sides buried their dead during the truce", "TIME, IWM, NPR"],
+    ["About 100,000 took part (estimate; shown on screen with ~ and 'estimate'; History says the number cannot be known)", "TIME"],
+    ["Commanders ordered it must not happen again; orders reinforced in 1915", "History.com, NPR"],
+    ["The war went on until November 1918, almost four more years (armistice 11 Nov 1918, general knowledge)", "History.com 'four more years'"],
+    ["Dramatised: Tommy/Fritz are composite characters; 'singing the same song' = Stille Nacht/Silent Night sung in both languages", "NPR (Stille Nacht)"]
+  ],
+  "sources": [
+    "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+    "https://www.history.com/articles/christmas-truce-1914-world-war-i-soldier-accounts",
+    "https://time.com/3643889/christmas-truce-1914/",
+    "https://www.npr.org/sections/parallels/2014/12/25/370381693/a-century-ago-when-the-guns-fell-silent-on-christmas"
+  ],
+  "voices": {"n": "Vikram AIA-TER5-B6MH-9EVC (narrator, first FunWithKen narrator use)", "t": "Aarav AIA-VFDS-54YX-9EY2 (Tommy)", "f": "Kabir AIA-YHF7-AEXS-3N44 (Fritz)"},
+  "effects": ["boiling charcoal lines (6 fps)", "draw-on line art (timelines, crosses, halfway mark)", "slow push-ins and pans", "torn-paper wipe transitions", "candle glow halos + warm light leak", "count-up 0->100,000 with dot field", "NEVER AGAIN stamp", "desaturation for the burial beat", "falling snow", "paper grain flicker"]
+}
