@@ -1,0 +1,44 @@
+[
+[
+"k",
+"Abe Battery!! Mere do hazaar rupaye kab de raha hai?!",
+"furious demand, voice rising to a bark, 5/5 (take 1b, gen 1.2, Naksh)",
+"[gasp] <loud>अबे बैटरी!!</loud> [pause] मेरे... <whisper>दो हज़ार</whisper> रुपये... <loud><build-intensity>कब दे रहा है तू?!</build-intensity></loud>"
+],
+[
+"b",
+"Arre bhai kal! Pakka kal! Subah tak, sachchi!",
+"fake sweet, cocky promise, voice cracking up loud, 4/5 (take 2c, gen 1.2, Veer)",
+"[sigh] <soft>अरे भाई...</soft> कल! <emphasis>पक्का</emphasis> कल! [pause] <loud>सुबह तक, सच्ची!</loud>"
+],
+[
+"k",
+"Hmm, tera phone... pachaas pe aa gaya? Achha.",
+"dry deadpan, quiet, one raised word, 3/5 (take 3b, gen 1.05, Naksh)",
+"[long-pause] हम्म... <soft>तेरा फ़ोन...</soft> [pause] <loud>पचास</loud> पे आ गया? <decrease-intensity>...अच्छा।</decrease-intensity>"
+],
+[
+"b",
+"Arre wo UPI atka hai na... Salary kal aa rahi hai yaar! Kasam se?!",
+"panic spiral, scream to a soft stammer to a shout, 5/5 (take 4h, gen 1.15, Veer)",
+"[gasp] <loud>अरे वो!!</loud> [pause] यूपीआई... <soft>अटका है ना...</soft> [pause] <loud>सैलरी कल आ रही है यार!!</loud> <emphasis>कसम से?!</emphasis>"
+],
+[
+"k",
+"Ek aakhri sawal... main tera sabse achha dost hoon na?",
+"soft murmur then a rising sincere question, 3/5 (take 5d, gen 0.97, Naksh)",
+"<soft>एक...</soft> आख़िरी सवाल... [long-pause] <loud>मैं...</loud> <build-intensity>तेरा... सबसे अच्छा दोस्त हूँ ना?</build-intensity>"
+],
+[
+"b",
+"Haan bhai... tu mera sabse achha dost hai! Sachchi...",
+"tearful sincere, loud sob to a whisper, 4/5 (take 6c, gen 1.05, Veer)",
+"[breath] <soft>हाँ भाई...</soft> [sigh] तू... <loud>मेरा सबसे अच्छा दोस्त है!</loud> [pause] <whisper>सच्ची...</whisper>"
+],
+[
+"b",
+"...Aur paise? Main kal dunga! Pakka...",
+"tiny sheepish habit-lie, swelling then caught, 3/5 (take 7b, gen 1.0, Veer)",
+"[long-pause] <soft>...और पैसे?</soft> [pause] <build-intensity>मैं... कल... <loud>दूँगा!</loud></build-intensity> पक्का..."
+]
+]
