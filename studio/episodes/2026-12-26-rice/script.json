@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-26", "account": "FunWithKen YouTube", "type": "Type 3 mild dark comedy with real facts", "lane": "C everyday mystery / A wow fact (post-Christmas leftovers)",
+ "title": "Reheating Rice Won't Save You",
+ "family": "D toy & retro: styles-pack PIXEL ART, new world (midnight kitchen, pot hot tub, microscope board, 2 AM bedroom, frosty fridge)",
+ "voices": {"narrator": "Ishita AIA-X8RJ-ARWA-XJF2 (v3)", "spore": "Chirag AIA-QZCE-V38V-6N5X (v3)"},
+ "hook": {"chosen": "HOOK-BANK #3 'Let me save you some time... Microwaving last night's rice? Does NOT make it SAFE!' (brisk, then lowered, slam on NOT)", "score": 4.7,
+  "candidates": [["#3 Let me save you some time... microwaving last night's rice does NOT make it safe", 4.7], ["Reheating your rice won't save you: the poison survives 121 degrees", 4.6], ["#9 You're not gonna like this... last night's rice can make you sick", 4.5], ["#2 I wish somebody told me this before I ate last night's rice", 4.4], ["#1 Nobody talks about this: fried rice syndrome", 4.3], ["Is your leftover rice trying to poison you?", 4.2], ["What nobody tells you about your microwave", 3.9], ["#10 Have you ever noticed leftover rice smells different?", 3.8]]},
+ "facts": [
+  ["Bacillus cereus spores are on raw rice and survive cooking", "FSS; MPI ('spores survive in both dried raw rice and cooked rice'); HealthyWA"],
+  ["Rice left between 5 and 60 C: spores germinate, grow and make a toxin", "HealthyWA; FSS"],
+  ["The vomiting toxin is heat-stable to 121 C and needs more than 80 min at 121 C; steaming hot is not enough; reheating does not destroy it", "UF/IFAS FS269 (Rajkovic 2014); MPI; HealthyWA"],
+  ["Illness 1 to 6 hours after eating: nausea, vomiting; most recover within 6 to 24 hours", "MPI; UF/IFAS"],
+  ["Name 'fried rice syndrome' (emetic form linked to improperly refrigerated starch dishes such as fried rice)", "UF/IFAS FS269; widely used term"],
+  ["Advice: cool ideally within 1 hour, fridge (below 5 C), eat within 24 hours, reheat only once, steaming hot all the way through", "FSS; HealthyWA (fridge below 5 C). MPI says within 2 days: the reel follows the stricter FSS line"]
+ ],
+ "sources": ["https://www.foodstandards.gov.scot/consumer-advice/food-safety/food-safety-in-the-kitchen/food-storage", "https://www.healthywa.wa.gov.au/Articles/S_T/Safe-cooling-of-cooked-rice", "https://www.mpi.govt.nz/food-safety-home/food-poisoning-symptoms-causes/bacillus-cereus-bacteria-rice-starchy-food", "https://ask.ifas.ufl.edu/publication/FS269"],
+ "notes": "The Spore's 'can't grow' in the fridge is the character's joke; on screen only 'FRIDGE <5 C'. No doubling-time number shown (not sourced). The Spore is a cartoon simplification (spores germinate into bacteria that make the toxin)."
+}
