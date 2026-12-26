@@ -155,3 +155,11 @@ Outlier multiple = plays / account median of latest 12.
 - rcccreator.d: profile unavailable (404) on this pass.
 - Formula taken (not scripts): a big loyal promise ("jaan bhi maang le") met with a tiny shameful ask, one cold turn at the end; a "label X / label Y" swap caption style is common in the top reels. Web search for December trends: only year-in-review memes pages (Hmmm-text relatable clip; "Delhi metro" reel trend). Confidence low-medium (36 reels, 3 accounts).
 - Used for the 2026-12-25 Kalu reel "Jaan de dunga" (Netflix password, Continue Watching shame).
+
+## 2026-12-26 browserless quick pass (Composio scrapecreators; FOLLOW-LIST accounts; for the Kalu reel, lane c)
+LIMITATION: the saved tool output kept only 2 posts per account, so the 12-post median and exact outlier multiples could NOT be computed this run (plays below are absolute, confidence low). No transcripts read.
+- local__guyy (197,780 followers): 3,019,487 plays on a reel posted 2026-12-25 (DhXyChSBvL9); a reel posted a few hours earlier on 12-26 had 889 plays (too new to read).
+- zackvdesi (2,260 followers): 4,057,610 plays (DgHTypyzkJr, 2026-11-24), 1,603,076 (De-19iyz2ff, 2026-10-27): a 2K account getting millions, so format beats follower count.
+- nikhiltoonz (3,971 followers): 5,301,211 plays (Dew2q8IBF1C, 2026-10-21), 1,449,816 (DfhoMnMhM6D, 2026-11-09): same pattern (earlier pass: 190x and 52x).
+- Formula taken (not scripts): tiny accounts with one-beat flat-2D relatable gags beat big ones; keep one clear everyday situation, one rule, one cold last beat. Web search for December trends: again only year-in-review pages (buzzincontent "10 Instagram trends 2026", filmibeat year-ender, aajtak). Confidence low (6 reels, 3 accounts).
+- Used for the 2026-12-26 Kalu reel "Jhooth pe battery" (invented rule: every lie drains your phone; owed Rs 2,000).
