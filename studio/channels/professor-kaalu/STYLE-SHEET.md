@@ -142,3 +142,9 @@ See REFERENCES-2.md and EVERYDAY-MYSTERIES.md. Reaction stamps (max 2, meaningfu
 ## Learned 2026-12-21 (cold-weather bathroom reel)
 - Full-body presenters in a room scene: put captions high (y about 595, under the headline); y 1190 lands on the faces.
 - Avoid any hands-low "desperate" pose for bathroom topics; use raised or folded arms.
+
+## Learned 2026-12-26 (21-day habit reel)
+- Before scripting, grep studio/PUBLISHED.md for the topic's key facts and hook, not only the last two days: the first pick (office AC / thermostat formula) had already run on 2026-12-10 and cost a full voice round.
+- Short banter explainer layout that worked in 22 s: dark calendar hook board, room scene for the argument, lavender/warm lab board with dot field + 0-254 ruler + number bubbles, mint tracker board for the payoff (ep-habit.js is a good template: Kalu and Battery as bottom-third presenters).
+- AI Awaaz v3 en-IN: shouted second halves ("But miss one day? Doesn't matter!") and stacked <loud> beat <whisper>/<soft> for the pitch gate; the flat takes were the ones with long soft lines.
+
