@@ -1,0 +1,28 @@
+{
+ "topic": "Hangover is not just dehydration (New Year's Eve week)",
+ "lane": "EVERYDAY MYSTERY (adult-leaning, alcohol, clinical wording)",
+ "facts": [
+  {
+   "claim": "Hangover causes include mild dehydration, inflammation, disrupted sleep (falls asleep faster but fragmented, wakes earlier), stomach irritation, acetaldehyde, mini-withdrawal",
+   "source": "NIAAA Hangovers fact sheet (updated March 2021) https://pubs.niaaa.nih.gov/publications/hangoversfactsheet/hangover_fact_sheet.pdf"
+  },
+  {
+   "claim": "Hangover symptoms peak when blood alcohol returns to about zero; can last 24 h or longer",
+   "source": "NIAAA fact sheet (same)"
+  },
+  {
+   "claim": "No remedy is scientifically proven (coffee, shower, hair of the dog do not cure; time)",
+   "source": "NIAAA fact sheet; Science Focus 2020 https://www.sciencefocus.com/the-human-body/a-scientists-guide-to-life-how-to-survive-a-hangover/"
+  },
+  {
+   "claim": "Hangover severity correlates with inflammatory markers IL-6, TNF-alpha, CRP (small studies); acetaldehyde did NOT correlate with severity there, so the reel does not name acetaldehyde as the cause",
+   "source": "van de Loo et al. 2020, J Clin Med 9(7):2081, PMC7408936 https://pmc.ncbi.nlm.nih.gov/articles/PMC7408936/"
+  },
+  {
+   "claim": "Water: only claimed to fix thirst, not the hangover (NIAAA lists no proven cure; Science Focus: water aids dehydration, 'more than just dehydration'). The 2024 water-vs-hangover study (PMID 39069212) could not be opened, so it is not cited",
+   "source": "NIAAA; Science Focus"
+  }
+ ],
+ "labelled": "On-screen curve is labelled ILLUSTRATION, NOT MEASURED DATA. IL-6/TNF/CRP bar lengths are decorative, only 'severity tracks these markers' is the claim.",
+ "dropped": "hair-of-the-dog myth line cut to stay under 60 s (NIAAA: next-morning drink may prolong the malaise)"
+}

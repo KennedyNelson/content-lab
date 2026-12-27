@@ -1,0 +1,62 @@
+[
+ [
+  "n",
+  "[breath] <soft>काश...</soft> [pause] <slow>किसी ने मुझे ये पहले बताया होता...</slow> [long-pause] <loud>खुमारी!</loud> <whisper>नए साल की...</whisper> <loud>पानी की कमी नहीं है!!</loud>",
+  "HOOK #2: regretful soft, slow, then loud reveal (4/5); l1b of 2 (Vikram gen 1.0, atempo 1.15)",
+  1.0
+ ],
+ [
+  "n",
+  "[gasp] <loud>क्या?!</loud> [pause] हाँ! [breath] <whisper>असली खेल...</whisper> तेरे शरीर के अंदर चल रहा है! <build-intensity>एक रात की... पूरी जंग!</build-intensity>",
+  "reframe: shout, whisper, build (4/5); l2a of 3 (1.2)",
+  1.2
+ ],
+ [
+  "g",
+  "[breath] <loud>अरे! मैं जिगर हूँ! तेरा जिगर!</loud> रात भर... <build-intensity>शराब छानता रहा... छानता रहा...</build-intensity> [sigh] <whisper>अब... थक गया हूँ...</whisper>",
+  "Liver Jigar proud then exhausted (4/5); l3a (Yash 1.1)",
+  1.1
+ ],
+ [
+  "n",
+  "[gasp] <whisper>मिथक... एक...</whisper> [pause] <loud>पानी?!</loud> <loud>पानी पी लो... खुमारी ग़ायब?!</loud> [sigh] <soft>नहीं... यार...</soft> [breath] पानी तो... <soft>बस प्यास बुझाता है.</soft> <loud>खुमारी नहीं!!</loud>",
+  "myth 1 bust (5/5); l4b of 2 (1.25)",
+  1.25
+ ],
+ [
+  "n",
+  "[breath] <whisper>असली वजह... नंबर एक...</whisper> [long-pause] <loud>सूजन!!</loud> [gasp] ओहो! शराब... <whisper>शरीर में... आग लगाती है...</whisper> [pause] <build-intensity>रोग-रक्षा तंत्र... घबराकर... अलार्म बजाता है...</build-intensity> <loud>और सब कुछ दुखता है!!</loud>",
+  "cause 1 inflammation, whisper to shout (5/5); l5b of 2 (1.2)",
+  1.2
+ ],
+ [
+  "g",
+  "[gasp] <loud>अलार्म! अलार्म!! अलार्म!!!</loud> [breath] <whisper>सिर...</whisper> <loud>पेट!</loud> <whisper>सब... सूजा है...</whisper> [sigh] <soft>कोई... बुझाओ...</soft> <loud>अरे कोई तो बुझाओ!!</loud>",
+  "Jigar panics (5/5); l6b of 2 (1.28)",
+  1.28
+ ],
+ [
+  "n",
+  "[breath] <whisper>वजह नंबर दो...</whisper> [pause] <soft>नींद.</soft> शराब से नींद... जल्दी आती है... [pause] <loud>पर टुकड़े-टुकड़े टूटती है!</loud> <decrease-intensity>और सुबह जल्दी खुल जाती है.</decrease-intensity>",
+  "cause 2 sleep, deadpan drop (4/5); l7a (1.1)",
+  1.1
+ ],
+ [
+  "n",
+  "[gasp] <loud>अब सबसे बड़ा झटका!</loud> [long-pause] <whisper>खुमारी तब सबसे ज़्यादा होती है...</whisper> [pause] <build-intensity>जब शराब तेरे ख़ून में... लगभग ख़त्म हो चुकी होती है!!</build-intensity>",
+  "THE WOW twist, slow build (5/5); l8a (1.0)",
+  1.0
+ ],
+ [
+  "n",
+  "[breath] <loud>तो इलाज?</loud> [pause] <whisper>साबित इलाज... कोई नहीं...</whisper> बस समय! <soft>पानी... नींद... हल्का खाना...</soft> [pause] <loud>और सबसे अच्छा बचाव? कम पीना!!</loud>",
+  "the honest fix (4/5); l10a of 2 (1.2)",
+  1.2
+ ],
+ [
+  "n",
+  "[sigh] <soft>सुनो...</soft> [pause] <loud>सिरदर्द?!</loud> [breath] <whisper>वो बीमारी... नहीं है...</whisper> [long-pause] <loud>रात की दावत का... बिल है!!</loud>",
+  "PAYOFF: soft, shout, whisper, big punchline (5/5); l11e of 5 (Vikram 1.1; Yash takes were FLAT 2.5-3.6 st)",
+  1.1
+ ]
+]
