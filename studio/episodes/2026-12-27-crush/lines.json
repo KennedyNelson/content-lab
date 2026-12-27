@@ -1,0 +1,90 @@
+[
+ [
+  "n",
+  "I just realized something... having a crush? Makes your brain look like... OCD!",
+  "hushed wide-eyed realisation, slow; stress CRUSH, breath, then a loud stunned OCD; 5/5; HOOK-BANK #7",
+  "1.05",
+  "b",
+  "[breath] <whisper>I just realized something...</whisper> having a <emphasis>CRUSH?</emphasis> [pause] <build-intensity>Makes your brain look like...</build-intensity> <loud>OCD!</loud>"
+ ],
+ [
+  "b",
+  "Excuse me?! I am NOT obsessed! I just check their profile... every ten minutes.",
+  "the Brain: offended gasp and shout, then caught out, sheepish quiet confession; 5/5 to 2/5",
+  "1.28",
+  "a",
+  "[gasp] <loud>Excuse me?!</loud> I am <emphasis>NOT</emphasis> obsessed! [pause] <soft>I just check their profile...</soft> <decrease-intensity>every ten minutes.</decrease-intensity>"
+ ],
+ [
+  "n",
+  "In Italy, scientists found twenty people who had just fallen in love. And they thought about their person... four hours a day!",
+  "brisk storyteller, curious, building to an amazed FOUR HOURS; 4/5",
+  "1.12",
+  "a",
+  "In Italy, scientists found <emphasis>twenty</emphasis> people who had <soft>just fallen in love.</soft> [breath] And they thought about their person... [pause] <build-intensity>four hours</build-intensity> <loud>a DAY!</loud>"
+ ],
+ [
+  "b",
+  "Only four?! Amateurs!",
+  "the Brain: scoffing, proud, loud and quick; 5/5",
+  "1.25",
+  "b",
+  "<emphasis>Only four?!</emphasis> [pause] <loud>AMATEURS!</loud>"
+ ],
+ [
+  "n",
+  "Then they checked their blood. A serotonin carrier had dropped... lower than in normal people. Right down to the level... of people with OCD.",
+  "conspiratorial lab secret, low and slow, then a firm landing on OCD; 4/5",
+  "1.1",
+  "a",
+  "[breath] <soft>Then they checked their blood.</soft> [pause] A serotonin carrier had <emphasis>dropped...</emphasis> lower than in normal people. [pause] <build-intensity>Right down to the level...</build-intensity> <loud>of people with OCD.</loud>"
+ ],
+ [
+  "b",
+  "So THAT'S why! I replayed one little hey... FORTY times!",
+  "the Brain: embarrassed realisation burst, gasp, loud, soft confession, punchy FORTY; 4/5 (boosted: a was FLAT 2.4 st)",
+  "1.05",
+  "b",
+  "[gasp] <loud>So THAT'S why!</loud> [pause] <soft>I replayed one little hey...</soft> [pause] <emphasis>FORTY</emphasis> times!"
+ ],
+ [
+  "n",
+  "And brain scans? New love lights up your reward system... the same one cocaine lights up!",
+  "quick delighted wonder, rising, a big shout on COCAINE; 5/5",
+  "1.15",
+  "a",
+  "<emphasis>And brain scans?</emphasis> [pause] New love lights up your <emphasis>reward system...</emphasis> [breath] <build-intensity>the same one</build-intensity> <loud>COCAINE lights up!</loud>"
+ ],
+ [
+  "b",
+  "Wait... I'm on DRUGS?! Free ones?!",
+  "the Brain: panic gasp then an excited high shout; 5/5",
+  "1.28",
+  "a",
+  "[gasp] <soft>Wait...</soft> [pause] <loud>I'm on DRUGS?!</loud> [pause] <emphasis>Free ones?!</emphasis>"
+ ],
+ [
+  "n",
+  "But here's the twist. When they tested some of them again, a year or more later... the levels? Back to normal.",
+  "slow dramatic reveal, hushed suspense, then a soft gentle landing; 4/5",
+  "1.0",
+  "a",
+  "[breath] <emphasis>But here's the twist.</emphasis> [pause] When they tested some of them again, <soft>a year or more later...</soft> [pause] the levels? [pause] <decrease-intensity>Back to normal.</decrease-intensity>"
+ ],
+ [
+  "b",
+  "Wait... so the magic? It's just... GONE?!",
+  "the Brain: gasp, question lift, small soft pause, heartbroken loud GONE; 4/5 (boosted: a-d FLAT 1.8-3.9 st)",
+  "1.1",
+  "e",
+  "[gasp] <emphasis>Wait...</emphasis> so the magic? [pause] <soft>It's just...</soft> [pause] <loud>GONE?!</loud>"
+ ],
+ [
+  "n",
+  "No. That's when love stops being a drug... and starts being a choice.",
+  "warm tender smile, firm NO, slow; emphasis on CHOICE; 4/5",
+  "1.0",
+  "b",
+  "[breath] <loud>No.</loud> [pause] <soft>That's when love stops being a drug...</soft> [pause] and starts being a <emphasis>choice.</emphasis>"
+ ]
+]
