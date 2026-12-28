@@ -1,0 +1,37 @@
+[
+ [
+  "k",
+  "[breath] <emphasis>Let me save you some time.</emphasis> [pause] This famous puzzle? <loud>Looks impossible.</loud> <soft>It isn't.</soft>",
+  "hook bank #3 brisk friendly confident then a sting; gen 1.05 (take a), take b chosen: soft start, loud IMPOSSIBLE, whispered 'It isn't' gen 1.0"
+ ],
+ [
+  "b",
+  "[breath] <soft>Wait, what?</soft> A hundred prisoners... a hundred boxes... [gasp] <loud>fifty tries each?!</loud> [pause] <loud>And if ONE of us fails... EVERYBODY dies?!</loud>",
+  "disbelief to panic 5/5; gen 1.22; take b (of a, b)"
+ ],
+ [
+  "k",
+  "[breath] Guessing? <emphasis>One chance</emphasis> in more than a thousand billion billion billion. <decrease-intensity>Basically zero.</decrease-intensity>",
+  "deadpan awe, then a drop 3/5; gen 1.12; take a"
+ ],
+ [
+  "b",
+  "[gasp] <loud>So we're ALL DEAD?!</loud> [pause] <soft>I haven't even had lunch...</soft>",
+  "panic then small and sad 4/5; gen 1.15; take c (of a, b, c)"
+ ],
+ [
+  "k",
+  "<whisper>But here's the trick.</whisper> [pause] Open the box with <emphasis>your own number.</emphasis> Inside is another number... <loud>open THAT box!</loud> <build-intensity>Keep following the chain!</build-intensity>",
+  "secret then rising excitement 4/5; gen 1.15; take a (of a, b)"
+ ],
+ [
+  "b",
+  "<loud>Whoa, wait!</loud> [gasp] The chain... [pause] <build-intensity>it ALWAYS comes back</build-intensity> <emphasis>to my own number?!</emphasis>",
+  "aha shock 5/5; gen 1.2; take b (of a, b)"
+ ],
+ [
+  "k",
+  "[breath] <emphasis>Exactly.</emphasis> Everyone lives if no loop is longer than fifty. [pause] <build-intensity>And that happens...</build-intensity> <loud>thirty-one percent of the time!</loud> <soft>From impossible... to nearly one in three.</soft>",
+  "triumphant reveal, soft landing 5/5; gen 1.08; take a (of a, b)"
+ ]
+]

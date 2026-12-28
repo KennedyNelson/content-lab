@@ -1,0 +1,16 @@
+{
+ "topic": "100 prisoners problem (loop strategy)",
+ "lane": "interview puzzle",
+ "language": "English",
+ "hook": "HOOK-BANK #3 Let me save you some time",
+ "facts": [
+  "100 prisoners, 100 boxes, 50 opens each, all must find own number",
+  "random guessing (1/2)^100 ~ 7.9e-31 = about 1 in 1.3e30 (more than a thousand billion billion billion)",
+  "cycle-following strategy wins iff no cycle longer than 50; 1-(H100-H50) ~ 31.18%",
+  "first considered by Gal and Miltersen 2003; optimality Curtin and Warshauer 2006"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/100_prisoners_problem",
+  "https://dev.to/white_oak_intel/the-100-prisoners-problem-permutation-cycles-and-the-31-miracle-39o2 (31.18% figure; its integral line is wrong and not used)"
+ ]
+}
