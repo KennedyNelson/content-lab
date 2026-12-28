@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28", "channel": "FunWithKen YouTube", "type": "Type 2 relatable comedy with real facts", "lane": "C everyday mystery (seasonal: the week between Christmas and New Year)",
+ "title": "Why Nobody Knows What Day It Is This Week",
+ "family": "F comic & illustration: styles-pack Comic Art, NEW Sunday-newspaper-strip look",
+ "hook": {"bank": "#10 Have you ever noticed that...", "line": "Have you ever noticed... that between Christmas and New Year... NOBODY knows what day it is?!", "tonality": "curious whisper, rising, big stress on NOBODY", "score": 4.7,
+  "candidates": [
+   ["Have you ever noticed that between Christmas and New Year NOBODY knows what day it is?", 4.7],
+   ["You're not gonna like this... your brain barely stores Wednesdays.", 4.2],
+   ["Over half of people don't know what day it feels like during a holiday week.", 4.1],
+   ["Here's the hard truth: Tuesday is the day your brain forgets most.", 4.0],
+   ["Nobody talks about this: it takes you twice as long to know it's Wednesday.", 4.3],
+   ["I just realized something... it's been Saturday for five days.", 4.2],
+   ["What day is it? If you hesitated, science has a word for you.", 3.9],
+   ["You might disagree, but this week doesn't actually have days.", 3.8]]},
+ "facts": [
+  {"claim": "Study 1 asked 1,115 people online (May 2009) what day it felt like", "source": "Ellis, Wiseman & Jenkins 2015, PLoS ONE 10(8):e0134555, https://pmc.ncbi.nlm.nih.gov/articles/PMC4544878"},
+  {"claim": "Normal week: on Tuesday 65.6% of responses named a different 'apparent' day than the real one (overall 37.5%)", "source": "same, Study 1"},
+  {"claim": "Bank-holiday week: mismatches rose to 52.2% overall (over half)", "source": "same, Study 1"},
+  {"claim": "Lab: 65 Glasgow students answered 'what day is it today?' twice as fast on Monday (612 ms) and Friday (593 ms) as on Wednesday (1,422 ms)", "source": "same, Study 2"},
+  {"claim": "Fewer associations for Tue/Wed/Thu; Monday associations negative, Friday positive; midweek days are 'sparse and similar' (spoken as 'your brain stores almost nothing': comic shorthand, on screen 'fewest associations')", "source": "same, Study 3 and abstract"},
+  {"claim": "Losing routine cues (9-to-5, alarms) makes time harder to track", "source": "RNZ 20 Dec 2024, Dougal Sutherland and Prof Sarah Cowie, https://www.rnz.co.nz/news/national/537247/how-long-does-it-take-to-lose-track-of-time-on-holidays"},
+  {"claim": "Losing track of the day can be 'a sign of switching off'", "source": "HuffPost UK, Ali Ross (UK Council for Psychotherapy), https://huffingtonpost.co.uk/entry/lose-track-of-time-after-christmas_uk_63ac00bce4b0fe267ca580b9"}
+ ],
+ "not_opened": ["https://findanexpert.unimelb.edu.au/news/36134-what-day-is-it%3F-how-holidays-warp-our-sense-of-time (bot challenge)"],
+ "voices": {"n": "Sneha AIA-H8XS-TPQX-KS5J (first FunWithKen use)", "k": "Kalu = Rudra platform:5322"}
+}
