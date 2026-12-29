@@ -1,0 +1,62 @@
+[
+ [
+  "n",
+  "[breath] <soft>क्या तूने कभी ध्यान दिया...</soft> [pause] <build-intensity>अलार्म बजने से ठीक पहले...</build-intensity> <loud>आँख अपने आप खुल जाती है?!</loud>",
+  "HOOK #10 curious, soft then rising to a loud question (4/5); l1a of 2 (Aarav gen 1.05, atempo 1.12)",
+  1.05
+ ],
+ [
+  "a",
+  "<loud>अरे अरे अरे!</loud> मैं बजने ही वाला था! [gasp] <whisper>सच्ची...</whisper> <loud>तूने मुझे बजने ही नहीं दिया!!</loud> [sigh] <soft>मेरी बेइज़्ज़ती हो गई...</soft>",
+  "Alarm clock indignant then deflated (5/5); l2b of 2 (Naksh 1.3, atempo 1.25)",
+  1.3
+ ],
+ [
+  "n",
+  "<whisper>सुनो...</whisper> [pause] ये इत्तेफ़ाक नहीं है! [gasp] <loud>ये विज्ञान है!!</loud> [breath] <whisper>तेरा शरीर...</whisper> <build-intensity>अलार्म से भी... तेज़... निकला!</build-intensity>",
+  "reframe: whisper, shout, build (4/5); l3b of 3 (1.15, atempo 1.2)",
+  1.15
+ ],
+ [
+  "n",
+  "[breath] सुराग नंबर एक. <slow>सन् उन्नीस सौ निन्यानबे.</slow> वैज्ञानिकों ने <emphasis>पंद्रह</emphasis> लोगों को सुलाया... [pause] <whisper>और रात भर उनका ख़ून जाँचते रहे.</whisper>",
+  "clue 1 documentary then whisper (3/5); l4a (1.12, atempo 1.25)",
+  1.12
+ ],
+ [
+  "n",
+  "एक रात उनसे कहा गया... <soft>सुबह छह बजे उठा दिया जाएगा.</soft> [pause] और फिर? [gasp] <build-intensity>छह बजने से करीब एक घंटा पहले...</build-intensity> <loud>उनके ख़ून में एक हार्मोन चढ़ने लगा!</loud>",
+  "hormone reveal, build to shout (5/5); l5a (1.15, atempo 1.25)",
+  1.15
+ ],
+ [
+  "n",
+  "<loud>अब देखो!!</loud> [gasp] सुराग नंबर दो! <soft>जिन्हें बोला गया था... नौ बजे उठाएँगे...</soft> [pause] और फिर? <loud>अचानक छह बजे जगा दिया!!</loud> [long-pause] <whisper>तैयारी...</whisper> <loud>ज़ीरो!</loud>",
+  "clue 2 twist (5/5); l6d of 5 (1.18, atempo 1.25)",
+  1.18
+ ],
+ [
+  "n",
+  "[gasp] <loud>समझे?!</loud> <whisper>शरीर को पहले से पता था...</whisper> [pause] <build-intensity>उम्मीद ही... असली अलार्म है!</build-intensity> [breath] <loud>कोर्टिसोल! धीरे-धीरे! तुझे जगा दिया!</loud> <soft>कमाल है ना...</soft>",
+  "WOW trick, delight (5/5); l7c of 4 (1.25, atempo 1.25)",
+  1.25
+ ],
+ [
+  "a",
+  "<loud>क्या?!</loud> [pause] मेरी नौकरी?! <whisper>चली गई...</whisper> [sigh] <loud>मैं रात भर जागा था यार!!</loud> <soft>इंतज़ार में...</soft>",
+  "Alarm panics then sulks (5/5); l8b of 2 (Naksh 1.2, atempo 1.3)",
+  1.2
+ ],
+ [
+  "n",
+  "[breath] <soft>पर ईमानदारी से...</soft> [pause] <loud>अध्ययन छोटा था!</loud> [sigh] पंद्रह लोग... <whisper>बस इतने.</whisper> [pause] <soft>वैज्ञानिक कहते हैं... रहस्य अब भी बाक़ी है.</soft>",
+  "honest caveat, sober (3/5); l9c of 3 (1.05, atempo 1.2)",
+  1.05
+ ],
+ [
+  "n",
+  "[gasp] <loud>तो सुनो!!</loud> अलार्म से पहले आँख खुले? [pause] <whisper>ग़ुस्सा मत करना...</whisper> [long-pause] <loud>तेरा शरीर तुझसे भी तेज़ निकला!!</loud> [sigh] <soft>बस... तेरी बात सुन ली थी.</soft>",
+  "payoff warm, whisper then shout then soft (4/5); l10g of 8 (1.08, atempo 1.15)",
+  1.08
+ ]
+]

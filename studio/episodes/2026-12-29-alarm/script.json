@@ -1,0 +1,30 @@
+{
+ "topic": "Why you often wake up just before your alarm",
+ "lane": "EVERYDAY MYSTERY (clean family: sleep/body)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #10 'Have you ever noticed that...' (tone: curious, soft, rising to a loud question)",
+ "facts": [
+  {
+   "claim": "Born et al. 1999 (Nature 397:29-30): the expectation of being woken at a set time is accompanied by a marked rise of the hormone ACTH in the blood about one hour before waking",
+   "source": "https://link.springer.com/article/10.1038/16166"
+  },
+  {
+   "claim": "15 volunteers; told 6 a.m. -> ACTH rose before 6 (starting about 4:30-5 a.m., sources differ); told 9 a.m. but woken unexpectedly at 6 -> no pre-waking rise. NPR and Psychology Today describe the group design differently (same people over three nights vs three groups), so the reel does NOT say 'the same people'",
+   "source": "https://www.npr.org/sections/health-shots/2022/12/26/1139781557/i-usually-wake-up-just-ahead-of-my-alarm-whats-up-with-that ; https://www.psychologytoday.com/us/articles/199905/the-stirring-sound-of-stress"
+  },
+  {
+   "claim": "ACTH signals the adrenal glands to release cortisol, which helps wake you up (HPA axis)",
+   "source": "NPR 2022 (same URL)"
+  },
+  {
+   "claim": "Caveats: small study (15 people); did not measure whether people wake on their own; NPR: evidence 'not exactly overwhelming', Stickgold: 'a true scientific mystery'; Gehrman: worry about being late may contribute",
+   "source": "NPR 2022"
+  },
+  {
+   "claim": "'Your body already knew' is the reel's shorthand for the anticipatory hormone rise (Born calls the system 'plastic' and says the body 'knew' it had to get up)",
+   "source": "NPR 2022"
+  }
+ ],
+ "not_claimed": "The reel does not claim everybody wakes before alarms, nor the suprachiasmatic nucleus (not in the opened sources), nor any tested method to train it.",
+ "hook_candidates_scored_of_8": "chosen #10 (4.7/5) vs #7 'I just realized something' (4.1), #1 'Nobody talks about this' (4.3)"
+}
