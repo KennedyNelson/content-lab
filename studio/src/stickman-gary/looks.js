@@ -29,6 +29,7 @@ export const KALU_LOOKS = [
   { name: 'bun-petrol-shirt-mustard-tie', hair: 'bun', hairFill: '#15110f', body: '#1D5C63', tw: 64, torso: 228, legH: 292, r: 120, shoe: '#7A4B2A' }, // [25] 2026-12-23 YT leisure sickness (office last day -> purple living room; red scarf, red nose; borrows Cortisol's sweatband + whistle)
   { name: 'curly-sunflower-hoodie', hair: 'curly', hairFill: '#15110f', body: '#E0B93B', tw: 66, torso: 226, legH: 290, r: 119, shoe: '#2B3F7A' }, // [26] 2026-12-26 IG habit 66 days (new-year home gym)
   { name: 'mohawk-seafoam-jacket', hair: 'mohawk', hairFill: '#15110f', body: '#3DAA8A', tw: 63, torso: 230, legH: 292, r: 118, shoe: '#F2C230' }, // [27] 2026-12-28 IG 100 prisoners (stone cell)
+  { name: 'buzz-tomato-reindeer-sweater', hair: 'buzz', hairFill: '#15110f', body: '#C8412F', tw: 68, torso: 226, legH: 288, r: 121, shoe: '#7A4B2A' }, // [28] 2026-12-30 YT divorce season (teal dining room at Christmas; cream sweater stripes, yellow paper crown, sits beside Priya)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },

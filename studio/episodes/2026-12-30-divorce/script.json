@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-30", "channel": "FunWithKen YouTube", "type": "Type 3 mild dark comedy with real facts (lane B taboo-but-normal: relationship science, non-explicit; seasonal: end of the holidays)",
+ "title": "Divorce Has a Season (And It's Coming)",
+ "family": "H rigged stickman engine + explain.js CLEAN boards (last H 2026-12-23; last 3 Shorts were A, F, E)",
+ "hook": {"bank": "#9 You're not gonna like this", "tonality": "whispered sinking warning, long pause, loud landing on SEASON", "pause_after_s": 0.54,
+  "candidates": [
+   ["You're not gonna like this... divorce has a season.", 4.8],
+   ["Divorce lawyers' busiest season starts right after Christmas.", 4.3],
+   ["Here's the hard truth: the holidays don't fix couples.", 4.0],
+   ["Nobody talks about this: divorces spike twice a year.", 4.2],
+   ["Have you ever noticed breakups cluster after the holidays?", 3.8],
+   ["Two months a year, divorce filings jump. Guess which.", 4.1],
+   ["Smile at Christmas dinner... and file in March.", 4.4],
+   ["Your Christmas dinner might be a couple's last.", 3.6]]},
+ "facts": [
+  {"claim": "Divorce filings in Washington state 2001-2015 consistently peaked in March and August, the periods after winter and summer holidays", "source": "https://www.washington.edu/news/2016/08/21/is-divorce-seasonal-uw-research-shows-biannual-spike-in-divorce-filings/"},
+  {"claim": "Researchers: Julie Brines and Brian Serafini (University of Washington), presented at the American Sociological Association meeting, Aug 2016", "source": "same"},
+  {"claim": "Holidays are culturally sacred family times when filing for divorce is considered inappropriate, even taboo; troubled couples may see holidays as a time to mend things", "source": "same"},
+  {"claim": "Pattern reflects disillusionment when the holidays don't live up to expectations ('domestic ritual' calendar)", "source": "same"},
+  {"claim": "March lag: couples need time to get finances in order, find an attorney or summon the courage to file", "source": "same"},
+  {"note": "UK 'Divorce Day' (first working Monday of January) deliberately NOT claimed: Law Society of Scotland journal calls the evidence weak (enquiries, not filings)", "source": "https://www.lawscot.org.uk/members/journal-hub/articles/divorce-day-marketing-spin-or-genuine-spike/"},
+  {"note": "On-screen curve is schematic, labelled SHAPE ONLY · NOT TO SCALE"}
+ ],
+ "voices": {"n": "Siddharth AIA-XRDA-S63J-4GGC (first FunWithKen use)", "k": "Kalu = Rudra platform:5322", "p": "Priya = Diya AIA-KC2X-WFTB-V9MD"},
+ "look": "Kalu KALU_LOOKS[28] buzz-tomato-reindeer-sweater + yellow paper crown; Priya new engine rig (long black hair, purple dress, gold earrings, pink paper crown)"
+}
