@@ -1,0 +1,37 @@
+[
+ [
+  "k",
+  "[breath] <whisper>I just realized something...</whisper> [pause] <build-intensity>every New Year... you celebrate</build-intensity> <loud>in a place you have NEVER been before!</loud>",
+  "hook bank #7: wide-eyed whisper then shock 5/5; gen 1.0; take d (of a,b,c,d)"
+ ],
+ [
+  "b",
+  "[gasp] <loud>What?! I'm on my sofa! The SAME sofa... every single year!</loud> [pause] <soft>It's literally my spot...</soft>",
+  "defensive disbelief 4/5; gen 1.25; take a; last phrase cut for length"
+ ],
+ [
+  "k",
+  "[breath] Your sofa is riding Earth around the Sun at <emphasis>thirty kilometres... every single second.</emphasis> <decrease-intensity>Just sitting there. Casually.</decrease-intensity>",
+  "deadpan awe 3/5; gen 1.1; take a; tail cut after 'second'"
+ ],
+ [
+  "b",
+  "[gasp] <loud>Thirty kilometres a SECOND?!</loud> [pause] <soft>But... I'm sitting right here. I feel nothing...</soft> <loud>Not even a breeze!</loud>",
+  "panic then small 4/5; gen 1.25; take d (of a-d); tail cut after 'nothing'"
+ ],
+ [
+  "k",
+  "<whisper>Since last New Year...</whisper> [long-pause] <build-intensity>your sofa has travelled...</build-intensity> [breath] <loud>NINE HUNDRED... and FORTY... MILLION... KILOMETRES!</loud>",
+  "secret then wow shout 5/5; gen 1.0; take b (of a,b)"
+ ],
+ [
+  "b",
+  "[sigh] <soft>Hold on... so my sofa...</soft> [pause] <loud>is a SPACESHIP?! And I've been eating chips on it for YEARS?!</loud>",
+  "stunned then outraged 5/5; gen 1.2; take e (of a-e)"
+ ],
+ [
+  "k",
+  "[breath] <emphasis>The Sun itself</emphasis> is flying around the galaxy. <loud>About seven billion kilometres... a year!</loud> [pause] <whisper>So tomorrow at midnight... Happy New Year... from a brand new place in space.</whisper>",
+  "awe then hushed warm landing 4/5; gen 1.05; take c (of b,c,d)"
+ ]
+]

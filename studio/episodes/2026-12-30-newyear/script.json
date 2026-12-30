@@ -1,0 +1,17 @@
+{
+ "topic": "You never celebrate New Year in the same place twice (Earth 940 million km per year around the Sun; Sun ~230 km/s around the galaxy, ~7 billion km a year derived)",
+ "language": "English voice, English captions",
+ "hook": "HOOK-BANK #7 I just realized something",
+ "facts": [
+  "Earth average orbital speed 29.78 km/s; one orbit 940 million km (Wikipedia Earth's orbit; Space.com says 30 km/s, 940 million km)",
+  "Solar System ~230 km/s around the Galactic Centre (Wikipedia Galactic year; Space.com says ~200 km/s)",
+  "DERIVED approx: 230 km/s x 31.56e6 s = 7.3e9 km, said as 'about seven billion kilometres a year'",
+  "'New place in space' = galaxy frame; relative to the Sun Earth is back at the same orbit point"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+  "https://space.com/33527-how-fast-is-earth-moving.html",
+  "https://en.wikipedia.org/wiki/Galactic_year",
+  "https://earthsky.org/astronomy-essentials/milky-way-rotation/"
+ ]
+}
