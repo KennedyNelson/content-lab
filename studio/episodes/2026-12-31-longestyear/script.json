@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-31",
+ "channel": "FunWithKen YouTube",
+ "type": "Type 1 funny knowledge",
+ "lane": "A wow fact (history), seasonal: New Year's Eve",
+ "title": "The Longest Year in History Lasted 445 Days",
+ "family": "C hand-drawn, NEW look Roman slate chalk (charcoal slate, cream/gold/terracotta/laurel/sky chalks); own chalk rigs; not the stickman engine",
+ "hook": {
+  "bank": "#1 \"Nobody talks about this\"",
+  "line": "Nobody talks about this... The longest year in history? It lasted... four hundred and forty-five days!",
+  "tonality": "gasp, hushed secret, long pause, building to a loud shout on the number; 0.56 s real silence after",
+  "score": 4.8,
+  "candidates": [
+   ["#1: Nobody talks about this... the longest year in history lasted 445 days.", 4.8],
+   ["extreme number: One year once lasted 445 days. And people lived through all of it.", 4.6],
+   ["#9: You're not gonna like this... in 46 BC, the year wouldn't END.", 4.4],
+   ["forbidden question: What if your boss could make this year longer... just to keep his job?", 4.4],
+   ["#10: Have you ever noticed January is named after a god with two faces?", 4.2],
+   ["contrast: Priests stretched the year for friends and shrank it for enemies.", 4.3],
+   ["#4: Here's the hard truth: tonight's countdown exists because a calendar broke.", 3.9],
+   ["#7: I just realized something... New Year's Day used to be in March.", 4.0]
+  ]
+ },
+ "facts": [
+  ["46 BC lasted 445 days (Caesar added 67 days); called the year of confusion (annus confusionis)", "https://www.amusingplanet.com/2021/07/46-bc-445-day-year.html ; https://www.discovermagazine.com/why-is-january-1-the-beginning-of-a-new-year-42133"],
+  ["The pre-Julian Roman calendar had 355 days, about 10 days shorter than the solar year", "https://www.amusingplanet.com/2021/07/46-bc-445-day-year.html ; https://www.discovermagazine.com/why-is-january-1-the-beginning-of-a-new-year-42133"],
+  ["The pontifices inserted the extra month (Mercedonius) and abused it: lengthening years when allies held office, shortening them for opponents", "https://www.amusingplanet.com/2021/07/46-bc-445-day-year.html ; https://www.discovermagazine.com/why-is-january-1-the-beginning-of-a-new-year-42133 ; https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why"],
+  ["Julian calendar: 365 days with a leap year every four years, new year on 1 January, from 45 BC", "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why ; https://www.amusingplanet.com/2021/07/46-bc-445-day-year.html"],
+  ["January is named after Janus, god of beginnings, whose two faces look back and forward", "https://www.discovermagazine.com/why-is-january-1-the-beginning-of-a-new-year-42133 ; https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why"]
+ ],
+ "notes": "Marcus the baker is fictional. Caesar is shown silent in profile, no words put in his mouth. The 'months drifted out of the seasons' line was voiced but cut to stay under 60 s (takes/cut). Seasons drift is in NatGeo but not on screen.",
+ "research": "WebSearch (standard) + web-fetch agent (Wikipedia fetch failed, three pages read); novelty: grep PUBLISHED + ARCHIVE found no Caesar/445/calendar-reform topic"
+}
