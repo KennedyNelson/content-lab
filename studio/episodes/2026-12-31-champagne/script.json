@@ -1,0 +1,24 @@
+{
+ "topic": "Why champagne seems to hit faster (New Year's Eve)",
+ "lane": "EVERYDAY MYSTERY (adult-leaning: alcohol, educational, non-explicit; hangover reel 12-27 was a different mechanism)",
+ "language": "Hindi voice, English captions",
+ "hook": "HOOK-BANK #1 Nobody talks about this (hushed secret then rising loud question)",
+ "facts": [
+  "Alcohol enters the blood mainly through the small intestine; the stomach absorbs more slowly (NPR, Live Science).",
+  "Leading hypothesis (not proven): carbon dioxide helps move alcohol from the stomach into the small intestine sooner (pyloric sphincter opens earlier). Live Science notes more recent studies suggest carbonated and flat drinks spend the same time in the stomach, so the reel says 'scientists suspect'.",
+  "Alcohol 2003 (Alcohol and Alcoholism 38(4):381-5, PMID 12814909): 12 volunteers, same ethanol dose (0.6 g/kg) as champagne or champagne with CO2 removed; champagne gave significantly greater blood alcohol concentrations and longer reaction times.",
+  "Caveats: small pilot study, effect lasts only a short while (NPR: difference vanished about 35 min after drinking; roughly 45 min everything similar), very few other studies. Reel says 'small study' and 'short-lived' without a number.",
+  "Bar chart on screen is labelled ILLUSTRATION, NOT MEASURED DATA."
+ ],
+ "sources": [
+  "https://pubmed.ncbi.nlm.nih.gov/12814909/",
+  "https://www.npr.org/sections/thesalt/2013/12/31/258588280/does-champagne-actually-get-you-drunker",
+  "https://www.livescience.com/champagne-drunk-faster.html"
+ ],
+ "not_claimed": [
+  "any blood alcohol numbers",
+  "a specific percentage absorbed in stomach vs intestine",
+  "that bubbles raise total alcohol or strength",
+  "Roberts & Robinson 2007 details beyond the Live Science summary"
+ ]
+}

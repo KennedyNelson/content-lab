@@ -1,0 +1,56 @@
+[
+ [
+  "n",
+  "[breath] <whisper>इस बारे में कोई बात ही नहीं करता...</whisper> [pause] <build-intensity>नए साल की शैम्पेन... इतनी जल्दी क्यों चढ़ती है,</build-intensity> <loud>बाक़ी पेय से?!</loud>",
+  "HOOK #1 hushed secret then rising loud question (4/5); l1c (Vikram gen 1.0, atempo 1.2)",
+  1.0
+ ],
+ [
+  "b",
+  "<loud>अरे अरे!</loud> मुझे दोष मत दो! [gasp] <whisper>मैं तो बस एक बुलबुला हूँ...</whisper> <loud>मैं नशा थोड़ी हूँ!!</loud> [sigh] <soft>बदनाम कर दिया...</soft>",
+  "Bubble indignant then deflated (5/5); l2a (Diya 1.3, atempo 1.3)",
+  1.3
+ ],
+ [
+  "n",
+  "[breath] <soft>अब सुनो...</soft> <loud>ये नशे की बात ही नहीं है!</loud> [pause] <whisper>बात है... रफ़्तार की.</whisper> [gasp] <build-intensity>वही पेय, वही मात्रा... बस रास्ता छोटा!</build-intensity>",
+  "reframe soft, shout, whisper, build (4/5); l3e (1.1, atempo 1.3)",
+  1.1
+ ],
+ [
+  "n",
+  "[breath] सुराग नंबर एक. <whisper>शराब ख़ून में कहाँ से जाती है, पता है?</whisper> [pause] <loud>ज़्यादातर छोटी आँत से!</loud> [breath] <soft>पेट तो बस... एक धीमी सड़क है.</soft>",
+  "clue 1 curious whisper then loud answer (3/5); l4c (1.1, atempo 1.3)",
+  1.1
+ ],
+ [
+  "n",
+  "सुराग नंबर दो! [gasp] पेट और आँत के बीच... <whisper>एक छोटा सा दरवाज़ा होता है.</whisper> [pause] <soft>वैज्ञानिकों का अनुमान है...</soft> <loud>कि बुलबुले उसे जल्दी खुलवा देते हैं!!</loud>",
+  "clue 2 hushed hypothesis then excited reveal (4/5); l5c (1.12, atempo 1.3)",
+  1.12
+ ],
+ [
+  "b",
+  "<loud>हटो हटो हटो!</loud> [gasp] <whisper>मैं आगे जा रहा हूँ...</whisper> <loud>और सबको अंदर धकेल दिया!!</loud> [sigh] <soft>सॉरी... जल्दी थी.</soft> <loud>बाय!</loud>",
+  "Bubble bossy rush then cheeky apology (5/5); l6c (Diya 1.25, atempo 1.3)",
+  1.25
+ ],
+ [
+  "n",
+  "[breath] <whisper>एक अध्ययन... बारह लोग...</whisper> [pause] <soft>सबने बराबर मात्रा पी.</soft> [gasp] <loud>पर बुलबुले वाली शैम्पेन में... स्तर ज़्यादा निकला!!</loud> [breath] <decrease-intensity>बुलबुले निकाल दो... तो कम.</decrease-intensity>",
+  "study: documentary whisper, shouted wow, deadpan drop (4/5); l7d (1.1, atempo 1.3)",
+  1.1
+ ],
+ [
+  "n",
+  "[sigh] <soft>पर ईमानदारी से कहूँ...</soft> [pause] <loud>अध्ययन छोटा था!</loud> [breath] <whisper>और असर भी बस थोड़ी देर का...</whisper> <decrease-intensity>फिर सब बराबर.</decrease-intensity>",
+  "honest caveat sigh, blunt, fading (3/5); l8c (1.0, atempo 1.25)",
+  1.0
+ ],
+ [
+  "n",
+  "<slow>बुलबुले नशा नहीं बढ़ाते...</slow> [long-pause] <loud>बस उसे जल्दी पहुँचा देते हैं!!</loud> [breath] <soft>तो आज रात... धीरे धीरे, चुस्की में.</soft>",
+  "payoff slow, long pause, shout, soft tail (4/5); l9c (1.05, atempo 1.25)",
+  1.05
+ ]
+]
