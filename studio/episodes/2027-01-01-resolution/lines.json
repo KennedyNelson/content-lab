@@ -1,0 +1,90 @@
+[
+[
+"n",
+"Here's the hard truth... nearly one in four New Year's resolutions... is dead within a week.",
+"hook HOOK-BANK #4: low firm weight, soft middle, long pause, hard hit on DEAD/WEEK; 5/5; leaning in",
+"1.0",
+"a of 2 (b 2.4 FLAT)",
+"[breath] <emphasis>Here's the hard truth...</emphasis> [pause] <soft>nearly one in four New Year's resolutions...</soft> [long-pause] <loud>is DEAD... within a WEEK.</loud>"
+],
+[
+"r",
+"A week?! I was born... this morning!",
+"Resolution sticky note: gasp, shrieking panic, tiny whispered middle, shout; 5/5; curling up on the fridge",
+"1.25",
+"a of 2 (b 6.4)",
+"[gasp] <loud>A WEEK?!</loud> [pause] <whisper>I was born...</whisper> [pause] <loud>THIS MORNING!</loud>"
+],
+[
+"n",
+"And after two years? Two whole years?! Only one in five people... still keep theirs.",
+"brisk question, building, then deadpan drop; 3/5",
+"1.12",
+"c of 3 (a 2.6, b 3.8 FLAT)",
+"[breath] And after two years? [pause] <loud>TWO WHOLE years?!</loud> [long-pause] <whisper>only one in five people...</whisper> <decrease-intensity>still keep theirs.</decrease-intensity>"
+],
+[
+"d",
+"No! It's just... one slice. One slice doesn't even count... does it?",
+"Dev at the open fridge at night: guilty sigh, whisper, long pause, hopeful squeak; 4/5",
+"1.1",
+"d of 4 (a 2.2, b 2.8, c 3.8 FLAT)",
+"<loud>NO!</loud> [pause] <whisper>It's just... one slice.</whisper> [long-pause] <build-intensity>One slice doesn't even COUNT!</build-intensity> [pause] <soft>...does it?</soft>"
+],
+[
+"n",
+"But a Swedish study followed over a thousand people for a whole year... and found one tiny trick.",
+"conspiratorial hush then delighted reveal; 4/5",
+"1.12",
+"a",
+"[breath] <soft>But a Swedish study followed over a thousand people...</soft> for a <emphasis>whole year...</emphasis> [pause] <loud>and found one tiny trick!</loud>"
+],
+[
+"n",
+"Stop goals, like stop eating junk... worked for forty-seven percent. Start goals, like start eating fruit... fifty-nine!",
+"mock-serious low for STOP, bright build for START, shout on the number; 5/5",
+"1.15",
+"a",
+"<decrease-intensity>Stop goals, like stop eating junk...</decrease-intensity> worked for forty-seven percent. [pause] <build-intensity>Start goals, like start eating fruit...</build-intensity> <loud>FIFTY-NINE!</loud>"
+],
+[
+"r",
+"Wait... so the problem... was me?!",
+"Resolution: slow horrified realisation, whisper, long pause, outraged squeal; 5/5",
+"1.25",
+"a of 2 (b 4.7)",
+"[gasp] <soft>Wait...</soft> [pause] <whisper>so the problem...</whisper> [long-pause] <loud>was ME?!</loud>"
+],
+[
+"n",
+"Same goal! Same you. Just a different first word!",
+"dry deadpan, whispered aside, firm last words; 2/5",
+"1.05",
+"c of 3 (a 2.8, b 3.6 FLAT)",
+"<loud>Same goal!</loud> [long-pause] <whisper>Same you.</whisper> [pause] <build-intensity>Just a different</build-intensity> <loud>FIRST WORD!</loud>"
+],
+[
+"d",
+"Start... eating... fruit. Okay. I can do that!",
+"Dev: slow careful writing, breath, growing confidence, loud proud finish; 4/5",
+"1.2",
+"a of 2 (b 3.4 FLAT)",
+"[breath] <soft>Start... eating... fruit.</soft> [pause] Okay. [pause] <build-intensity>I can</build-intensity> <loud>DO that!</loud>"
+],
+[
+"r",
+"I feel... I feel ALIVE!",
+"Resolution reborn: trembling whisper to ecstatic shout; 5/5",
+"1.28",
+"a of 2 (b 4.9)",
+"[gasp] <whisper>I feel...</whisper> [pause] <loud>I feel ALIVE!</loud>"
+],
+[
+"n",
+"So... today... change one word. Not stop... START! Start something!",
+"payoff: warm sigh, soft, deadpan, long pause, loud START; 4/5",
+"1.0",
+"e of 5 (a 2.7, b 2.3, c 3.8, d 3.6 FLAT)",
+"[sigh] <soft>So... today...</soft> [pause] <emphasis>change one word.</emphasis> [long-pause] <whisper>Not stop...</whisper> [pause] <loud>START!</loud> [pause] <build-intensity>Start something!</build-intensity>"
+]
+]

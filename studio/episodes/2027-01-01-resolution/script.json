@@ -1,0 +1,31 @@
+{
+ "date": "2027-01-01",
+ "channel": "FunWithKen YouTube",
+ "type": "Type 2 relatable comedy with real facts",
+ "lane": "C/E everyday relatable + psychology study, seasonal: New Year's Day",
+ "title": "Your New Year's Resolution Is Worded Wrong",
+ "family": "A flat cinematic 2D (outline-free flat vector, big faces, moving camera); NEW world New Year's morning kitchen + midnight fridge + sunrise; own rigs (Resolution sticky note, Dev); not the stickman engine",
+ "hook": {
+  "bank": "#4 \"Here's the hard truth\"",
+  "line": "Here's the hard truth... nearly one in four New Year's resolutions... is dead within a week.",
+  "tonality": "firm and low, soft middle, long pause, hard hit on DEAD/WEEK; 0.64 s real silence after",
+  "score": 4.7,
+  "candidates": [
+   ["#4: Here's the hard truth... nearly one in four resolutions is dead within a week.", 4.7],
+   ["#9: You're not gonna like this... your resolution is probably worded wrong.", 4.5],
+   ["extreme number: Only about 1 in 5 people still keep their resolution after two years.", 4.3],
+   ["forbidden question: What if the word STOP is the reason you always quit?", 4.5],
+   ["#3: Let me save you some time: change one word in your resolution.", 4.2],
+   ["contrast: Same goal, same person, 12 points more success. One word.", 4.3],
+   ["#7: I just realized something... my resolution has a death date.", 4.1],
+   ["#2: I wish somebody told me this before I wrote my resolution.", 4.0]
+  ]
+ },
+ "facts": [
+  ["Norcross & Vangarelli 1988 (200 resolvers): 77% still keeping after one week, 55% after one month, 40% after six months, 19% after two years", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288 ; https://www.apa.org/monitor/jan04/solutions"],
+  ["Oscarsson et al. 2020, PLOS ONE: 1,066 people's resolutions (end of 2017) followed for a year; approach-oriented goals (start doing) 58.9% successful vs avoidance-oriented goals (stop/avoid) 47.1%", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288 ; https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution"],
+  ["Example reframing from the study authors: 'I will eat fruit several times a day' instead of quitting sweets", "https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution"]
+ ],
+ "notes": "'Nearly one in four dead within a week' = 100% - 77%. 'One in five after two years' = 19%. 47/59 rounded from 47.1/58.9. Dev and the talking note are fictional. 'I can do that' is not a claim from the study. PubMed abstract of Norcross 2002 could not be opened (captcha) so its 46%/4% figures are not used.",
+ "research": "WebSearch (standard) + web-fetch agent; novelty: grep PUBLISHED + ARCHIVE found no resolution/quitter/fresh-start topic (Professor Kaalu did the 66-day habit myth on 2026-12-26, different fact)"
+}
