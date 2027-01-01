@@ -31,6 +31,7 @@ export const KALU_LOOKS = [
   { name: 'mohawk-seafoam-jacket', hair: 'mohawk', hairFill: '#15110f', body: '#3DAA8A', tw: 63, torso: 230, legH: 292, r: 118, shoe: '#F2C230' }, // [27] 2026-12-28 IG 100 prisoners (stone cell)
   { name: 'buzz-tomato-reindeer-sweater', hair: 'buzz', hairFill: '#15110f', body: '#C8412F', tw: 68, torso: 226, legH: 288, r: 121, shoe: '#7A4B2A' }, // [28] 2026-12-30 YT divorce season (teal dining room at Christmas; cream sweater stripes, yellow paper crown, sits beside Priya)
   { name: 'bun-violet-party-hoodie', hair: 'bun', hairFill: '#15110f', body: '#7A4FD0', tw: 64, torso: 228, legH: 290, r: 118, shoe: '#F4EFE3' }, // [29] 2026-12-30 IG New Year in space (living room + space)
+  { name: 'spiky-scarlet-lab-coat', hair: 'spiky', hairFill: '#15110f', body: '#E4E8EE', tw: 62, torso: 232, legH: 292, r: 117, shoe: '#C8412F' }, // [30] 2027-01-01 IG charged phone weight (workshop, white lab coat)
 ];
 export const BATTERY_LOOKS = [ // always spectacles
   { name: 'curly-lilac-tee', hair: 'curly', hairFill: '#3a2a22', body: '#B58CE0', tw: 54, torso: 225, legH: 300, r: 112, shoe: '#F4EFE3', skin: '#E8B98F' },
@@ -58,4 +59,5 @@ export const BATTERY_LOOKS = [ // always spectacles
   { name: 'part-wine-trackjacket', hair: 'part', hairFill: '#2A1D16', body: '#7A2F4E', tw: 60, torso: 226, legH: 296, r: 114, shoe: '#F4EFE3', skin: '#EBC49A' }, // [22] 2026-12-26 IG habit 66 days
   { name: 'part-ginger-indigo-denim', hair: 'part', hairFill: '#E8772E', body: '#46508F', tw: 58, torso: 228, legH: 296, r: 114, shoe: '#F4EFE3', skin: '#EBC49A' }, // [23] 2026-12-28 IG 100 prisoners
   { name: 'afro-mustard-cardigan', hair: 'afro', hairFill: '#2A1D16', body: '#D9A033', tw: 70, torso: 230, legH: 292, r: 116, shoe: '#F4EFE3', skin: '#E8B98F' }, // [24] 2026-12-30 IG New Year in space
+  { name: 'curly-teal-vest-tee', hair: 'curly', hairFill: '#2A1D16', body: '#2A8C8C', tw: 60, torso: 228, legH: 294, r: 115, shoe: '#E0B93B', skin: '#EBC49A' }, // [25] 2027-01-01 IG charged phone weight
 ];

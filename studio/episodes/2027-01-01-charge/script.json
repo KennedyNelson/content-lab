@@ -1,0 +1,15 @@
+{
+ "topic": "Does a fully charged phone weigh more than a dead one? Yes, by E=mc2: ~0.6 billionth of a gram (derived) for a ~15 Wh battery",
+ "language": "English voice, English captions",
+ "hook": "HOOK-BANK #6 You might disagree (calm challenge, half-smile)",
+ "lane": "rage-bait banter (Kalu vs Battery, both teased) + physics",
+ "facts": [
+  "Mass-energy equivalence E=mc^2: stored energy adds mass E/c^2 (Wikipedia Mass-energy equivalence)",
+  "DERIVED approx: phone battery ~15 Wh = 54,000 J; 54,000 / (3e8)^2 = 6e-13 kg = 6e-10 g = ~0.6 billionth of a gram; reel says 'less than one billionth of a gram'",
+  "Far too small for any ordinary scale; 'technically heavier, practically never felt'"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence",
+  "https://physics.stackexchange.com/ (charged battery mass, background check)"
+ ]
+}
