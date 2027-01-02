@@ -1,0 +1,82 @@
+[
+ [
+  "n",
+  "I just realized something... out of five thousand mammals... only SIX go through menopause!",
+  "hook HOOK-BANK #7: quiet wide-eyed realisation, weight on five thousand, long pause, loud hit on SIX; 5/5",
+  "1.04",
+  "b of 2 (a 5.8)",
+  "[breath] <whisper>I just realized something...</whisper> [long-pause] out of <emphasis>FIVE THOUSAND</emphasis> mammals... [pause] <build-intensity>only</build-intensity> <loud>SIX go through menopause!</loud>"
+ ],
+ [
+  "n",
+  "Humans... and five kinds of whales. Like... her.",
+  "building list, then hushed pointing reveal; 3/5",
+  "1.12",
+  "a",
+  "<build-intensity>Humans...</build-intensity> [pause] and five kinds of WHALES. [long-pause] <whisper>Like... her.</whisper>"
+ ],
+ [
+  "g",
+  "Hi, darling! I'm sixty-two... and done with babies... for twenty years!",
+  "Granny orca: delighted gasp, soft aside, proud shout; 5/5; spinning in the water",
+  "1.25",
+  "a of 2 (b 4.3)",
+  "[gasp] <loud>Hi, darling!</loud> [pause] <soft>I'm sixty-two...</soft> and <emphasis>done</emphasis> with babies... [pause] for <loud>TWENTY years!</loud>"
+ ],
+ [
+  "n",
+  "Now for almost every other animal... that makes no sense. Evolution wants babies! More babies!",
+  "mock-serious deadpan drop, then building outrage; 4/5",
+  "1.15",
+  "a",
+  "<decrease-intensity>Now for almost every other animal... that makes no sense.</decrease-intensity> [pause] <build-intensity>Evolution wants babies!</build-intensity> <loud>MORE babies!</loud>"
+ ],
+ [
+  "n",
+  "But female killer whales stop in their thirties or forties. And then? They live into their eighties!",
+  "curious, whispered question, big shout of wonder; 4/5",
+  "1.1",
+  "a",
+  "[breath] But female killer whales stop... in their thirties or forties. [pause] <whisper>And then?</whisper> [pause] <loud>They live into their EIGHTIES!</loud>"
+ ],
+ [
+  "g",
+  "So what do I do all day? I'm the BOSS!",
+  "Granny: lazy sigh, soft tease, smug loud boss; 5/5",
+  "1.22",
+  "a of 2 (b 1.8 FLAT)",
+  "[sigh] <soft>So what do I do all day?</soft> [long-pause] <loud>I'm the BOSS!</loud>"
+ ],
+ [
+  "n",
+  "Grandma knows where the salmon hide... she leads the whole family there... especially when fish are scarce!",
+  "conspiratorial whisper, firm middle, excited finish; 4/5",
+  "1.12",
+  "a",
+  "<whisper>Grandma knows where the salmon hide...</whisper> [pause] <emphasis>she leads the whole family there...</emphasis> [pause] <loud>especially when fish are SCARCE!</loud>"
+ ],
+ [
+  "g",
+  "And my salmon? I share it with my grandbabies... always.",
+  "Granny: warm breath, tender soft, firm loving last word; 4/5",
+  "1.2",
+  "a of 2 (b 3.7 FLAT)",
+  "[breath] <emphasis>And my salmon?</emphasis> [pause] <soft>I share it with my grandbabies...</soft> [long-pause] <loud>ALWAYS.</loud>"
+ ],
+ [
+  "n",
+  "But then... Grandma dies. And her grandcalves? Far more likely to die... in the next two years.",
+  "sad: soft, long pause, loud blunt DIES, whispered question, sinking end; 4/5; near-crack",
+  "1.0",
+  "c of 4 (a 3.4 FLAT, b 3.2 FLAT, d 9.9 longer)",
+  "[sigh] <soft>But then...</soft> [long-pause] <loud>Grandma DIES.</loud> [pause] <whisper>And her grandcalves?</whisper> [pause] <decrease-intensity>Far more likely to die... in the next two years.</decrease-intensity>"
+ ],
+ [
+  "n",
+  "So menopause isn't the end of the story... it might be how nature invented... grandmas!",
+  "payoff: warm breath, soft, rising wonder, long pause, joyful loud GRANDMAS; 5/5",
+  "1.0",
+  "a of 2 (b 4.9)",
+  "[breath] <soft>So menopause isn't the end of the story...</soft> [pause] <build-intensity>it might be how nature invented...</build-intensity> [long-pause] <loud>GRANDMAS!</loud>"
+ ]
+]

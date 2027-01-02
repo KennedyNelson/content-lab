@@ -1,0 +1,35 @@
+{
+ "date": "2027-01-02",
+ "channel": "FunWithKen YouTube",
+ "type": "Type 1 funny knowledge with an emotional payoff",
+ "lane": "B taboo-but-normal (menopause, non-sexual body/evolution science) + A wow number",
+ "title": "Only 6 Mammals on Earth Go Through Menopause",
+ "family": "F comic & illustration, NEW look 'cinematic cel ocean' (posterised banded deep-water gradients, two-tone cel shading with cyan rim light, god rays, marine snow); own rigs (Granny orca with spectacles and a nicked fin, orange-patched calves, whale icons, human icon); explain.js CLEAN boards; not the stickman engine",
+ "hook": {
+  "bank": "#7 \"I just realized something\"",
+  "line": "I just realized something... out of five thousand mammals... only SIX go through menopause!",
+  "tonality": "whispered wide-eyed realisation, weight on FIVE THOUSAND, pause, build into loud SIX; 0.59 s real silence after",
+  "score": 4.7,
+  "candidates": [
+   ["#7 + extreme number: I just realized something... out of 5,000 mammals, only six go through menopause.", 4.7],
+   ["extreme number: 5,000 mammals. Only six stop having babies before they die.", 4.6],
+   ["#6: You might disagree... but menopause might be evolution's best idea.", 4.4],
+   ["forbidden question: Why does a killer whale go through menopause?", 4.4],
+   ["#10: Have you ever noticed that almost no animal goes through menopause?", 4.2],
+   ["contrast: Killer whale grandmas stop having babies at 40... and then rule for 40 more years.", 4.5],
+   ["#2: I wish somebody told me this about menopause.", 3.9],
+   ["#3: Let me save you some time: menopause is not a glitch.", 4.0]
+  ]
+ },
+ "facts": [
+  ["More than 5,000 mammal species, only six known to go through menopause: humans plus five toothed whales (short-finned pilot whale, false killer whale, killer whale, narwhal, beluga)", "https://www.sciencedaily.com/releases/2024/03/240313135632.htm ; https://www.eurekalert.org/news-releases/1037025 (Ellis et al. 2024, Nature, https://www.nature.com/articles/s41586-024-07159-9)"],
+  ["Female killer whales usually stop reproducing in their 30s-40s", "https://news-archive.exeter.ac.uk/2019/december/title_770238_en.html ; https://www.york.ac.uk/news-and-events/news/2019/research/killer-whale-grandmothers-boost-survival-of-calves/"],
+  ["Female killer whales can live into their 80s", "https://www.sciencedaily.com/releases/2024/03/240313135632.htm"],
+  ["Post-reproductive females are the most knowledgeable and lead the group when foraging in salmon grounds; their role matters most when salmon is scarce", "https://news-archive.exeter.ac.uk/2019/december/title_770238_en.html ; https://www.york.ac.uk/news-and-events/news/2019/research/killer-whale-grandmothers-boost-survival-of-calves/"],
+  ["They share their salmon catches with young relatives", "https://www.nationalgeographic.com/animals/article/orcas-killer-whales-menopause-grandmothers"],
+  ["A calf's risk of death rose dramatically for two years after its grandmother died (36 years of data, Nattrass et al. 2019 PNAS)", "https://www.nationalgeographic.com/animals/article/orcas-killer-whales-menopause-grandmothers ; https://news-archive.exeter.ac.uk/2019/december/title_770238_en.html"],
+  ["Young orcas' white patches are peach/orange-tinted (visual detail only)", "general knowledge, not stated on screen"]
+ ],
+ "notes": "Granny, her age 62 and '20 years' without babies are fictional but consistent with the 30s-40s stop and 80s lifespan. The risk line on screen is qualitative (no multiplier shown): the 4.5x figure was not confirmed on an opened page and is not used. 'How nature invented grandmas' is framed as 'might be' (grandmother hypothesis), not a claim. Educational, 18+ viewers line in the description per lane B rule.",
+ "research": "WebSearch (standard) x2 + web-fetch agent on 5 pages; novelty: grep PUBLISHED + ARCHIVE found no menopause/orca/grandmother topic"
+}
